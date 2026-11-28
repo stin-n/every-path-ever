@@ -4447,6 +4447,54 @@
             ],
             "todo": ""
         },
+        "ethno_world7_instruments": {
+            "company": "Best Service",
+            "product_names": [
+                "Ethno World 7 Instruments"
+            ],
+            "types": [
+                "Sample Library"
+            ],
+            "formats": [
+                "Kontakt"
+            ],
+            "version_names": [
+                ""
+            ],
+            "tsv_path": "/BEST_SERVICE/ETHNO_WORLD/ETHNO_WORLD7_INSTRUMENTS.tsv",
+            "release_dates": [
+                "May 2025"
+            ],
+            "notes": "",
+            "contributors": [
+                "stin"
+            ],
+            "todo": ""
+        },
+        "ethno_world7_voices": {
+            "company": "Best Service",
+            "product_names": [
+                "Ethno World 7 Voices"
+            ],
+            "types": [
+                "Sample Library"
+            ],
+            "formats": [
+                "Kontakt"
+            ],
+            "version_names": [
+                ""
+            ],
+            "tsv_path": "/BEST_SERVICE/ETHNO_WORLD/ETHNO_WORLD7_VOICES.tsv",
+            "release_dates": [
+                "May 2025"
+            ],
+            "notes": "",
+            "contributors": [
+                "stin"
+            ],
+            "todo": ""
+        },
         "extended_classical_choir": {
             "company": "Best Service",
             "product_names": [
@@ -14134,6 +14182,32 @@
                 "2003"
             ],
             "notes": "",
+            "contributors": [
+                "stin"
+            ],
+            "todo": ""
+        }
+    },
+    "microsoft": {
+        "gm_dls": {
+            "company": "Microsoft",
+            "product_names": [
+                "GS Wavetable Synth"
+            ],
+            "types": [
+                "Sample Library"
+            ],
+            "formats": [
+                "DLS"
+            ],
+            "version_names": [
+                ""
+            ],
+            "tsv_path": "/MICROSOFT/GM_DLS.tsv",
+            "release_dates": [
+                "1998"
+            ],
+            "notes": "Contains sounds sampled from the Roland SOUND Canvas SC-55, SC-88, and SC-88 Pro.",
             "contributors": [
                 "stin"
             ],
