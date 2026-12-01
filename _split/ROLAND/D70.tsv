@@ -62,75 +62,322 @@ Roland	D-70	Performance	I:85 Shuu-Doon
 Roland	D-70	Performance	I:86 Sweepster	
 Roland	D-70	Performance	I:87 Lab Jet	
 Roland	D-70	Performance	I:88 G-Finale	
-Roland	D-70	Patch	A11 GrandPf Sw	
-Roland	D-70	Patch	A12 Grandioso	
-Roland	D-70	Patch	A13 Rhodes 1	
-Roland	D-70	Patch	A14 BellRhodes	
-Roland	D-70	Patch	A15 Tack Piano	
-Roland	D-70	Patch	A16 Grand+Strng	
-Roland	D-70	Patch	A17 MIDI Piano	
-Roland	D-70	Patch	A18 MIDI Stack	
-Roland	D-70	Patch	A21 Strings	
-Roland	D-70	Patch	A22 Slow n Low	
-Roland	D-70	Patch	A23 JP-Strings	
-Roland	D-70	Patch	A24 Pipes 1	
-Roland	D-70	Patch	A25 Horns+Str	
-Roland	D-70	Patch	A26 StringsVox	
-Roland	D-70	Patch	A27 Ffflute	
-Roland	D-70	Patch	A28 Calliopead	
-Roland	D-70	Patch	A31 Dual Clav	
-Roland	D-70	Patch	A32 Wave Synth	
-Roland	D-70	Patch	A33 DLM Synth	
-Roland	D-70	Patch	A34 DLM Pf-Gtr	
-Roland	D-70	Patch	A35 Guitivitty	
-Roland	D-70	Patch	A36 * Quasar *	
-Roland	D-70	Patch	A37 Cool Bells	
-Roland	D-70	Patch	A38 Reso Bell	
-Roland	D-70	Patch	A41 Mix Brass	
-Roland	D-70	Patch	A42 HornEnsmbl	
-Roland	D-70	Patch	A43 SynBrass	
-Roland	D-70	Patch	A44 SaxOctarve	
-Roland	D-70	Patch	A45 Horn Plus	
-Roland	D-70	Patch	A46 E. Trumpets	
-Roland	D-70	Patch	A47 MIDI Poly2	
-Roland	D-70	Patch	A48 DLM Ensmbl	
-Roland	D-70	Patch	A51 Lead Synth	
-Roland	D-70	Patch	A52 Solo Synth	
-Roland	D-70	Patch	A53 Lead Vox	
-Roland	D-70	Patch	A54 Reso Lead	
-Roland	D-70	Patch	A55 DLM Piano1	
-Roland	D-70	Patch	A56 New Slap	
-Roland	D-70	Patch	A57 Vibes+Bass	
-Roland	D-70	Patch	A58 DLM Bass 1	
-Roland	D-70	Patch	A61 Prologue	
-Roland	D-70	Patch	A62 PPP Vox	
-Roland	D-70	Patch	A63 NiteSprite	
-Roland	D-70	Patch	A64 D50 Layer	
-Roland	D-70	Patch	A65 Sweep Str	
-Roland	D-70	Patch	A66 Wow Stack	
-Roland	D-70	Patch	A67 Pad BBrass	
-Roland	D-70	Patch	A68 EE Pad	
-Roland	D-70	Patch	A71 ClickLesly	
-Roland	D-70	Patch	A72 FullOrgan	
-Roland	D-70	Patch	A73 ClickOrgan	
-Roland	D-70	Patch	A74 12 StrGuit	
-Roland	D-70	Patch	A75 Big Guitar	
-Roland	D-70	Patch	A76 FunkGit Sw	
-Roland	D-70	Patch	A77 GuitarPnoStr	
-Roland	D-70	Patch	A78 DigitalSax	
-Roland	D-70	Patch	A81 Asia	
-Roland	D-70	Patch	A82 BaliDancer	
-Roland	D-70	Patch	A83 HyperFlute	
-Roland	D-70	Patch	A84 Shaku Filt	
-Roland	D-70	Patch	A85 Shuu-Doon	
-Roland	D-70	Patch	A86 Talking	
-Roland	D-70	Patch	A87 Lab Jet	
-Roland	D-70	Patch	A88 G-Finale	
-Roland	D-70	Patch	B11 Ghost Vox1	
-Roland	D-70	Patch	B12 Wonderous1	
-Roland	D-70	Patch	B13 DLM Bass 2	
-Roland	D-70	Patch	B14 SynBones	
-Roland	D-70	Patch	B15 Ghost Vox2	
-Roland	D-70	Patch	B16 Jan Bass 1	
-Roland	D-70	Patch	B17 Reso 2Bell	
-Roland	D-70	Patch	B18 DLM Bass 3	
+Roland	D-70	Patch	I:A11 GrandPf Sw	
+Roland	D-70	Patch	I:A12 Grandioso	
+Roland	D-70	Patch	I:A13 Rhodes 1	
+Roland	D-70	Patch	I:A14 BellRhodes	
+Roland	D-70	Patch	I:A15 Tack Piano	
+Roland	D-70	Patch	I:A16 Grand+Strg	
+Roland	D-70	Patch	I:A17 MIDI Piano	
+Roland	D-70	Patch	I:A18 MIDI Stack	
+Roland	D-70	Patch	I:A21 Strings	
+Roland	D-70	Patch	I:A22 Slow n Low	
+Roland	D-70	Patch	I:A23 JP-Strings	
+Roland	D-70	Patch	I:A24 Pipes 1	
+Roland	D-70	Patch	I:A25 Horns+Str	
+Roland	D-70	Patch	I:A26 StringsVox	
+Roland	D-70	Patch	I:A27 Ffflute	
+Roland	D-70	Patch	I:A28 Calliopead	
+Roland	D-70	Patch	I:A31 Dual Clav	
+Roland	D-70	Patch	I:A32 Wave Synth	
+Roland	D-70	Patch	I:A33 DLM Synth	
+Roland	D-70	Patch	I:A34 DLM Pf-Gtr	
+Roland	D-70	Patch	I:A35 Guitivitty	
+Roland	D-70	Patch	I:A36 * Quasar *	
+Roland	D-70	Patch	I:A37 Cool Bells	
+Roland	D-70	Patch	I:A38 Reso Bell	
+Roland	D-70	Patch	I:A41 Mix Brass	
+Roland	D-70	Patch	I:A42 HornEnsmbl	
+Roland	D-70	Patch	I:A43 SynBrass	
+Roland	D-70	Patch	I:A44 SaxOctarve	
+Roland	D-70	Patch	I:A45 Horn Plus	
+Roland	D-70	Patch	I:A46 E.Trumpets	
+Roland	D-70	Patch	I:A47 MIDI Poly2	
+Roland	D-70	Patch	I:A48 DLM Ensmbl	
+Roland	D-70	Patch	I:A51 Lead Synth	
+Roland	D-70	Patch	I:A52 Solo Synth	
+Roland	D-70	Patch	I:A53 Lead Vox	
+Roland	D-70	Patch	I:A54 Reso Lead	
+Roland	D-70	Patch	I:A55 DLM Piano1	
+Roland	D-70	Patch	I:A56 New Slap	
+Roland	D-70	Patch	I:A57 Vibes+Bass	
+Roland	D-70	Patch	I:A58 DLM Bass 1	
+Roland	D-70	Patch	I:A61 Prologue	
+Roland	D-70	Patch	I:A62 PPP Vox	
+Roland	D-70	Patch	I:A63 NiteSprite	
+Roland	D-70	Patch	I:A64 D50 Layer	
+Roland	D-70	Patch	I:A65 Sweep Str	
+Roland	D-70	Patch	I:A66 Wow Stack	
+Roland	D-70	Patch	I:A67 Pad BBrass	
+Roland	D-70	Patch	I:A68 EE Pad	
+Roland	D-70	Patch	I:A71 ClickLesly	
+Roland	D-70	Patch	I:A72 FullOrgan	
+Roland	D-70	Patch	I:A73 ClickOrgan	
+Roland	D-70	Patch	I:A74 12 StrGuit	
+Roland	D-70	Patch	I:A75 Big Guitar	
+Roland	D-70	Patch	I:A76 FunkGit Sw	
+Roland	D-70	Patch	I:A77 GuitPnoStr	
+Roland	D-70	Patch	I:A78 DigitalSax	
+Roland	D-70	Patch	I:A81 Asia	
+Roland	D-70	Patch	I:A82 BaliDancer	
+Roland	D-70	Patch	I:A83 HyperFlute	
+Roland	D-70	Patch	I:A84 Shaku Filt	
+Roland	D-70	Patch	I:A85 Shuu-Doon	
+Roland	D-70	Patch	I:A86 Talking	
+Roland	D-70	Patch	I:A87 Lab Jet	
+Roland	D-70	Patch	I:A88 G-Finale	
+Roland	D-70	Patch	I:B11 Ghost Vox1	
+Roland	D-70	Patch	I:B12 Wonderous1	
+Roland	D-70	Patch	I:B13 DLM Bass 2	
+Roland	D-70	Patch	I:B14 SynBones	
+Roland	D-70	Patch	I:B15 Ghost Vox2	
+Roland	D-70	Patch	I:B16 Jan Bass 1	
+Roland	D-70	Patch	I:B17 Reso 2Bell	
+Roland	D-70	Patch	I:B18 DLM Bass 3	
+Roland	D-70	Tone	I:a11 A.Piano p1	
+Roland	D-70	Tone	I:a12 A.Piano f1	
+Roland	D-70	Tone	I:a13 A.Piano p2	
+Roland	D-70	Tone	I:a14 A.Piano f2	
+Roland	D-70	Tone	I:a15 E.Piano pp	
+Roland	D-70	Tone	I:a16 E.Piano ff	
+Roland	D-70	Tone	I:a17 Cymbalon 1	
+Roland	D-70	Tone	I:a18 E.Piano 1	
+Roland	D-70	Tone	I:a21 Digi Bell1	
+Roland	D-70	Tone	I:a22 E.Piano 2	
+Roland	D-70	Tone	I:a23 DigiAttack	
+Roland	D-70	Tone	I:a24 A.Piano 3	
+Roland	D-70	Tone	I:a25 Strings 1	
+Roland	D-70	Tone	I:a26 A.Piano 4	
+Roland	D-70	Tone	I:a27 SynRhodes1	
+Roland	D-70	Tone	I:a28 Vox Sweep	
+Roland	D-70	Tone	I:a31 Agogo 1	
+Roland	D-70	Tone	I:a32 RMIcomp 1	
+Roland	D-70	Tone	I:a33 Strings 2	
+Roland	D-70	Tone	I:a34 Str Pad 1	
+Roland	D-70	Tone	I:a35 Rosin.Pad1	
+Roland	D-70	Tone	I:a36 Jp.Strings1	to-do: verify name (over 10 characters)
+Roland	D-70	Tone	I:a37 Strings 3	
+Roland	D-70	Tone	I:a38 DLM STR P1	
+Roland	D-70	Tone	I:a41 DLM STR P2	
+Roland	D-70	Tone	I:a42 TrumpBone1	
+Roland	D-70	Tone	I:a43 Strings 4	
+Roland	D-70	Tone	I:a44 Choir 1	
+Roland	D-70	Tone	I:a45 Syn Vox 1	
+Roland	D-70	Tone	I:a46 Pan Pipes1	
+Roland	D-70	Tone	I:a47 Flute 1	
+Roland	D-70	Tone	I:a48 Calliope 1	
+Roland	D-70	Tone	I:a51 Wave 1Clav	
+Roland	D-70	Tone	I:a52 Wave 2Clav	
+Roland	D-70	Tone	I:a53 Digital 1	
+Roland	D-70	Tone	I:a54 Digital 2	
+Roland	D-70	Tone	I:a55 ToothPk5In	
+Roland	D-70	Tone	I:a56 DLM P-Gtr	
+Roland	D-70	Tone	I:a57 MarimbaSp	
+Roland	D-70	Tone	I:a58 Digi Bell2	
+Roland	D-70	Tone	I:a61 WetDigital	
+Roland	D-70	Tone	I:a62 FltDigital	
+Roland	D-70	Tone	I:a63 Digital 3	
+Roland	D-70	Tone	I:a64 Vibes 1	
+Roland	D-70	Tone	I:a65 FantaBell1	
+Roland	D-70	Tone	I:a66 Lite Wave2	
+Roland	D-70	Tone	I:a67 Str Pad 2	
+Roland	D-70	Tone	I:a68 DLM SYNBRS	
+Roland	D-70	Tone	I:a71 DLM HORN 2	
+Roland	D-70	Tone	I:a72 REAL HORN	
+Roland	D-70	Tone	I:a73 TrumpBone2	
+Roland	D-70	Tone	I:a74 BrassEns 1	
+Roland	D-70	Tone	I:a75 Saw 2	
+Roland	D-70	Tone	I:a76 Saw 1	
+Roland	D-70	Tone	I:a77 Brass 1	
+Roland	D-70	Tone	I:a78 Sax 1	
+Roland	D-70	Tone	I:a81 Sax 2	
+Roland	D-70	Tone	I:a82 Sax 3	
+Roland	D-70	Tone	I:a83 TrumpBone3	
+Roland	D-70	Tone	I:a84 DLM HORN 1	
+Roland	D-70	Tone	I:a85 SoftTrump1	
+Roland	D-70	Tone	I:a86 Syn.Mut-Tp	
+Roland	D-70	Tone	I:a87 Lite Bell1	
+Roland	D-70	Tone	I:a88 Polysyn 1	
+Roland	D-70	Tone	I:b11 Syn.Saw 2	
+Roland	D-70	Tone	I:b12 Syn.Saw 1	
+Roland	D-70	Tone	I:b13 Solo2Synth	
+Roland	D-70	Tone	I:b14 GhostChoir	
+Roland	D-70	Tone	I:b15 Syn Vox 2	
+Roland	D-70	Tone	I:b16 SlapRezBas	
+Roland	D-70	Tone	I:b17 DLM 1	
+Roland	D-70	Tone	I:b18 DLM 2	
+Roland	D-70	Tone	I:b21 SlapBass2+	
+Roland	D-70	Tone	I:b22 Vibes 2	
+Roland	D-70	Tone	I:b23 AcoustBas1	
+Roland	D-70	Tone	I:b24 DLM BASS 1	
+Roland	D-70	Tone	I:b25 DLM BASS 2	
+Roland	D-70	Tone	I:b26 Prologue	
+Roland	D-70	Tone	I:b27 Syn.VoxPad	
+Roland	D-70	Tone	I:b28 Str Pad 3	
+Roland	D-70	Tone	I:b31 Reso.Synth	
+Roland	D-70	Tone	I:b32 FantaBell2	
+Roland	D-70	Tone	I:b33 Syn Vox 3	
+Roland	D-70	Tone	I:b34 DLM RESPAD	
+Roland	D-70	Tone	I:b35 Fast Str	
+Roland	D-70	Tone	I:b36 Noise Fall	
+Roland	D-70	Tone	I:b37 Vibe Rise	
+Roland	D-70	Tone	I:b38 Str Pad 3	
+Roland	D-70	Tone	I:b41 Happy Org1	
+Roland	D-70	Tone	I:b42 Slow Str 1	
+Roland	D-70	Tone	I:b43 GhostChor2	
+Roland	D-70	Tone	I:b44 JP Pad 1	
+Roland	D-70	Tone	I:b45 Lesli Org2	
+Roland	D-70	Tone	I:b46 Click Org1	
+Roland	D-70	Tone	I:b47 E.Organ 10	
+Roland	D-70	Tone	I:b48 E.Organ 11	
+Roland	D-70	Tone	I:b51 R.Organ 1	
+Roland	D-70	Tone	I:b52 B-3 Wave	
+Roland	D-70	Tone	I:b53 A.Guitar 1	
+Roland	D-70	Tone	I:b54 A.Guitar 2	
+Roland	D-70	Tone	I:b55 Syn.Slap 1	
+Roland	D-70	Tone	I:b56 Heavy.Eg 2	
+Roland	D-70	Tone	I:b57 Dist 5th 1	
+Roland	D-70	Tone	I:b58 Funk Git 1	
+Roland	D-70	Tone	I:b61 Funk Git 2	
+Roland	D-70	Tone	I:b62 A.Guitar 3	
+Roland	D-70	Tone	I:b63 BELL Sweep	
+Roland	D-70	Tone	I:b64 Sax 4	
+Roland	D-70	Tone	I:b65 Reso.Syn 2	
+Roland	D-70	Tone	I:b66 Cymbalon 2	
+Roland	D-70	Tone	I:b67 A.Guitar 4	
+Roland	D-70	Tone	I:b68 PolySyn 3	
+Roland	D-70	Tone	I:b71 Balaphone	
+Roland	D-70	Tone	I:b72 Pan Pipes2	
+Roland	D-70	Tone	I:b73 Syn Vox 4	
+Roland	D-70	Tone	I:b74 Shaku 1	
+Roland	D-70	Tone	I:b75 Shuu-	
+Roland	D-70	Tone	I:b76     -Doon	
+Roland	D-70	Tone	I:b77 Sweep Down	
+Roland	D-70	Tone	I:b78 Vox	
+Roland	D-70	Tone	I:b81 Sweep up	
+Roland	D-70	Tone	I:b82 FretlsBas1	
+Roland	D-70	Tone	I:b83 Cymbl Fall	
+Roland	D-70	Tone	I:b84 Orch Hit	
+Roland	D-70	Tone	I:b85 Snare Drum	
+Roland	D-70	Tone	I:b86 Crash Cym	
+Roland	D-70	Tone	I:b87 A.Piano 5	
+Roland	D-70	Tone	I:b88 SynRhodes2	
+Roland	D-70	Orig. Tone -> I 1	1 A.PIANO 1	
+Roland	D-70	Orig. Tone -> I 1	2 A.PIANO 2	
+Roland	D-70	Orig. Tone -> I 1	3 A.PIANO 3	
+Roland	D-70	Orig. Tone -> I 1	4 A.PIANO 4	
+Roland	D-70	Orig. Tone -> I 1	5 E.PIANO 1	
+Roland	D-70	Orig. Tone -> I 1	6 E.PIANO 2	
+Roland	D-70	Orig. Tone -> I 1	7 BRIGHT EP	
+Roland	D-70	Orig. Tone -> I 1	8 E.ORGAN 1	
+Roland	D-70	Orig. Tone -> I 1	9 E.ORGAN 2	
+Roland	D-70	Orig. Tone -> I 1	10 E.ORGAN 3	
+Roland	D-70	Orig. Tone -> I 1	11 E.ORGAN 4	
+Roland	D-70	Orig. Tone -> I 1	12 R.ORGAN	
+Roland	D-70	Orig. Tone -> I 1	13 A.GUITAR	
+Roland	D-70	Orig. Tone -> I 1	14 E.GUITAR 1	
+Roland	D-70	Orig. Tone -> I 1	15 E.GUITAR 2	
+Roland	D-70	Orig. Tone -> I 1	16 HEAVY.EG	
+Roland	D-70	Orig. Tone -> I 1	17 SLAP 1	
+Roland	D-70	Orig. Tone -> I 1	18 SLAP 2	
+Roland	D-70	Orig. Tone -> I 1	19 SLAP 3	
+Roland	D-70	Orig. Tone -> I 1	20 SLAP 4	
+Roland	D-70	Orig. Tone -> I 1	21 SLAP 5	
+Roland	D-70	Orig. Tone -> I 1	22 FINGERED	
+Roland	D-70	Orig. Tone -> I 1	23 PICKED	
+Roland	D-70	Orig. Tone -> I 1	24 FRETLESS	
+Roland	D-70	Orig. Tone -> I 1	25 AC.BASS	
+Roland	D-70	Orig. Tone -> I 1	26 CHOIR	
+Roland	D-70	Orig. Tone -> I 1	27 STRINGS 1	
+Roland	D-70	Orig. Tone -> I 1	28 STRINGS 2	
+Roland	D-70	Orig. Tone -> I 1	29 SOFT TP	
+Roland	D-70	Orig. Tone -> I 1	30 TP/TRB 1	
+Roland	D-70	Orig. Tone -> I 1	31 TP/TRB 2	
+Roland	D-70	Orig. Tone -> I 1	32 TP/TRB 3	
+Roland	D-70	Orig. Tone -> I 1	33 BRASS	
+Roland	D-70	Orig. Tone -> I 1	34 SAX 1	
+Roland	D-70	Orig. Tone -> I 1	35 SAX 2	
+Roland	D-70	Orig. Tone -> I 1	36 SAX 3	
+Roland	D-70	Orig. Tone -> I 1	37 FLUTE	
+Roland	D-70	Orig. Tone -> I 1	38 SHAKU	
+Roland	D-70	Orig. Tone -> I 1	39 CALLIOPE	
+Roland	D-70	Orig. Tone -> I 1	40 PAN PIPES	
+Roland	D-70	Orig. Tone -> I 1	41 BAGPIPES	
+Roland	D-70	Orig. Tone -> I 1	42 BALAPHONE	
+Roland	D-70	Orig. Tone -> I 1	43 BTRIMBAO	
+Roland	D-70	Orig. Tone -> I 1	44 KALIMBA	
+Roland	D-70	Orig. Tone -> I 1	45 CYMBALON	
+Roland	D-70	Orig. Tone -> I 1	46 VIB	
+Roland	D-70	Orig. Tone -> I 1	47 MARIMBA	
+Roland	D-70	Orig. Tone -> I 2	1 FANTASYNTH	
+Roland	D-70	Orig. Tone -> I 2	2 JP.STRINGS	
+Roland	D-70	Orig. Tone -> I 2	3 SYN.VOX 1	
+Roland	D-70	Orig. Tone -> I 2	4 SYN.VOX 2	
+Roland	D-70	Orig. Tone -> I 2	5 SYNTH HARP	
+Roland	D-70	Orig. Tone -> I 2	6 DIGI.BELL	
+Roland	D-70	Orig. Tone -> I 2	7 FANTA BELL	
+Roland	D-70	Orig. Tone -> I 2	8 DIST 5TH	
+Roland	D-70	Orig. Tone -> I 2	9 SOFT SYN	
+Roland	D-70	Orig. Tone -> I 2	10 BASS LP	
+Roland	D-70	Orig. Tone -> I 2	11 BELL LP	
+Roland	D-70	Orig. Tone -> I 2	12 HARP ATK	
+Roland	D-70	Orig. Tone -> I 2	13 PIZZ	
+Roland	D-70	Orig. Tone -> I 2	14 EP WAVE	
+Roland	D-70	Orig. Tone -> I 2	15 CLAVE WAVE	
+Roland	D-70	Orig. Tone -> I 2	16 LITE WAVE	
+Roland	D-70	Orig. Tone -> I 2	17 B-3 WAVE	
+Roland	D-70	Orig. Tone -> I 2	18 SAX WAVE	
+Roland	D-70	Orig. Tone -> I 2	19 BLO WAVE	
+Roland	D-70	Orig. Tone -> I 2	20 SYN.WAVE 1	
+Roland	D-70	Orig. Tone -> I 2	21 SYN.WAVE 2	
+Roland	D-70	Orig. Tone -> I 2	22 SYN.PULSE1	
+Roland	D-70	Orig. Tone -> I 2	23 SYN.PULSE2	
+Roland	D-70	Orig. Tone -> I 2	24 SYN.PULSE3	
+Roland	D-70	Orig. Tone -> I 2	25 SYN.SQUARE	
+Roland	D-70	Orig. Tone -> I 2	26 SYN.TRI	
+Roland	D-70	Orig. Tone -> I 2	27 SYN.SAW 1	
+Roland	D-70	Orig. Tone -> I 2	28 SYN.SAW 2	
+Roland	D-70	Orig. Tone -> I 2	29 SYN.SAW 3	
+Roland	D-70	Orig. Tone -> I 2	30 DIGITAL 1	
+Roland	D-70	Orig. Tone -> I 2	31 DIGITAL 2	
+Roland	D-70	Orig. Tone -> I 2	32 DIGITAL 3	
+Roland	D-70	Orig. Tone -> I 2	33 DIGITAL 4	
+Roland	D-70	Orig. Tone -> I 2	34 DIGITAL 5	
+Roland	D-70	Orig. Tone -> I 2	35 DIGITAL 6	
+Roland	D-70	Orig. Tone -> I 2	36 DIGITAL 7	
+Roland	D-70	Orig. Tone -> I 2	37 DIGITAL 8	
+Roland	D-70	Orig. Tone -> I 2	38 DIGITAL 9	
+Roland	D-70	Orig. Tone -> I 2	39 WHITENOISE	
+Roland	D-70	Orig. Tone -> I 2	40 BREATH	
+Roland	D-70	Orig. Tone -> I 2	41 SPECTRUM 1	
+Roland	D-70	Orig. Tone -> I 2	42 SPECTRUM 2	
+Roland	D-70	Orig. Tone -> I 2	43 NOISE 1	
+Roland	D-70	Orig. Tone -> I 2	44 NOISE 2	
+Roland	D-70	Orig. Tone -> I 3	1 SNAREDRUM1	
+Roland	D-70	Orig. Tone -> I 3	2 SNAREDRUM2	
+Roland	D-70	Orig. Tone -> I 3	3 SNAREDRUM3	
+Roland	D-70	Orig. Tone -> I 3	4 SNAREDRUM4	
+Roland	D-70	Orig. Tone -> I 3	5 SNAREDRUM5	
+Roland	D-70	Orig. Tone -> I 3	6 KICK 1	
+Roland	D-70	Orig. Tone -> I 3	7 KICK 2	
+Roland	D-70	Orig. Tone -> I 3	8 KICK 3	
+Roland	D-70	Orig. Tone -> I 3	9 KICK 4	
+Roland	D-70	Orig. Tone -> I 3	10 TOM 1	
+Roland	D-70	Orig. Tone -> I 3	11 TOM 2	
+Roland	D-70	Orig. Tone -> I 3	12 HI-HAT	
+Roland	D-70	Orig. Tone -> I 3	13 CHINA CYM	
+Roland	D-70	Orig. Tone -> I 3	14 CRASH CYM	
+Roland	D-70	Orig. Tone -> I 3	15 RIDE BELL	
+Roland	D-70	Orig. Tone -> I 3	16 SIDE STICK	
+Roland	D-70	Orig. Tone -> I 3	17 STICKS	
+Roland	D-70	Orig. Tone -> I 3	18 CABASA	
+Roland	D-70	Orig. Tone -> I 3	19 CLAPS	
+Roland	D-70	Orig. Tone -> I 3	20 COWBELL	
+Roland	D-70	Orig. Tone -> I 3	21 808 SNARE	
+Roland	D-70	Orig. Tone -> I 3	22 808 HI-HAT	
+Roland	D-70	Orig. Tone -> I 3	23 808 TOM	
+Roland	D-70	Orig. Tone -> I 3	24 ELEC TOM	
+Roland	D-70	Orig. Tone -> I 3	25 808 CLAVES	
+Roland	D-70	Orig. Tone -> I 3	26 CLICK	
+Roland	D-70	Orig. Tone -> I 3	27 AGOGO	
+Roland	D-70	Orig. Tone -> I 3	28 ORCH HIT	
