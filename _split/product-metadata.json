@@ -36597,6 +36597,222 @@
             ],
             "todo": ""
         },
+        "ce28_string_textures_cdda": {
+            "company": "Zero-G",
+            "product_names": [
+                "Creative Essentials Vol. 28 - String Textures"
+            ],
+            "types": [
+                "Sample Library"
+            ],
+            "formats": [
+                "CDDA"
+            ],
+            "version_names": [
+                "CDDA"
+            ],
+            "tsv_path": "/ZERO_G/CREATIVE_ESSENTIALS/28_STRING_TEXTURES/CDDA.tsv",
+            "release_dates": [
+                "November 1996"
+            ],
+            "notes": "",
+            "contributors": [
+                "stin"
+            ],
+            "todo": "add timestamps"
+        },
+        "ce29_woodwind_brass_cdda": {
+            "company": "Zero-G",
+            "product_names": [
+                "Creative Essentials Vol. 29 - Woodwind and Brass"
+            ],
+            "types": [
+                "Sample Library"
+            ],
+            "formats": [
+                "CDDA"
+            ],
+            "version_names": [
+                "CDDA"
+            ],
+            "tsv_path": "/ZERO_G/CREATIVE_ESSENTIALS/29_WOODWIND_BRASS/CDDA.tsv",
+            "release_dates": [
+                "October 1996"
+            ],
+            "notes": "",
+            "contributors": [
+                "stin"
+            ],
+            "todo": "add timestamps"
+        },
+        "ce29_woodwind_brass_wav": {
+            "company": "Zero-G",
+            "product_names": [
+                "Creative Essentials Vol. 29 - Woodwind and Brass"
+            ],
+            "types": [
+                "Sample Library"
+            ],
+            "formats": [
+                "WAV"
+            ],
+            "version_names": [
+                "WAV"
+            ],
+            "tsv_path": "/ZERO_G/CREATIVE_ESSENTIALS/29_WOODWIND_BRASS/WAV.tsv",
+            "release_dates": [
+                "October 1996"
+            ],
+            "notes": "",
+            "contributors": [
+                "stin"
+            ],
+            "todo": ""
+        },
+        "ce30_orchestral_flavours_cdda": {
+            "company": "Zero-G",
+            "product_names": [
+                "Creative Essentials Vol. 30 - Orchestral Flavours"
+            ],
+            "types": [
+                "Sample Library"
+            ],
+            "formats": [
+                "CDDA"
+            ],
+            "version_names": [
+                "CDDA"
+            ],
+            "tsv_path": "/ZERO_G/CREATIVE_ESSENTIALS/30_ORCHESTRAL_FLAVOURS/CDDA.tsv",
+            "release_dates": [
+                "November 1996"
+            ],
+            "notes": "",
+            "contributors": [
+                "stin"
+            ],
+            "todo": "add timestamps"
+        },
+        "ce30_orchestral_flavours_wav": {
+            "company": "Zero-G",
+            "product_names": [
+                "Creative Essentials Vol. 30 - Orchestral Flavours"
+            ],
+            "types": [
+                "Sample Library"
+            ],
+            "formats": [
+                "WAV"
+            ],
+            "version_names": [
+                "WAV"
+            ],
+            "tsv_path": "/ZERO_G/CREATIVE_ESSENTIALS/30_ORCHESTRAL_FLAVOURS/WAV.tsv",
+            "release_dates": [
+                "November 1996"
+            ],
+            "notes": "",
+            "contributors": [
+                "stin"
+            ],
+            "todo": ""
+        },
+        "ce31_jungle_frenzy2_cdda": {
+            "company": "Zero-G",
+            "product_names": [
+                "Creative Essentials Vol. 31 - Jungle Frenzy 2"
+            ],
+            "types": [
+                "Sample Library"
+            ],
+            "formats": [
+                "CDDA"
+            ],
+            "version_names": [
+                "CDDA"
+            ],
+            "tsv_path": "/ZERO_G/CREATIVE_ESSENTIALS/31_JUNGLE_FRENZY2/CDDA.tsv",
+            "release_dates": [
+                "September 1998"
+            ],
+            "notes": "",
+            "contributors": [
+                "stin"
+            ],
+            "todo": "add timestamps"
+        },
+        "ce31_jungle_frenzy2_wav": {
+            "company": "Zero-G",
+            "product_names": [
+                "Creative Essentials Vol. 31 - Jungle Frenzy 2"
+            ],
+            "types": [
+                "Sample Library"
+            ],
+            "formats": [
+                "WAV"
+            ],
+            "version_names": [
+                "WAV"
+            ],
+            "tsv_path": "/ZERO_G/CREATIVE_ESSENTIALS/31_JUNGLE_FRENZY2/WAV.tsv",
+            "release_dates": [
+                "September 1998"
+            ],
+            "notes": "",
+            "contributors": [
+                "stin"
+            ],
+            "todo": ""
+        },
+        "ce32_cuckooland_ambience_cdda": {
+            "company": "Zero-G",
+            "product_names": [
+                "Creative Essentials Vol. 32 - Cuckooland - Ambience"
+            ],
+            "types": [
+                "Sample Library"
+            ],
+            "formats": [
+                "CDDA"
+            ],
+            "version_names": [
+                "CDDA"
+            ],
+            "tsv_path": "/ZERO_G/CREATIVE_ESSENTIALS/32_CUCKOOLAND_AMBIENCE/CDDA.tsv",
+            "release_dates": [
+                "February 1999 or before"
+            ],
+            "notes": "",
+            "contributors": [
+                "stin"
+            ],
+            "todo": "add timestamps"
+        },
+        "ce32_cuckooland_ambience_wav": {
+            "company": "Zero-G",
+            "product_names": [
+                "Creative Essentials Vol. 32 - Cuckooland - Ambience"
+            ],
+            "types": [
+                "Sample Library"
+            ],
+            "formats": [
+                "WAV"
+            ],
+            "version_names": [
+                "WAV"
+            ],
+            "tsv_path": "/ZERO_G/CREATIVE_ESSENTIALS/32_CUCKOOLAND_AMBIENCE/WAV.tsv",
+            "release_dates": [
+                "February 1999 or before"
+            ],
+            "notes": "",
+            "contributors": [
+                "stin"
+            ],
+            "todo": ""
+        },
         "datafile_akai": {
             "company": "Zero-G",
             "product_names": [
