@@ -19286,6 +19286,31 @@
         }
     },
     "roland": {
+        "a90ex": {
+            "company": "Roland",
+            "product_names": [
+                "A-90EX",
+                "VE-RD1"
+            ],
+            "types": [
+                "Hardware Synth"
+            ],
+            "formats": [
+                "Keyboard"
+            ],
+            "version_names": [
+                ""
+            ],
+            "tsv_path": "/ROLAND/A90EX.tsv",
+            "release_dates": [
+                "1995"
+            ],
+            "notes": "",
+            "contributors": [
+                "stin"
+            ],
+            "todo": ""
+        },
         "boutique_d05": {
             "company": "Roland",
             "product_names": [
