@@ -23194,6 +23194,30 @@
             ],
             "todo": ""
         },
+        "mc505": {
+            "company": "Roland",
+            "product_names": [
+                "MC-505"
+            ],
+            "types": [
+                "Hardware Synth"
+            ],
+            "formats": [
+                "Desktop"
+            ],
+            "version_names": [
+                ""
+            ],
+            "tsv_path": "/ROLAND/MC505.tsv",
+            "release_dates": [
+                "1997"
+            ],
+            "notes": "",
+            "contributors": [
+                "stin"
+            ],
+            "todo": "add Patterns and RPS Sets"
+        },
         "mc909": {
             "company": "Roland",
             "product_names": [
