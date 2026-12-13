@@ -1,0 +1,453 @@
+Roland	MC-303	TONE -> t01	01 Lead TB 1	
+Roland	MC-303	TONE -> t01	02 Lead TB 2	
+Roland	MC-303	TONE -> t01	03 Wow TB	
+Roland	MC-303	TONE -> t01	04 Lead TB 3	
+Roland	MC-303	TONE -> t01	05 MG Saw	
+Roland	MC-303	TONE -> t01	06 Voc.Saw	
+Roland	MC-303	TONE -> t01	07 Cheese Saw	
+Roland	MC-303	TONE -> t01	08 Saw Lead	
+Roland	MC-303	TONE -> t01	09 Calc.Saw	
+Roland	MC-303	TONE -> t01	10 OB2 Saw 1	
+Roland	MC-303	TONE -> t01	11 Juno6 Saw	
+Roland	MC-303	TONE -> t01	12 JP8 Pls.1	
+Roland	MC-303	TONE -> t01	13 MG Pls.1	
+Roland	MC-303	TONE -> t01	14 Flicker Pls.	
+Roland	MC-303	TONE -> t01	15 Tri Lead1	
+Roland	MC-303	TONE -> t01	16 Tri Lead2	
+Roland	MC-303	TONE -> t01	17 PR5 Squ.1	
+Roland	MC-303	TONE -> t01	18 JU2 SubOsc.	
+Roland	MC-303	TONE -> t01	19 Frog Wave	
+Roland	MC-303	TONE -> t01	20 Seq.Synth	
+Roland	MC-303	TONE -> t01	21 Polysynth	
+Roland	MC-303	TONE -> t01	22 JP8 Pls.2	
+Roland	MC-303	TONE -> t01	23 JP8 Squ.	
+Roland	MC-303	TONE -> t01	24 260 Pls.90	
+Roland	MC-303	TONE -> t01	25 Reso.Pls.	
+Roland	MC-303	TONE -> t01	26 Reso.Stack	
+Roland	MC-303	TONE -> t01	27 Soft Lead	
+Roland	MC-303	TONE -> t01	28 8DV Saw 1	
+Roland	MC-303	TONE -> t01	29 PR5 Saw 1	
+Roland	MC-303	TONE -> t01	30 D50 Saw	
+Roland	MC-303	TONE -> t01	31 MG Sweep	
+Roland	MC-303	TONE -> t01	32 Sweep Lead	
+Roland	MC-303	TONE -> t01	33 Vocorderman	
+Roland	MC-303	TONE -> t01	34 4th Lead 1	
+Roland	MC-303	TONE -> t01	35 4th Lead 2	
+Roland	MC-303	TONE -> t02	01 Normal TB	
+Roland	MC-303	TONE -> t02	02 Dist.TB 1	
+Roland	MC-303	TONE -> t02	03 Dist.TB 2	
+Roland	MC-303	TONE -> t02	04 Acid TB 1	
+Roland	MC-303	TONE -> t02	05 Acid TB 2	
+Roland	MC-303	TONE -> t02	06 Acid TB 3	
+Roland	MC-303	TONE -> t02	07 Acid TB 4	
+Roland	MC-303	TONE -> t02	08 101 Bass 1	
+Roland	MC-303	TONE -> t02	09 101 Bass 2	
+Roland	MC-303	TONE -> t02	10 101 Bass 3	
+Roland	MC-303	TONE -> t02	11 House Bass	
+Roland	MC-303	TONE -> t02	12 Sine Bass	
+Roland	MC-303	TONE -> t02	13 Dub Bass	
+Roland	MC-303	TONE -> t02	14 Pizz.Bass	
+Roland	MC-303	TONE -> t02	15 MG Bass 1	
+Roland	MC-303	TONE -> t02	16 MG Bass 2	
+Roland	MC-303	TONE -> t02	17 MG Bass 3	
+Roland	MC-303	TONE -> t02	18 MG Bass 4	
+Roland	MC-303	TONE -> t02	19 FM Super Bs	
+Roland	MC-303	TONE -> t02	20 Cheese Bass	
+Roland	MC-303	TONE -> t02	21 Syn.SB Bass	
+Roland	MC-303	TONE -> t02	22 Blip Bass	
+Roland	MC-303	TONE -> t02	23 KGP Bass	
+Roland	MC-303	TONE -> t02	24 TBMG Bass 1	
+Roland	MC-303	TONE -> t02	25 MG Bass5	
+Roland	MC-303	TONE -> t02	26 JPMG Bass	
+Roland	MC-303	TONE -> t02	27 Click Bass	
+Roland	MC-303	TONE -> t02	28 KMP Bass	
+Roland	MC-303	TONE -> t02	29 Osc.Bass	
+Roland	MC-303	TONE -> t02	30 Reso.Bass	
+Roland	MC-303	TONE -> t02	31 Wow MG Bass	
+Roland	MC-303	TONE -> t02	32 Wow 101 Bass	
+Roland	MC-303	TONE -> t02	33 Sweep Wow Bass	
+Roland	MC-303	TONE -> t02	34 MG 5th Bass	
+Roland	MC-303	TONE -> t02	35 Doom Bass	
+Roland	MC-303	TONE -> t02	36 Rubber Bass 1	
+Roland	MC-303	TONE -> t02	37 Rubber Bass 2	
+Roland	MC-303	TONE -> t02	38 Acid Bass	
+Roland	MC-303	TONE -> t02	39 Bubble Bass	
+Roland	MC-303	TONE -> t02	40 Organ Bass	
+Roland	MC-303	TONE -> t03	01 Ac.Bass 1	
+Roland	MC-303	TONE -> t03	02 Ac.Bass 2	
+Roland	MC-303	TONE -> t03	03 Fingered Bs 1	
+Roland	MC-303	TONE -> t03	04 Fingered Bs 2	
+Roland	MC-303	TONE -> t03	05 Picked Bass 1	
+Roland	MC-303	TONE -> t03	06 Dust Pick Bass	
+Roland	MC-303	TONE -> t03	07 Picked Bass 2	
+Roland	MC-303	TONE -> t03	08 Fretless Bass	
+Roland	MC-303	TONE -> t03	09 Slap Bass 1	
+Roland	MC-303	TONE -> t04	01 Syn.Stack 1	
+Roland	MC-303	TONE -> t04	02 Oct.Stack	
+Roland	MC-303	TONE -> t04	03 Syn.Stack 2	
+Roland	MC-303	TONE -> t04	04 Saw Stack	
+Roland	MC-303	TONE -> t04	05 Syn.SB 1	
+Roland	MC-303	TONE -> t04	06 Syn.SB 2	
+Roland	MC-303	TONE -> t04	07 Brass Perc.	
+Roland	MC-303	TONE -> t04	08 Dirty SB	
+Roland	MC-303	TONE -> t05	01 Atmosphere	
+Roland	MC-303	TONE -> t05	02 Feed Back Wave	
+Roland	MC-303	TONE -> t05	03 X-MOD	
+Roland	MC-303	TONE -> t05	04 Pacifica	
+Roland	MC-303	TONE -> t05	05 7th Atom	
+Roland	MC-303	TONE -> t05	06 Outer Space	
+Roland	MC-303	TONE -> t05	07 Rev.Atom	
+Roland	MC-303	TONE -> t05	08 2.2 Pad	
+Roland	MC-303	TONE -> t05	09 Jungle Pad	
+Roland	MC-303	TONE -> t05	10 Psycho Pad	
+Roland	MC-303	TONE -> t05	11 Pipe Pad	
+Roland	MC-303	TONE -> t05	12 Ambient Pad	
+Roland	MC-303	TONE -> t05	13 Flanger Pad	
+Roland	MC-303	TONE -> t05	14 Bell Pad	
+Roland	MC-303	TONE -> t05	15 7th Bell Pad	
+Roland	MC-303	TONE -> t05	16 Fantasia	
+Roland	MC-303	TONE -> t05	17 Crystal	
+Roland	MC-303	TONE -> t05	18 Exo.Bell Pad	
+Roland	MC-303	TONE -> t05	19 Echo Bell	
+Roland	MC-303	TONE -> t05	20 Warm Pad	
+Roland	MC-303	TONE -> t05	21 Soundtrack	
+Roland	MC-303	TONE -> t05	22 Oct.Pad	
+Roland	MC-303	TONE -> t05	23 OB Str. Pad	
+Roland	MC-303	TONE -> t05	24 X-MOD Pad	
+Roland	MC-303	TONE -> t05	25 Sweep Pad 1	
+Roland	MC-303	TONE -> t05	26 Sweep Pad 2	
+Roland	MC-303	TONE -> t05	27 OB Soft Pad	
+Roland	MC-303	TONE -> t05	28 Goblin	
+Roland	MC-303	TONE -> t05	29 Echo Drops	
+Roland	MC-303	TONE -> t05	30 Random Pad	
+Roland	MC-303	TONE -> t05	31 LFO Sweep	
+Roland	MC-303	TONE -> t05	32 Horror Pad	
+Roland	MC-303	TONE -> t05	33 Pulse Key Pad	
+Roland	MC-303	TONE -> t06	01 Real Strings 1	
+Roland	MC-303	TONE -> t06	02 Real Strings 2	
+Roland	MC-303	TONE -> t06	03 Auh Strings	
+Roland	MC-303	TONE -> t06	04 Hi Strings	
+Roland	MC-303	TONE -> t06	05 Syn.Strings 1	
+Roland	MC-303	TONE -> t06	06 Syn.Strings 2	
+Roland	MC-303	TONE -> t06	07 Syn.Strings 3	
+Roland	MC-303	TONE -> t06	08 Noise Strings	
+Roland	MC-303	TONE -> t06	09 RND Strings	
+Roland	MC-303	TONE -> t06	10 LFO Strings	
+Roland	MC-303	TONE -> t06	11 Slow Strings	
+Roland	MC-303	TONE -> t06	12 Slow SynStr.	
+Roland	MC-303	TONE -> t06	13 Pizzicato Str.	
+Roland	MC-303	TONE -> t07	01 Choir Auhs	
+Roland	MC-303	TONE -> t07	02 Space Voice	
+Roland	MC-303	TONE -> t07	03 Sweepvox	
+Roland	MC-303	TONE -> t07	04 Synthvox 1	
+Roland	MC-303	TONE -> t07	05 Auh	
+Roland	MC-303	TONE -> t07	06 Synthvox 2	
+Roland	MC-303	TONE -> t07	07 Leadvox	
+Roland	MC-303	TONE -> t07	08 Auh Auh	
+Roland	MC-303	TONE -> t07	09 Sky Vox	
+Roland	MC-303	TONE -> t07	10 Auhbient	
+Roland	MC-303	TONE -> t07	11 Vibravox	
+Roland	MC-303	TONE -> t07	12 Noisevox	
+Roland	MC-303	TONE -> t08	01 UFO FX	
+Roland	MC-303	TONE -> t08	02 Saw in Saw	
+Roland	MC-303	TONE -> t08	03 Feed Bell	
+Roland	MC-303	TONE -> t08	04 Abduction	
+Roland	MC-303	TONE -> t08	05 Loop Sweep	
+Roland	MC-303	TONE -> t08	06 UP FX	
+Roland	MC-303	TONE -> t08	07 Robocorder	
+Roland	MC-303	TONE -> t08	08 Noise Grow	
+Roland	MC-303	TONE -> t08	09 LFO Techno	
+Roland	MC-303	TONE -> t08	10 Calculating	
+Roland	MC-303	TONE -> t08	11 Emergency!	
+Roland	MC-303	TONE -> t08	12 FX Beats	
+Roland	MC-303	TONE -> t08	13 Analog FX	
+Roland	MC-303	TONE -> t08	14 Transformer	
+Roland	MC-303	TONE -> t08	15 Dusty Scratch	
+Roland	MC-303	TONE -> t08	16 Space Worms	
+Roland	MC-303	TONE -> t08	17 Winky FX	
+Roland	MC-303	TONE -> t09	01 PR5 Noise1	
+Roland	MC-303	TONE -> t09	02 PR5 Noise2	
+Roland	MC-303	TONE -> t09	03 Pink Noise	
+Roland	MC-303	TONE -> t09	04 White Noise	
+Roland	MC-303	TONE -> t09	05 Bomb Wind	
+Roland	MC-303	TONE -> t09	06 Syn.Wind	
+Roland	MC-303	TONE -> t09	07 Vinyl Noise	
+Roland	MC-303	TONE -> t09	08 Noise Snare	
+Roland	MC-303	TONE -> t09	09 Explosion	
+Roland	MC-303	TONE -> t09	10 Pink Bomb	
+Roland	MC-303	TONE -> t10	01 Ac.Piano	
+Roland	MC-303	TONE -> t10	02 Bright Piano	
+Roland	MC-303	TONE -> t10	03 E.Piano 1	
+Roland	MC-303	TONE -> t10	04 E.Piano 2	
+Roland	MC-303	TONE -> t10	05 E.Piano 3	
+Roland	MC-303	TONE -> t10	06 E.Piano 4	
+Roland	MC-303	TONE -> t10	07 Org.E.Piano	
+Roland	MC-303	TONE -> t10	08 Noise Piano	
+Roland	MC-303	TONE -> t10	09 Clav.	
+Roland	MC-303	TONE -> t10	10 Ana.Clav.	
+Roland	MC-303	TONE -> t10	11 Digi.Clav.	
+Roland	MC-303	TONE -> t11	01 Organ 1	
+Roland	MC-303	TONE -> t11	02 Lp-Hp Organ	
+Roland	MC-303	TONE -> t11	03 Organ 2	
+Roland	MC-303	TONE -> t11	04 Percsv Organ	
+Roland	MC-303	TONE -> t11	05 Slow Organ	
+Roland	MC-303	TONE -> t11	06 Smokey Org.Chrd	
+Roland	MC-303	TONE -> t11	07 Organ Chord	
+Roland	MC-303	TONE -> t11	08 '60s Organ	
+Roland	MC-303	TONE -> t11	09 Dist.Organ	
+Roland	MC-303	TONE -> t11	10 Church Org.1	
+Roland	MC-303	TONE -> t11	11 Organ Loop	
+Roland	MC-303	TONE -> t11	12 LF-Organ	
+Roland	MC-303	TONE -> t12	01 Glockenspiel	
+Roland	MC-303	TONE -> t12	02 Vibraphone	
+Roland	MC-303	TONE -> t12	03 Beat Glocken	
+Roland	MC-303	TONE -> t12	04 Marimba	
+Roland	MC-303	TONE -> t12	05 Timpani	
+Roland	MC-303	TONE -> t12	06 Steel Drums	
+Roland	MC-303	TONE -> t12	07 Sqr.Perc.	
+Roland	MC-303	TONE -> t12	08 Juno Bell	
+Roland	MC-303	TONE -> t12	09 MG Perc	
+Roland	MC-303	TONE -> t12	10 Perc.Glass	
+Roland	MC-303	TONE -> t13	01 Tubular-bell	
+Roland	MC-303	TONE -> t13	02 Vib. Bell	
+Roland	MC-303	TONE -> t13	03 7th Bells	
+Roland	MC-303	TONE -> t13	04 Ring Bell	
+Roland	MC-303	TONE -> t13	05 Digi.Bell 1	
+Roland	MC-303	TONE -> t13	06 Ring Mod.	
+Roland	MC-303	TONE -> t13	07 Digi.Bell 2	
+Roland	MC-303	TONE -> t13	08 Dirty Bell 1	
+Roland	MC-303	TONE -> t13	09 Dirty Bell 2	
+Roland	MC-303	TONE -> t13	10 Digi.Bell 3	
+Roland	MC-303	TONE -> t14	01 Steel Str.Gt.	
+Roland	MC-303	TONE -> t14	02 12str.Guitar	
+Roland	MC-303	TONE -> t14	03 Jazz Guitar	
+Roland	MC-303	TONE -> t14	04 Clean Guitar	
+Roland	MC-303	TONE -> t14	05 Distortion Gt.	
+Roland	MC-303	TONE -> t14	06 Gt.Harmonics	
+Roland	MC-303	TONE -> t14	07 Acid Guitar 1	
+Roland	MC-303	TONE -> t14	08 Acid Guitar 2	
+Roland	MC-303	TONE -> t14	09 Jazz Steel Guitar	
+Roland	MC-303	TONE -> t14	10 Sitar Guitar	
+Roland	MC-303	TONE -> t14	11 Wah Guitar	
+Roland	MC-303	TONE -> t15	01 Brass 1	
+Roland	MC-303	TONE -> t15	02 Bright Brass 1	
+Roland	MC-303	TONE -> t15	03 Bright Brass 2	
+Roland	MC-303	TONE -> t15	04 Brass&Strings	
+Roland	MC-303	TONE -> t15	05 SB Brass Sect.	
+Roland	MC-303	TONE -> t15	06 ST Brass Sect.	
+Roland	MC-303	TONE -> t15	07 OB Brass	
+Roland	MC-303	TONE -> t15	08 Hybrid Brs.	
+Roland	MC-303	TONE -> t15	09 4th Brass	
+Roland	MC-303	TONE -> t16	01 Synth Brass 1	
+Roland	MC-303	TONE -> t16	02 Synth Brass 2	
+Roland	MC-303	TONE -> t16	03 Bright Syn.Brs 1	
+Roland	MC-303	TONE -> t16	04 Bright Syn.Brs 2	
+Roland	MC-303	TONE -> t16	05 Warm Brass 1	
+Roland	MC-303	TONE -> t16	06 Stack Brass 1	
+Roland	MC-303	TONE -> t16	07 Warm Brass 2	
+Roland	MC-303	TONE -> t16	08 Strings Brass	
+Roland	MC-303	TONE -> t16	09 Warm Brass 3	
+Roland	MC-303	TONE -> t16	10 Stack Brass 2	
+Roland	MC-303	TONE -> t16	11 Trumpet	
+Roland	MC-303	TONE -> t16	12 Muted Trumpet	
+Roland	MC-303	TONE -> t16	13 Sax&Trumpet	
+Roland	MC-303	TONE -> t16	14 Alto Sax	
+Roland	MC-303	TONE -> t16	15 Baritone Sax	
+Roland	MC-303	TONE -> t16	16 Bright Sax	
+Roland	MC-303	TONE -> t16	17 Flute	
+Roland	MC-303	TONE -> t16	18 Pan Flute	
+Roland	MC-303	TONE -> t16	19 Afro Flute	
+Roland	MC-303	TONE -> t16	20 Pipe Lead 1	
+Roland	MC-303	TONE -> t16	21 Pipe Lead 2	
+Roland	MC-303	TONE -> t16	22 Shakuhachi	
+Roland	MC-303	TONE -> t17	01 Sitar 1	
+Roland	MC-303	TONE -> t17	02 Sitar 2	
+Roland	MC-303	TONE -> t17	03 Kalimba	
+Roland	MC-303	TONE -> t17	04 Bagpipe	
+Roland	MC-303	TONE -> t18	01 MG Blip 1	
+Roland	MC-303	TONE -> t18	02 Rev.Blip	
+Roland	MC-303	TONE -> t18	03 MG Blip 2	
+Roland	MC-303	TONE -> t18	04 Syn.Perc	
+Roland	MC-303	TONE -> t18	05 Powa	
+Roland	MC-303	TONE -> t18	06 Douby	
+Roland	MC-303	TONE -> t18	07 P-Mod Perc	
+Roland	MC-303	TONE -> t18	08 Bam Hit	
+Roland	MC-303	TONE -> t18	09 Bit Hit	
+Roland	MC-303	TONE -> t18	10 Orch. Hit	
+Roland	MC-303	TONE -> t18	11 BF Hit	
+Roland	MC-303	TONE -> t18	12 Organ Hit	
+Roland	MC-303	TONE -> t18	13 Bim Hit	
+Roland	MC-303	TONE -> t18	14 Dist.Hit	
+Roland	MC-303	TONE -> t18	15 Brass Fall	
+Roland	MC-303	TONE -> t18	16 Strings Hit	
+Roland	MC-303	TONE -> t18	17 Space Frog	
+Roland	MC-303	TONE -> t18	18 Hoo!	
+Roland	MC-303	TONE -> t18	19 Ha!	
+Roland	MC-303	TONE -> t18	20 Afro Feet	
+Roland	MC-303	TONE -> t18	21 Breath 3	
+Roland	MC-303	TONE -> t18	22 Scratch Rwnd	
+Roland	MC-303	TONE -> t18	23 Scratch Push	
+Roland	MC-303	TONE -> t18	24 Scratch Pull	
+Roland	MC-303	TONE -> t18	25 Tape Rewind	
+Roland	MC-303	TONE -> t18	26 Vinyl Stop	
+Roland	MC-303	TONE -> t19	01 Starship	
+Roland	MC-303	TONE -> t19	02 Burst Noise	
+Roland	MC-303	TONE -> t19	03 Laser-gun	
+Roland	MC-303	TONE -> t19	04 Seashore	
+Roland	MC-303	TONE -> t19	05 Rain	
+Roland	MC-303	TONE -> t19	06 Thunder	
+Roland	MC-303	TONE -> t19	07 Wind	
+Roland	MC-303	TONE -> t19	08 Stream	
+Roland	MC-303	TONE -> t19	09 Bubble	
+Roland	MC-303	TONE -> t19	10 Bird	
+Roland	MC-303	TONE -> t19	11 Low Bird	
+Roland	MC-303	TONE -> t19	12 Telephone	
+Roland	MC-303	TONE -> t19	13 Gun Shot	
+Roland	MC-303	TONE -> t19	14 Machine-gun	
+Roland	MC-303	TONE -> t19	15 Car-Pass	
+Roland	MC-303	TONE -> t19	16 Car-Crash	
+Roland	MC-303	TONE -> t19	17 Siren	
+Roland	MC-303	TONE -> t19	18 Jetplane	
+Roland	MC-303	TONE -> t19	19 Helicopter	
+Roland	MC-303	TONE -> t19	20 Laughing	
+Roland	MC-303	TONE -> t19	21 Screaming	
+Roland	MC-303	TONE -> t19	22 Punch	
+Roland	MC-303	TONE -> t19	23 Heart Beat	
+Roland	MC-303	TONE -> t19	24 Applause	
+Roland	MC-303	TONE -> t20	01 909 Tom	
+Roland	MC-303	TONE -> t20	02 Synth Tom	
+Roland	MC-303	TONE -> t20	03 808 Tom	
+Roland	MC-303	TONE -> t20	04 Elec. Tom	
+Roland	MC-303	TONE -> t20	05 Ac.Tom	
+Roland	MC-303	TONE -> t20	06 78 Tom	
+Roland	MC-303	TONE -> t20	07 Hi Bongo Mute	
+Roland	MC-303	TONE -> t20	08 Hi Bongo Open	
+Roland	MC-303	TONE -> t20	09 Lo Bongo Mute	
+Roland	MC-303	TONE -> t20	10 Lo Bongo Open	
+Roland	MC-303	TONE -> t20	11 Hi Conga Slap	
+Roland	MC-303	TONE -> t20	12 Hi Conga Mute	
+Roland	MC-303	TONE -> t20	13 Hi Conga Open	
+Roland	MC-303	TONE -> t20	14 Hi Conga Mute	
+Roland	MC-303	TONE -> t20	15 Lo Conga Open	
+Roland	MC-303	TONE -> t20	16 808 Conga	
+Roland	MC-303	TONE -> t20	17 Mute Surdo	
+Roland	MC-303	TONE -> t20	18 Open Surdo	
+Roland	MC-303	TONE -> t20	19 Open Pandeiro	
+Roland	MC-303	TONE -> t20	20 Mute Pandeiro	
+Roland	MC-303	TONE -> t20	21 Mute Cuica	
+Roland	MC-303	TONE -> t20	22 Open Cuica	
+Roland	MC-303	TONE -> t20	23 Timbale	
+Roland	MC-303	TONE -> t20	24 Tablabaya	
+Roland	MC-303	TONE -> t20	25 Udo	
+Roland	MC-303	TONE -> t20	26 Latin Menu	
+Roland	MC-303	TONE -> t21	01 Jungle Tamb.	
+Roland	MC-303	TONE -> t21	02 Tambourine	
+Roland	MC-303	TONE -> t21	03 Hit Tamb.	
+Roland	MC-303	TONE -> t21	04 Shake Tamb.	
+Roland	MC-303	TONE -> t21	05 78 Tamb.	
+Roland	MC-303	TONE -> t21	06 Cowbell	
+Roland	MC-303	TONE -> t21	07 808 Cowbell	
+Roland	MC-303	TONE -> t21	08 78 Cowbell	
+Roland	MC-303	TONE -> t21	09 Mute Triangle	
+Roland	MC-303	TONE -> t21	10 Open Triangle	
+Roland	MC-303	TONE -> t21	11 Agogo	
+Roland	MC-303	TONE -> t21	12 78 Metal Beat	
+Roland	MC-303	TONE -> t21	13 Jingle Bell	
+Roland	MC-303	TONE -> t21	14 Bell Tree	
+Roland	MC-303	TONE -> t21	15 Wind-chime	
+Roland	MC-303	TONE -> t22	01 Maracas	
+Roland	MC-303	TONE -> t22	02 808 Maracas	
+Roland	MC-303	TONE -> t22	03 Cabasa Up	
+Roland	MC-303	TONE -> t22	04 Cabasa Down	
+Roland	MC-303	TONE -> t22	05 626 Shaker	
+Roland	MC-303	TONE -> t22	06 Short Whistle	
+Roland	MC-303	TONE -> t22	07 Long Whistle	
+Roland	MC-303	TONE -> t22	08 Short Guiro	
+Roland	MC-303	TONE -> t22	09 Long Guiro	
+Roland	MC-303	TONE -> t22	10 78 Guiro	
+Roland	MC-303	TONE -> t22	11 Click Noise	
+Roland	MC-303	TONE -> t22	12 909 Rim Shot	
+Roland	MC-303	TONE -> t22	13 808 Rim Shot	
+Roland	MC-303	TONE -> t22	14 Rim Shot	
+Roland	MC-303	TONE -> t22	15 Hyoshigi	
+Roland	MC-303	TONE -> t22	16 Claves	
+Roland	MC-303	TONE -> t22	17 808 Claves	
+Roland	MC-303	TONE -> t22	18 Wood Block	
+Roland	MC-303	TONE -> t22	19 Vibra-slap	
+Roland	MC-303	TONE -> t23	01 Real CH 1	
+Roland	MC-303	TONE -> t23	02 Real PH 1	
+Roland	MC-303	TONE -> t23	03 Real OH 1	
+Roland	MC-303	TONE -> t23	04 Room CH	
+Roland	MC-303	TONE -> t23	05 Room OH	
+Roland	MC-303	TONE -> t23	06 Real CH 2	
+Roland	MC-303	TONE -> t23	07 Real PH 2	
+Roland	MC-303	TONE -> t23	08 Real OH 2	
+Roland	MC-303	TONE -> t23	09 808 CH	
+Roland	MC-303	TONE -> t23	10 808 OH	
+Roland	MC-303	TONE -> t23	11 78 CH	
+Roland	MC-303	TONE -> t23	12 78 OH	
+Roland	MC-303	TONE -> t23	13 707 CH	
+Roland	MC-303	TONE -> t23	14 707 OH	
+Roland	MC-303	TONE -> t23	15 606 CH	
+Roland	MC-303	TONE -> t23	16 909 CH 1	
+Roland	MC-303	TONE -> t23	17 909 CH 2	
+Roland	MC-303	TONE -> t23	18 909 OH	
+Roland	MC-303	TONE -> t23	19 909 Dist.Oh	
+Roland	MC-303	TONE -> t24	01 909 Crash	
+Roland	MC-303	TONE -> t24	02 808 Cymbal	
+Roland	MC-303	TONE -> t24	03 909 Ride Cym.	
+Roland	MC-303	TONE -> t24	04 Ride Cymbal	
+Roland	MC-303	TONE -> t24	05 Ride Bell	
+Roland	MC-303	TONE -> t24	06 Asian Gong	
+Roland	MC-303	TONE -> t24	07 Reverse Cymbal	
+Roland	MC-303	TONE -> t25	01 808 Clap	
+Roland	MC-303	TONE -> t25	02 Finger Snap	
+Roland	MC-303	TONE -> t25	03 Hip Clap	
+Roland	MC-303	TONE -> t25	04 Shake & Light Clap	
+Roland	MC-303	TONE -> t25	05 Rap & Real Clap	
+Roland	MC-303	TONE -> t25	06 909 & Harp Clap	
+Roland	MC-303	TONE -> t25	07 HC2 & 707 Clap	
+Roland	MC-303	TONE -> t26	01 Funky Ghost	
+Roland	MC-303	TONE -> t26	02 Clap SD	
+Roland	MC-303	TONE -> t26	03 Fat SD	
+Roland	MC-303	TONE -> t26	04 Tight SD	
+Roland	MC-303	TONE -> t26	05 909 SD	
+Roland	MC-303	TONE -> t26	06 808 SD	
+Roland	MC-303	TONE -> t26	07 Elec. SD	
+Roland	MC-303	TONE -> t26	08 80809 SD	
+Roland	MC-303	TONE -> t26	09 Slap	
+Roland	MC-303	TONE -> t26	10 Blip SD	
+Roland	MC-303	TONE -> t27	01 Rim SD Kit	
+Roland	MC-303	TONE -> t27	02 Jngl.SD Kit 1	
+Roland	MC-303	TONE -> t27	03 Jngl.SD Kit 2	
+Roland	MC-303	TONE -> t27	04 Mute SD Kit	
+Roland	MC-303	TONE -> t27	05 Funky SD Kit	
+Roland	MC-303	TONE -> t27	06 Rap SD Kit	
+Roland	MC-303	TONE -> t27	07 Dry SD Kit	
+Roland	MC-303	TONE -> t27	08 Brush Tap	
+Roland	MC-303	TONE -> t27	09 Brush Slap	
+Roland	MC-303	TONE -> t27	10 Brush Swirl	
+Roland	MC-303	TONE -> t27	11 909 SD Kit	
+Roland	MC-303	TONE -> t27	12 808 SD Kit 1	
+Roland	MC-303	TONE -> t27	13 Hyper SD Kit	
+Roland	MC-303	TONE -> t27	14 FX SD Kit	
+Roland	MC-303	TONE -> t27	15 808 SD Kit 2	
+Roland	MC-303	TONE -> t27	16 606 SD Kit	
+Roland	MC-303	TONE -> t28	01 Blip BD	
+Roland	MC-303	TONE -> t28	02 Cave BD	
+Roland	MC-303	TONE -> t28	03 808 BD 1	
+Roland	MC-303	TONE -> t28	04 808 BD 2	
+Roland	MC-303	TONE -> t28	05 Elec.BD	
+Roland	MC-303	TONE -> t28	06 Afro Feet BD	
+Roland	MC-303	Rhythm set	d01 TR909 Set	
+Roland	MC-303	Rhythm set	d02 TR808&Elec.Set	
+Roland	MC-303	Rhythm set	d03 CR78&TR606 Set	
+Roland	MC-303	Rhythm set	d04 Jazz Set	
+Roland	MC-303	Rhythm set	d05 Brush Set	
+Roland	MC-303	Rhythm set	d06 Jungle Set	
+Roland	MC-303	Rhythm set	d07 House Set	
+Roland	MC-303	Rhythm set	d08 Techno Set1	
+Roland	MC-303	Rhythm set	d09 Techno Set2	
+Roland	MC-303	Rhythm set	d10 Techno Set3	
+Roland	MC-303	Rhythm set	d11 Abstract Set	
+Roland	MC-303	Rhythm set	d12 HipHop Set	

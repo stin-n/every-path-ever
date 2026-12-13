@@ -23194,6 +23194,30 @@
             ],
             "todo": ""
         },
+        "mc303": {
+            "company": "Roland",
+            "product_names": [
+                "MC-303"
+            ],
+            "types": [
+                "Hardware Synth"
+            ],
+            "formats": [
+                "Desktop"
+            ],
+            "version_names": [
+                ""
+            ],
+            "tsv_path": "/ROLAND/MC303.tsv",
+            "release_dates": [
+                "1996"
+            ],
+            "notes": "",
+            "contributors": [
+                "stin"
+            ],
+            "todo": "add Patterns"
+        },
         "mc505": {
             "company": "Roland",
             "product_names": [
