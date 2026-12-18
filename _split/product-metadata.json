@@ -23266,6 +23266,30 @@
             ],
             "todo": ""
         },
+        "cloud_cr78": {
+            "company": "Roland Cloud",
+            "product_names": [
+                "CR-78 CompuRhythm"
+            ],
+            "types": [
+                "Software Instrument Plugin"
+            ],
+            "formats": [
+                ""
+            ],
+            "version_names": [
+                ""
+            ],
+            "tsv_path": "/ROLAND/ROLAND_CLOUD/CR78.tsv",
+            "release_dates": [
+                "January 20, 2026"
+            ],
+            "notes": "",
+            "contributors": [
+                "stin"
+            ],
+            "todo": ""
+        },
         "cloud_d50": {
             "company": "Roland Cloud",
             "product_names": [
@@ -23291,6 +23315,54 @@
             ],
             "todo": ""
         },
+        "cloud_earth_electric_piano": {
+            "company": "Roland Cloud",
+            "product_names": [
+                "EARTH Electric Piano"
+            ],
+            "types": [
+                "Software Instrument Plugin"
+            ],
+            "formats": [
+                ""
+            ],
+            "version_names": [
+                ""
+            ],
+            "tsv_path": "/ROLAND/ROLAND_CLOUD/EARTH_ELECTRIC_PIANO.tsv",
+            "release_dates": [
+                "November 18, 2025"
+            ],
+            "notes": "",
+            "contributors": [
+                "stin"
+            ],
+            "todo": ""
+        },
+        "cloud_earth_piano": {
+            "company": "Roland Cloud",
+            "product_names": [
+                "EARTH Piano"
+            ],
+            "types": [
+                "Software Instrument Plugin"
+            ],
+            "formats": [
+                ""
+            ],
+            "version_names": [
+                ""
+            ],
+            "tsv_path": "/ROLAND/ROLAND_CLOUD/EARTH_PIANO.tsv",
+            "release_dates": [
+                "October 29, 2024"
+            ],
+            "notes": "",
+            "contributors": [
+                "stin"
+            ],
+            "todo": ""
+        },
         "cloud_jd800": {
             "company": "Roland Cloud",
             "product_names": [
@@ -23308,6 +23380,30 @@
             "tsv_path": "/ROLAND/ROLAND_CLOUD/JD800.tsv",
             "release_dates": [
                 "2021"
+            ],
+            "notes": "",
+            "contributors": [
+                "stin"
+            ],
+            "todo": ""
+        },
+        "cloud_juno60": {
+            "company": "Roland Cloud",
+            "product_names": [
+                "JUNO-60"
+            ],
+            "types": [
+                "Software Instrument Plugin"
+            ],
+            "formats": [
+                ""
+            ],
+            "version_names": [
+                ""
+            ],
+            "tsv_path": "/ROLAND/ROLAND_CLOUD/JUNO60.tsv",
+            "release_dates": [
+                "February 16, 2021"
             ],
             "notes": "",
             "contributors": [
