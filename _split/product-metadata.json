@@ -23387,6 +23387,30 @@
             ],
             "todo": ""
         },
+        "cloud_juno106": {
+            "company": "Roland Cloud",
+            "product_names": [
+                "JUNO-106"
+            ],
+            "types": [
+                "Software Instrument Plugin"
+            ],
+            "formats": [
+                ""
+            ],
+            "version_names": [
+                ""
+            ],
+            "tsv_path": "/ROLAND/ROLAND_CLOUD/JUNO106.tsv",
+            "release_dates": [
+                "February 28, 2017"
+            ],
+            "notes": "",
+            "contributors": [
+                "stin"
+            ],
+            "todo": ""
+        },
         "cloud_juno60": {
             "company": "Roland Cloud",
             "product_names": [
