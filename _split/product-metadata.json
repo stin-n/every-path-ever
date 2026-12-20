@@ -23435,6 +23435,54 @@
             ],
             "todo": ""
         },
+        "cloud_jupiter4": {
+            "company": "Roland Cloud",
+            "product_names": [
+                "JUPITER-4"
+            ],
+            "types": [
+                "Software Instrument Plugin"
+            ],
+            "formats": [
+                ""
+            ],
+            "version_names": [
+                ""
+            ],
+            "tsv_path": "/ROLAND/ROLAND_CLOUD/JUPITER4.tsv",
+            "release_dates": [
+                "June 16, 2022"
+            ],
+            "notes": "",
+            "contributors": [
+                "stin"
+            ],
+            "todo": ""
+        },
+        "cloud_jupiter8": {
+            "company": "Roland Cloud",
+            "product_names": [
+                "JUPITER-8"
+            ],
+            "types": [
+                "Software Instrument Plugin"
+            ],
+            "formats": [
+                ""
+            ],
+            "version_names": [
+                ""
+            ],
+            "tsv_path": "/ROLAND/ROLAND_CLOUD/JUPITER8.tsv",
+            "release_dates": [
+                "July 2017 or before"
+            ],
+            "notes": "",
+            "contributors": [
+                "stin"
+            ],
+            "todo": ""
+        },
         "cloud_jv1080": {
             "company": "Roland Cloud",
             "product_names": [
@@ -23454,6 +23502,102 @@
                 "December 22, 2017"
             ],
             "notes": "Missing the PR-D (GM) bank, and in its place are the patches from the JV-2080's PR-E bank. Also contains all the waveforms from the XV-5080 instead of just the ones in JV-1080/2080. Also also, it's  monotimbral only, so no performances either.",
+            "contributors": [
+                "stin"
+            ],
+            "todo": ""
+        },
+        "cloud_jx3p": {
+            "company": "Roland Cloud",
+            "product_names": [
+                "JX-3P"
+            ],
+            "types": [
+                "Software Instrument Plugin"
+            ],
+            "formats": [
+                ""
+            ],
+            "version_names": [
+                ""
+            ],
+            "tsv_path": "/ROLAND/ROLAND_CLOUD/JX3P.tsv",
+            "release_dates": [
+                "November 2018 or before"
+            ],
+            "notes": "",
+            "contributors": [
+                "stin"
+            ],
+            "todo": ""
+        },
+        "cloud_promars": {
+            "company": "Roland Cloud",
+            "product_names": [
+                "PROMARS"
+            ],
+            "types": [
+                "Software Instrument Plugin"
+            ],
+            "formats": [
+                ""
+            ],
+            "version_names": [
+                ""
+            ],
+            "tsv_path": "/ROLAND/ROLAND_CLOUD/PROMARS.tsv",
+            "release_dates": [
+                "January 2017 or before"
+            ],
+            "notes": "",
+            "contributors": [
+                "stin"
+            ],
+            "todo": ""
+        },
+        "cloud_sh101": {
+            "company": "Roland Cloud",
+            "product_names": [
+                "SH-101"
+            ],
+            "types": [
+                "Software Instrument Plugin"
+            ],
+            "formats": [
+                ""
+            ],
+            "version_names": [
+                ""
+            ],
+            "tsv_path": "/ROLAND/ROLAND_CLOUD/SH101.tsv",
+            "release_dates": [
+                "June 24, 2014 or after"
+            ],
+            "notes": "Originally only available for hardware SYSTEM-1 owners(?)",
+            "contributors": [
+                "stin"
+            ],
+            "todo": ""
+        },
+        "cloud_sh2": {
+            "company": "Roland Cloud",
+            "product_names": [
+                "SH-2"
+            ],
+            "types": [
+                "Software Instrument Plugin"
+            ],
+            "formats": [
+                ""
+            ],
+            "version_names": [
+                ""
+            ],
+            "tsv_path": "/ROLAND/ROLAND_CLOUD/SH2.tsv",
+            "release_dates": [
+                "September 18, 2014 or after"
+            ],
+            "notes": "Originally only available for hardware SYSTEM-1 owners(?)",
             "contributors": [
                 "stin"
             ],
@@ -23718,6 +23862,222 @@
                 "January 2019"
             ],
             "notes": "From SRX-09, but some patches are missing",
+            "contributors": [
+                "stin"
+            ],
+            "todo": ""
+        },
+        "cloud_system1": {
+            "company": "Roland Cloud",
+            "product_names": [
+                "SYSTEM-1"
+            ],
+            "types": [
+                "Software Instrument Plugin"
+            ],
+            "formats": [
+                ""
+            ],
+            "version_names": [
+                ""
+            ],
+            "tsv_path": "/ROLAND/ROLAND_CLOUD/SYSTEM1.tsv",
+            "release_dates": [
+                "July 8, 2015 or after"
+            ],
+            "notes": "Originally only available for hardware SYSTEM-1 owners(?)",
+            "contributors": [
+                "stin"
+            ],
+            "todo": ""
+        },
+        "cloud_system100": {
+            "company": "Roland Cloud",
+            "product_names": [
+                "SYSTEM-100"
+            ],
+            "types": [
+                "Software Instrument Plugin"
+            ],
+            "formats": [
+                ""
+            ],
+            "version_names": [
+                ""
+            ],
+            "tsv_path": "/ROLAND/ROLAND_CLOUD/SYSTEM100.tsv",
+            "release_dates": [
+                "August 26, 2015"
+            ],
+            "notes": "",
+            "contributors": [
+                "stin"
+            ],
+            "todo": ""
+        },
+        "cloud_system8": {
+            "company": "Roland Cloud",
+            "product_names": [
+                "SYSTEM-8"
+            ],
+            "types": [
+                "Software Instrument Plugin"
+            ],
+            "formats": [
+                ""
+            ],
+            "version_names": [
+                ""
+            ],
+            "tsv_path": "/ROLAND/ROLAND_CLOUD/SYSTEM8.tsv",
+            "release_dates": [
+                "September 10, 2016"
+            ],
+            "notes": "",
+            "contributors": [
+                "stin"
+            ],
+            "todo": ""
+        },
+        "cloud_tb303": {
+            "company": "Roland Cloud",
+            "product_names": [
+                "TB-303"
+            ],
+            "types": [
+                "Software Instrument Plugin"
+            ],
+            "formats": [
+                ""
+            ],
+            "version_names": [
+                ""
+            ],
+            "tsv_path": "/ROLAND/ROLAND_CLOUD/TB303.tsv",
+            "release_dates": [
+                "March 2, 2019"
+            ],
+            "notes": "",
+            "contributors": [
+                "stin"
+            ],
+            "todo": ""
+        },
+        "cloud_tr606": {
+            "company": "Roland Cloud",
+            "product_names": [
+                "TR-606"
+            ],
+            "types": [
+                "Software Instrument Plugin"
+            ],
+            "formats": [
+                ""
+            ],
+            "version_names": [
+                ""
+            ],
+            "tsv_path": "/ROLAND/ROLAND_CLOUD/TR606.tsv",
+            "release_dates": [
+                "April 3, 2018"
+            ],
+            "notes": "",
+            "contributors": [
+                "stin"
+            ],
+            "todo": ""
+        },
+        "cloud_tr707": {
+            "company": "Roland Cloud",
+            "product_names": [
+                "TR-707"
+            ],
+            "types": [
+                "Software Instrument Plugin"
+            ],
+            "formats": [
+                ""
+            ],
+            "version_names": [
+                ""
+            ],
+            "tsv_path": "/ROLAND/ROLAND_CLOUD/TR707.tsv",
+            "release_dates": [
+                "September 2, 2021"
+            ],
+            "notes": "",
+            "contributors": [
+                "stin"
+            ],
+            "todo": ""
+        },
+        "cloud_tr727": {
+            "company": "Roland Cloud",
+            "product_names": [
+                "TR-727"
+            ],
+            "types": [
+                "Software Instrument Plugin"
+            ],
+            "formats": [
+                ""
+            ],
+            "version_names": [
+                ""
+            ],
+            "tsv_path": "/ROLAND/ROLAND_CLOUD/TR727.tsv",
+            "release_dates": [
+                "September 2, 2021"
+            ],
+            "notes": "",
+            "contributors": [
+                "stin"
+            ],
+            "todo": ""
+        },
+        "cloud_tr808": {
+            "company": "Roland Cloud",
+            "product_names": [
+                "TR-808"
+            ],
+            "types": [
+                "Software Instrument Plugin"
+            ],
+            "formats": [
+                ""
+            ],
+            "version_names": [
+                ""
+            ],
+            "tsv_path": "/ROLAND/ROLAND_CLOUD/TR808.tsv",
+            "release_dates": [
+                "January 2018"
+            ],
+            "notes": "",
+            "contributors": [
+                "stin"
+            ],
+            "todo": ""
+        },
+        "cloud_tr909": {
+            "company": "Roland Cloud",
+            "product_names": [
+                "TR-909"
+            ],
+            "types": [
+                "Software Instrument Plugin"
+            ],
+            "formats": [
+                ""
+            ],
+            "version_names": [
+                ""
+            ],
+            "tsv_path": "/ROLAND/ROLAND_CLOUD/TR909.tsv",
+            "release_dates": [
+                "April 3, 2018"
+            ],
+            "notes": "",
             "contributors": [
                 "stin"
             ],

@@ -6,10 +6,10 @@ Roland Cloud	SRX STRINGS	PR-A	005 Str Attack
 Roland Cloud	SRX STRINGS	PR-A	006 Full Pizz mp	
 Roland Cloud	SRX STRINGS	PR-A	007 Violins ^/sw	
 Roland Cloud	SRX STRINGS	PR-A	008 Violas ^/sw	
-Roland Cloud	SRX STRINGS	PR-A	009 Celli ^/sw	
+Roland Cloud	SRX STRINGS	PR-A	009 Celli  ^/sw	
 Roland Cloud	SRX STRINGS	PR-A	010 Basses ^/sw	
 Roland Cloud	SRX STRINGS	PR-A	011 Fast Section	
-Roland Cloud	SRX STRINGS	PR-A	012 F.Str ^/sw	
+Roland Cloud	SRX STRINGS	PR-A	012 Str  ^/sw	
 Roland Cloud	SRX STRINGS	PR-A	013 SymphStrings	
 Roland Cloud	SRX STRINGS	PR-A	014 SymphStrngs2	
 Roland Cloud	SRX STRINGS	PR-A	015 Vibrato /Aft	
@@ -31,10 +31,10 @@ Roland Cloud	SRX STRINGS	PR-A	030 Velo Strings
 Roland Cloud	SRX STRINGS	PR-A	031 Full Tremolo	
 Roland Cloud	SRX STRINGS	PR-A	032 Trem Decresc	
 Roland Cloud	SRX STRINGS	PR-A	033 Tension Trem	
-Roland Cloud	SRX STRINGS	PR-A	034 F.StrTrm/Mrc	
-Roland Cloud	SRX STRINGS	PR-A	035 F.Str Trm/sw	
+Roland Cloud	SRX STRINGS	PR-A	034 StrTrm/Mrc	
+Roland Cloud	SRX STRINGS	PR-A	035 Str Trm/sw	
 Roland Cloud	SRX STRINGS	PR-A	036 Trm /Mod&Aft	
-Roland Cloud	SRX STRINGS	PR-A	037 F.Str/ModTrm	
+Roland Cloud	SRX STRINGS	PR-A	037 Str/ModTrm	
 Roland Cloud	SRX STRINGS	PR-A	038 Spc Marc /sw	
 Roland Cloud	SRX STRINGS	PR-A	039 WarmStaccSec	
 Roland Cloud	SRX STRINGS	PR-A	040 StackNirvana	
@@ -58,14 +58,14 @@ Roland Cloud	SRX STRINGS	PR-A	057 GrandVln&Vcs
 Roland Cloud	SRX STRINGS	PR-A	058 Vln Sect mp	
 Roland Cloud	SRX STRINGS	PR-A	059 Slow Atk Vln	
 Roland Cloud	SRX STRINGS	PR-A	060 Vln/Mod Pizz	
-Roland Cloud	SRX STRINGS	PR-A	061 Vln Stc/Mrc	
+Roland Cloud	SRX STRINGS	PR-A	061 Vln  Stc/Mrc	
 Roland Cloud	SRX STRINGS	PR-A	062 Vn Piz/Spcff	
 Roland Cloud	SRX STRINGS	PR-A	063 Vln Marcato	
 Roland Cloud	SRX STRINGS	PR-A	064 Vln Pizz /sw	
 Roland Cloud	SRX STRINGS	PR-A	065 sfz! Va /sw	
 Roland Cloud	SRX STRINGS	PR-A	066 Viola Sect 1	
 Roland Cloud	SRX STRINGS	PR-A	067 Viola Sect 2	
-Roland Cloud	SRX STRINGS	PR-A	068 Va Stc/Mrc	
+Roland Cloud	SRX STRINGS	PR-A	068 Va  Stc/Mrc	
 Roland Cloud	SRX STRINGS	PR-A	069 Va /Mod Pizz	
 Roland Cloud	SRX STRINGS	PR-A	070 Va Marcato	
 Roland Cloud	SRX STRINGS	PR-A	071 Va Pizz /sw	
@@ -76,13 +76,13 @@ Roland Cloud	SRX STRINGS	PR-A	075 Warm Vc Sect
 Roland Cloud	SRX STRINGS	PR-A	076 Vc Pizz /sw	
 Roland Cloud	SRX STRINGS	PR-A	077 Vc /Mod Pizz	
 Roland Cloud	SRX STRINGS	PR-A	078 Vc Marcato	
-Roland Cloud	SRX STRINGS	PR-A	079 Vc Stc/Mrc	
+Roland Cloud	SRX STRINGS	PR-A	079 Vc  Stc/Mrc	
 Roland Cloud	SRX STRINGS	PR-A	080 Vc Piz/Spcff	
 Roland Cloud	SRX STRINGS	PR-A	081 sfz! Cb /sw	
 Roland Cloud	SRX STRINGS	PR-A	082 Cb /Mod Pizz	
 Roland Cloud	SRX STRINGS	PR-A	083 Bass Sect 1	
 Roland Cloud	SRX STRINGS	PR-A	084 Cbs Marcato	
-Roland Cloud	SRX STRINGS	PR-A	085 Cbs Stc/Mrc	
+Roland Cloud	SRX STRINGS	PR-A	085 Cbs  Stc/Mrc	
 Roland Cloud	SRX STRINGS	PR-A	086 Cbs Pizz /sw	
 Roland Cloud	SRX STRINGS	PR-A	087 Symphonique2	
 Roland Cloud	SRX STRINGS	PR-A	088 Soundtrk Str	

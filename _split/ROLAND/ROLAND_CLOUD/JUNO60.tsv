@@ -44,13 +44,13 @@ Roland Cloud	JUNO-60	1 Preset	F-3: PL Perky Pluck
 Roland Cloud	JUNO-60	1 Preset	F-4: PD Dyno Sweep	
 Roland Cloud	JUNO-60	1 Preset	F-5: PD SinusoidalPad	
 Roland Cloud	JUNO-60	1 Preset	F-6: LD Silo Lead	
-Roland Cloud	JUNO-60	1 Preset	F-7: BS WalkMe	
+Roland Cloud	JUNO-60	1 Preset	F-7: BS WalkMe Bass	
 Roland Cloud	JUNO-60	1 Preset	F-8: BS VeloMOD Bass	
 Roland Cloud	JUNO-60	1 Preset	G-1: SY Hold/Evolve	
 Roland Cloud	JUNO-60	1 Preset	G-2: SQ Dreamer ARPG	
 Roland Cloud	JUNO-60	1 Preset	G-3: KY Organish	
 Roland Cloud	JUNO-60	1 Preset	G-4: BR 60 SynBrass	
-Roland Cloud	JUNO-60	1 Preset	G-5: PD Crystal	
+Roland Cloud	JUNO-60	1 Preset	G-5: PD Crystal Pad	
 Roland Cloud	JUNO-60	1 Preset	G-6: LD Echo Chamber	
 Roland Cloud	JUNO-60	1 Preset	G-7: BS Killer Bass	
 Roland Cloud	JUNO-60	1 Preset	G-8: LD Panpype	
@@ -220,7 +220,7 @@ Roland Cloud	JUNO-60	~Analog Discourse	E-3: LD Satisfaction
 Roland Cloud	JUNO-60	~Analog Discourse	E-4: LD Sleepwalking	
 Roland Cloud	JUNO-60	~Analog Discourse	E-5: LD Thwart	
 Roland Cloud	JUNO-60	~Analog Discourse	E-6: LD Wobble Lead	
-Roland Cloud	JUNO-60	~Analog Discourse	E-7: PD Evereset	
+Roland Cloud	JUNO-60	~Analog Discourse	E-7: PD Everest	
 Roland Cloud	JUNO-60	~Analog Discourse	E-8: PD Otherworld	
 Roland Cloud	JUNO-60	~Analog Discourse	F-1: PD Reborn	
 Roland Cloud	JUNO-60	~Analog Discourse	F-2: PL Be The One	
@@ -286,7 +286,7 @@ Roland Cloud	JUNO-60	~Analog Stars	E-5: SY Funk Brass
 Roland Cloud	JUNO-60	~Analog Stars	E-6: SY Saw Keys	
 Roland Cloud	JUNO-60	~Analog Stars	E-7: SY Nu Generation	
 Roland Cloud	JUNO-60	~Analog Stars	E-8: SY Angels	
-Roland Cloud	JUNO-60	~Analog Stars	F-1: BL annabelle	
+Roland Cloud	JUNO-60	~Analog Stars	F-1: BL Annabelle	
 Roland Cloud	JUNO-60	~Analog Stars	F-2: BL Broken Dreams	
 Roland Cloud	JUNO-60	~Analog Stars	F-3: BL 80s Bell	
 Roland Cloud	JUNO-60	~Analog Stars	F-4: BL Galaxy 82	
@@ -358,7 +358,7 @@ Roland Cloud	JUNO-60	~Basses Pads And Arpeggios	F-5: ARPG Coil
 Roland Cloud	JUNO-60	~Basses Pads And Arpeggios	F-6: ARPG Follow Me	
 Roland Cloud	JUNO-60	~Basses Pads And Arpeggios	F-7: ARPG Square Ride	
 Roland Cloud	JUNO-60	~Basses Pads And Arpeggios	F-8: ARPG Softie	
-Roland Cloud	JUNO-60	~Basses Pads And Arpeggios	G-1: ARPG Binary Punk	
+Roland Cloud	JUNO-60	~Basses Pads And Arpeggios	G-1: APRG Binary Punk	
 Roland Cloud	JUNO-60	~Basses Pads And Arpeggios	G-2: ARPG Astro Turis	
 Roland Cloud	JUNO-60	~Basses Pads And Arpeggios	G-3: ARPG Mars Sunset	
 Roland Cloud	JUNO-60	~Basses Pads And Arpeggios	G-4: ARPG Restless	
@@ -390,7 +390,7 @@ Roland Cloud	JUNO-60	~Brothertiger	B-5: KY Bondi Baroque
 Roland Cloud	JUNO-60	~Brothertiger	B-6: KY View of '82	
 Roland Cloud	JUNO-60	~Brothertiger	B-7: KY Meta Organa	
 Roland Cloud	JUNO-60	~Brothertiger	B-8: KY Drowsy Keys	
-Roland Cloud	JUNO-60	~Brothertiger	C-1: KY Ãœberwave	supposed to be KY Überwave, displayed as KY   berwave in the patch browser
+Roland Cloud	JUNO-60	~Brothertiger	C-1: KY Ãœberwave	supposed to be "KY Überwave", displayed as "KY   berwave" in the patch browser
 Roland Cloud	JUNO-60	~Brothertiger	C-2: KY Kyoto Keys	
 Roland Cloud	JUNO-60	~Brothertiger	C-3: KY Club B3	
 Roland Cloud	JUNO-60	~Brothertiger	C-4: KY Water Glock	
@@ -507,7 +507,7 @@ Roland Cloud	JUNO-60	~CyberCity	A-2: BS Warm Line
 Roland Cloud	JUNO-60	~CyberCity	A-3: BS Perpetuum	
 Roland Cloud	JUNO-60	~CyberCity	A-4: BS Hidden	
 Roland Cloud	JUNO-60	~CyberCity	A-5: BS Chance	
-Roland Cloud	JUNO-60	~CyberCity	A-6: BS Bliotz	
+Roland Cloud	JUNO-60	~CyberCity	A-6: BS Blitz	
 Roland Cloud	JUNO-60	~CyberCity	A-7: KY Close Call	
 Roland Cloud	JUNO-60	~CyberCity	A-8: KY Wind Organ	
 Roland Cloud	JUNO-60	~CyberCity	B-1: KY Picked Joy	
@@ -634,7 +634,7 @@ Roland Cloud	JUNO-60	~Outrun	A-1: AR - Sinister
 Roland Cloud	JUNO-60	~Outrun	A-2: AR - Accolade	
 Roland Cloud	JUNO-60	~Outrun	A-3: AR - Dewdrops	
 Roland Cloud	JUNO-60	~Outrun	A-4: AR - Propeller	
-Roland Cloud	JUNO-60	~Outrun	A-5: AR - Lunnunrata	
+Roland Cloud	JUNO-60	~Outrun	A-5: AR - Linnunrata	
 Roland Cloud	JUNO-60	~Outrun	A-6: AR - Karnage	
 Roland Cloud	JUNO-60	~Outrun	A-7: AR - Digimesh	
 Roland Cloud	JUNO-60	~Outrun	A-8: BS - Cruise	
@@ -692,8 +692,8 @@ Roland Cloud	JUNO-60	~Outrun	H-3: SY - Shynth
 Roland Cloud	JUNO-60	~Outrun	H-4: SY - Heeroics	
 Roland Cloud	JUNO-60	~Outrun	H-5: SY - Skweee	
 Roland Cloud	JUNO-60	~Outrun	H-6: SY - Cool D	
-Roland Cloud	JUNO-60	~Outrun	H-7: SY - Lampenius	
-Roland Cloud	JUNO-60	~Outrun	H-8: SY - Digiviol	
+Roland Cloud	JUNO-60	~Outrun	H-7: ST - Lampenius	
+Roland Cloud	JUNO-60	~Outrun	H-8: ST - Digiviol	
 Roland Cloud	JUNO-60	~SynthPop	A-1: Classic Pad	
 Roland Cloud	JUNO-60	~SynthPop	A-2: String Pad	
 Roland Cloud	JUNO-60	~SynthPop	A-3: Phasy Pad	
@@ -799,7 +799,7 @@ Roland Cloud	JUNO-60	~Vital	E-6: LD Unigrit
 Roland Cloud	JUNO-60	~Vital	E-7: LD Moody Man	
 Roland Cloud	JUNO-60	~Vital	E-8: LD Acido Solo	
 Roland Cloud	JUNO-60	~Vital	F-1: LD Mono Cube	
-Roland Cloud	JUNO-60	~Vital	F-2: LD Noisecream	
+Roland Cloud	JUNO-60	~Vital	F-2: LD Noiscream	
 Roland Cloud	JUNO-60	~Vital	F-3: LD Space Pyro	
 Roland Cloud	JUNO-60	~Vital	F-4: LD Sarmal	
 Roland Cloud	JUNO-60	~Vital	F-5: LD Portato	
