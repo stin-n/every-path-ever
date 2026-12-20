@@ -6,27 +6,10 @@
 # -stin
 
 import os
+import math
 from argparse import ArgumentParser
 
 def readCloudBank(fileToRead, bankName, skipBlank, outputFile):
-    # to-do: generate these programmatically instead of using a list
-    patchNumList = ["A-1", "A-2", "A-3", "A-4", "A-5", "A-6", "A-7", "A-8",
-                    "B-1", "B-2", "B-3", "B-4", "B-5", "B-6", "B-7", "B-8",
-                    "C-1", "C-2", "C-3", "C-4", "C-5", "C-6", "C-7", "C-8",
-                    "D-1", "D-2", "D-3", "D-4", "D-5", "D-6", "D-7", "D-8",
-                    "E-1", "E-2", "E-3", "E-4", "E-5", "E-6", "E-7", "E-8",
-                    "F-1", "F-2", "F-3", "F-4", "F-5", "F-6", "F-7", "F-8",
-                    "G-1", "G-2", "G-3", "G-4", "G-5", "G-6", "G-7", "G-8",
-                    "H-1", "H-2", "H-3", "H-4", "H-5", "H-6", "H-7", "H-8", "blank"]
-    
-    patchNumList4 =["1-1", "1-2", "1-3", "1-4", "1-5", "1-6", "1-7", "1-8",
-                    "2-1", "2-2", "2-3", "2-4", "2-5", "2-6", "2-7", "2-8",
-                    "3-1", "3-2", "3-3", "3-4", "3-5", "3-6", "3-7", "3-8",
-                    "4-1", "4-2", "4-3", "4-4", "4-5", "4-6", "4-7", "4-8",
-                    "5-1", "5-2", "5-3", "5-4", "5-5", "5-6", "5-7", "5-8",
-                    "6-1", "6-2", "6-3", "6-4", "6-5", "6-6", "6-7", "6-8",
-                    "7-1", "7-2", "7-3", "7-4", "7-5", "7-6", "7-7", "7-8",
-                    "8-1", "8-2", "8-3", "8-4", "8-5", "8-6", "8-7", "8-8", "blank"]
     patchIndex = 0
     patchNumType = 0 # 0 = A-1~H-8 (64 patches), 1 = 001-128, 2 = 01-64
                      # 3 = kit 001-128 & pattern 001-128, 4 = 1-1~8-8 (64 patches)
@@ -120,7 +103,7 @@ def readCloudBank(fileToRead, bankName, skipBlank, outputFile):
                 patchPattern = ""
                 match patchNumType:
                     case 0: # A-1 ~ H-8 (64 patches, various)
-                        curPatchNum = patchNumList[patchIndex]
+                        curPatchNum = f"{chr(65 + math.floor(patchIndex/8))}-{(patchIndex%8)+1}"
                     case 1: # 001 ~ 128
                         curPatchNum = format(patchIndex+1, '03')
                     case 2: # PATCH -> 01 ~ 64, PATTERN -> 01 ~ 64 (tb-303)
@@ -132,7 +115,7 @@ def readCloudBank(fileToRead, bankName, skipBlank, outputFile):
                         patchPattern = "KIT -> " if patchIndex < 128 else "PATTERN -> "
                         if patchIndex >= 128: patchDataLength = 0xBF23
                     case 4: # 1-1 ~ 8-8 (64 patches, d-50)
-                        curPatchNum = patchNumList4[patchIndex]
+                        curPatchNum = f"{math.floor(patchIndex/8)+1}-{(patchIndex%8)+1}"
 
                 # skip blank/init patches (patches named "------------")
                 if skipBlank and curPatchName == "-"*patchNameLength: 
