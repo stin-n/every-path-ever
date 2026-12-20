@@ -11,8 +11,7 @@ from argparse import ArgumentParser
 
 def readCloudBank(fileToRead, bankName, skipBlank, outputFile):
     patchIndex = 0
-    patchNumType = 0 # 0 = A-1~H-8 (64 patches), 1 = 001-128, 2 = 01-64
-                     # 3 = kit 001-128 & pattern 001-128, 4 = 1-1~8-8 (64 patches)
+    patchNumType = 0 # what patch number formatting to use
 
     with open(outputFile, mode="a", encoding="ansi") as out:
         with open(fileToRead, 'rb') as f:
@@ -20,7 +19,7 @@ def readCloudBank(fileToRead, bankName, skipBlank, outputFile):
             f.seek(headerTypeOffset)
             headerType = f.read(0x3)
 
-            patchNameLength = 0x10 # 16 chars
+            patchNameLength = 0x10 # default 16 chars
             patchDataLength = 0x4EFF
 
             detectedType = ""
@@ -103,7 +102,7 @@ def readCloudBank(fileToRead, bankName, skipBlank, outputFile):
                 patchPattern = ""
                 match patchNumType:
                     case 0: # A-1 ~ H-8 (64 patches, various)
-                        curPatchNum = f"{chr(65 + math.floor(patchIndex/8))}-{(patchIndex%8)+1}"
+                        curPatchNum = f"{chr(65+math.floor(patchIndex/8))}-{(patchIndex%8)+1}"
                     case 1: # 001 ~ 128
                         curPatchNum = format(patchIndex+1, '03')
                     case 2: # PATCH -> 01 ~ 64, PATTERN -> 01 ~ 64 (tb-303)
