@@ -497,43 +497,43 @@ KORG	X3	PROG -> Bank GM	G96 Sweep
 KORG	X3	PROG -> Bank GM	G97 Ice Rain	
 KORG	X3	PROG -> Bank GM	G98 SoundTrack	
 KORG	X3	PROG -> Bank GM	G99 Crystal	
-KORG	X3	PROG -> Bank GM	G100 Atmosphere	
-KORG	X3	PROG -> Bank GM	G101 Brightness	
-KORG	X3	PROG -> Bank GM	G102 Goblin	
-KORG	X3	PROG -> Bank GM	G103 Echo Drop	
-KORG	X3	PROG -> Bank GM	G104 Star Theme	
-KORG	X3	PROG -> Bank GM	G105 Sitar	
-KORG	X3	PROG -> Bank GM	G106 Banjo	
-KORG	X3	PROG -> Bank GM	G107 Shamisen	
-KORG	X3	PROG -> Bank GM	G108 Koto	
-KORG	X3	PROG -> Bank GM	G109 Kalimba	
-KORG	X3	PROG -> Bank GM	G110 Scotland	
-KORG	X3	PROG -> Bank GM	G111 Fiddle	
-KORG	X3	PROG -> Bank GM	G112 Shanai	
-KORG	X3	PROG -> Bank GM	G113 Metal Bell	
-KORG	X3	PROG -> Bank GM	G114 Agogo	
-KORG	X3	PROG -> Bank GM	G115 SteelDrums	
-KORG	X3	PROG -> Bank GM	G116 Woodblock	
-KORG	X3	PROG -> Bank GM	G117 Taiko	
-KORG	X3	PROG -> Bank GM	G118 Tom	
-KORG	X3	PROG -> Bank GM	G119 Synth Tom	
-KORG	X3	PROG -> Bank GM	G120 Rev Cymbal	
-KORG	X3	PROG -> Bank GM	G121 Fret Noise	
-KORG	X3	PROG -> Bank GM	G122 NoiseChiff	
-KORG	X3	PROG -> Bank GM	G123 Seashore	
-KORG	X3	PROG -> Bank GM	G124 Birds	
-KORG	X3	PROG -> Bank GM	G125 Telephone	
-KORG	X3	PROG -> Bank GM	G126 Helicopter	
-KORG	X3	PROG -> Bank GM	G127 Stadium!!	
-KORG	X3	PROG -> Bank GM	G128 GunShot	
-KORG	X3	PROG -> Bank GM	G129 GM Kit	
-KORG	X3	PROG -> Bank GM	G130 Power Kit	
-KORG	X3	PROG -> Bank GM	G131 Analog Kit	
-KORG	X3	PROG -> Bank GM	G132 Jazz Kit	
-KORG	X3	PROG -> Bank GM	G133 Brush kit	
-KORG	X3	PROG -> Bank GM	G134 Perc Kit	
-KORG	X3	PROG -> Bank GM	G135 Dance Kit	
-KORG	X3	PROG -> Bank GM	G136 Orch Kit	
+KORG	X3	PROG -> Bank GM	100 Atmosphere	
+KORG	X3	PROG -> Bank GM	101 Brightness	
+KORG	X3	PROG -> Bank GM	102 Goblin	
+KORG	X3	PROG -> Bank GM	103 Echo Drop	
+KORG	X3	PROG -> Bank GM	104 Star Theme	
+KORG	X3	PROG -> Bank GM	105 Sitar	
+KORG	X3	PROG -> Bank GM	106 Banjo	
+KORG	X3	PROG -> Bank GM	107 Shamisen	
+KORG	X3	PROG -> Bank GM	108 Koto	
+KORG	X3	PROG -> Bank GM	109 Kalimba	
+KORG	X3	PROG -> Bank GM	110 Scotland	
+KORG	X3	PROG -> Bank GM	111 Fiddle	
+KORG	X3	PROG -> Bank GM	112 Shanai	
+KORG	X3	PROG -> Bank GM	113 Metal Bell	
+KORG	X3	PROG -> Bank GM	114 Agogo	
+KORG	X3	PROG -> Bank GM	115 SteelDrums	
+KORG	X3	PROG -> Bank GM	116 Woodblock	
+KORG	X3	PROG -> Bank GM	117 Taiko	
+KORG	X3	PROG -> Bank GM	118 Tom	
+KORG	X3	PROG -> Bank GM	119 Synth Tom	
+KORG	X3	PROG -> Bank GM	120 Rev Cymbal	
+KORG	X3	PROG -> Bank GM	121 Fret Noise	
+KORG	X3	PROG -> Bank GM	122 NoiseChiff	
+KORG	X3	PROG -> Bank GM	123 Seashore	
+KORG	X3	PROG -> Bank GM	124 Birds	
+KORG	X3	PROG -> Bank GM	125 Telephone	
+KORG	X3	PROG -> Bank GM	126 Helicopter	
+KORG	X3	PROG -> Bank GM	127 Stadium!!	
+KORG	X3	PROG -> Bank GM	128 GunShot	
+KORG	X3	PROG -> Bank GM	129 GM Kit	
+KORG	X3	PROG -> Bank GM	130 Power Kit	
+KORG	X3	PROG -> Bank GM	131 Analog Kit	
+KORG	X3	PROG -> Bank GM	132 Jazz Kit	
+KORG	X3	PROG -> Bank GM	133 Brush kit	
+KORG	X3	PROG -> Bank GM	134 Perc Kit	
+KORG	X3	PROG -> Bank GM	135 Dance Kit	
+KORG	X3	PROG -> Bank GM	136 Orch Kit	
 KORG	X3	Drum Kits -> Internal	A1 Total Kit	
 KORG	X3	Drum Kits -> Internal	A2 Producer Kit	
 KORG	X3	Drum Kits -> Internal	B1 Percussion Kit	
