@@ -124,6 +124,7 @@ def readCloudBank(fileToRead, bankName, skipBlank, outputFile):
                     continue
 
                 # write to output file
+                # and trim any trailing whitespace from the patch name
                 out.write(f"{patchPattern}{bankNameTab}{curPatchNum}{colon} {curPatchName.strip()}\n")
                 print(f"offset: {hex(curOffset)}, num: {curPatchNum}, name: {curPatchName}")
                 
