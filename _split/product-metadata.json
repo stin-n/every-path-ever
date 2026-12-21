@@ -13257,7 +13257,7 @@
             "version_names": [
                 ""
             ],
-            "tsv_path": "/KORG/TRINITY/KC_TRINITY_WIP.tsv",
+            "tsv_path": "/KORG/TRINITY/KC_TRINITY.tsv",
             "release_dates": [
                 "October 28, 2025"
             ],
@@ -13265,7 +13265,7 @@
             "contributors": [
                 "stin"
             ],
-            "todo": "add drumkits, multisounds, and drumsounds"
+            "todo": ""
         },
         "tr_rack": {
             "company": "KORG",
