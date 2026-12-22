@@ -64,14 +64,14 @@ parser.add_argument("-o", "--output", default=defOutput,
 args = parser.parse_args()
 
 # convert hex offsets to int
-nameLengthConv = int(args.name_length, 16) if args.name_length.startswith("0x") else args.name_length
-dataSizeConv = int(args.data_size, 16) if args.data_size.startswith("0x") else args.data_size
-if args.startoffset is not None and args.startoffset.startswith("0x"):
-    startOffsetConv = int(args.startoffset, 16)
-else: startOffsetConv = args.startoffset
-if args.endoffset is not None and args.endoffset.startswith("0x"):
-    endOffsetConv = int(args.endoffset, 16)
-else: endOffsetConv = args.endoffset
+def hexInt(num):
+    if num.startswith("0x"): return int(num, 16)
+    else: return num
+
+nameLengthConv = hexInt(args.name_length)
+dataSizeConv = hexInt(args.data_size)
+startOffsetConv = hexInt(args.startoffset) if args.startoffset is not None else args.startoffset
+endOffsetConv = hexInt(args.endoffset) if args.endoffset is not None else args.endoffset
 
 # example: for DX7 sysex, start offset: 0x7C (124), name length: 0xA (10), data size: 0x80 (128)
 # sysex-reader.py rom1a.syx -s 0x7C 0xA 0x80 -n -z 2
