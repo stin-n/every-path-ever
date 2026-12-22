@@ -66,7 +66,7 @@ args = parser.parse_args()
 # convert hex offsets to int
 def hexInt(num):
     if num.startswith("0x"): return int(num, 16)
-    else: return num
+    else: return int(num)
 
 nameLengthConv = hexInt(args.name_length)
 dataSizeConv = hexInt(args.data_size)
