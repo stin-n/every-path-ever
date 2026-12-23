@@ -4157,6 +4157,30 @@
             ],
             "todo": ""
         },
+        "blue_box_wav": {
+            "company": "Best Service",
+            "product_names": [
+                "Blue Box"
+            ],
+            "types": [
+                "Sample Library"
+            ],
+            "formats": [
+                "WAV"
+            ],
+            "version_names": [
+                "WAV"
+            ],
+            "tsv_path": "/BEST_SERVICE/BLUE_BOX_WAV.tsv",
+            "release_dates": [
+                "May 1999"
+            ],
+            "notes": "",
+            "contributors": [
+                "stin"
+            ],
+            "todo": ""
+        },
         "brass_super_section_akai": {
             "company": "Best Service",
             "product_names": [
