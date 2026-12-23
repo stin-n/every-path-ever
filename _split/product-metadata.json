@@ -4856,6 +4856,30 @@
             ],
             "todo": ""
         },
+        "studio_box": {
+            "company": "Best Service",
+            "product_names": [
+                "Studio Box"
+            ],
+            "types": [
+                "Sample Library"
+            ],
+            "formats": [
+                "WAV"
+            ],
+            "version_names": [
+                ""
+            ],
+            "tsv_path": "/BEST_SERVICE/STUDIO_BOX.tsv",
+            "release_dates": [
+                "March 2003"
+            ],
+            "notes": "Includes Black Box, Red Box, and Blue Box",
+            "contributors": [
+                "stin"
+            ],
+            "todo": ""
+        },
         "voice_spectral": {
             "company": "Best Service",
             "product_names": [
