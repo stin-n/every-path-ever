@@ -12805,7 +12805,7 @@
             "version_names": [
                 "V1"
             ],
-            "tsv_path": "/KORG/KC_MONOPOLY/V1.tsv",
+            "tsv_path": "/KORG/KC_MONOPOLY_V1.tsv",
             "release_dates": [
                 "2007"
             ],
@@ -12829,7 +12829,7 @@
             "version_names": [
                 "V2"
             ],
-            "tsv_path": "/KORG/KC_MONOPOLY/V2.tsv",
+            "tsv_path": "/KORG/KC_MONOPOLY_V2.tsv",
             "release_dates": [
                 "2020"
             ],
@@ -12886,6 +12886,126 @@
             "contributors": [
                 "stin",
                 "Voxtricity"
+            ],
+            "todo": ""
+        },
+        "kc_ms20_v1": {
+            "company": "KORG",
+            "product_names": [
+                "KORG Collection - MS-20"
+            ],
+            "types": [
+                "Software Instrument Plugin"
+            ],
+            "formats": [
+                ""
+            ],
+            "version_names": [
+                "V1"
+            ],
+            "tsv_path": "/KORG/KC_MS20_V1.tsv",
+            "release_dates": [
+                "2004"
+            ],
+            "notes": "",
+            "contributors": [
+                "stin"
+            ],
+            "todo": ""
+        },
+        "kc_ms20_v2": {
+            "company": "KORG",
+            "product_names": [
+                "KORG Collection - MS-20"
+            ],
+            "types": [
+                "Software Instrument Plugin"
+            ],
+            "formats": [
+                ""
+            ],
+            "version_names": [
+                "V2"
+            ],
+            "tsv_path": "/KORG/KC_MS20_V2.tsv",
+            "release_dates": [
+                "2020"
+            ],
+            "notes": "",
+            "contributors": [
+                "stin"
+            ],
+            "todo": ""
+        },
+        "kc_polysix_v1": {
+            "company": "KORG",
+            "product_names": [
+                "KORG Collection - Polysix"
+            ],
+            "types": [
+                "Software Instrument Plugin"
+            ],
+            "formats": [
+                ""
+            ],
+            "version_names": [
+                "V1"
+            ],
+            "tsv_path": "/KORG/KC_POLYSIX_V1.tsv",
+            "release_dates": [
+                "2004"
+            ],
+            "notes": "",
+            "contributors": [
+                "stin"
+            ],
+            "todo": ""
+        },
+        "kc_polysix_v2": {
+            "company": "KORG",
+            "product_names": [
+                "KORG Collection - Polysix"
+            ],
+            "types": [
+                "Software Instrument Plugin"
+            ],
+            "formats": [
+                ""
+            ],
+            "version_names": [
+                "V2"
+            ],
+            "tsv_path": "/KORG/KC_POLYSIX_V2.tsv",
+            "release_dates": [
+                "2020"
+            ],
+            "notes": "",
+            "contributors": [
+                "stin"
+            ],
+            "todo": ""
+        },
+        "legacycell": {
+            "company": "KORG",
+            "product_names": [
+                "LegacyCell"
+            ],
+            "types": [
+                "Software Instrument Plugin"
+            ],
+            "formats": [
+                ""
+            ],
+            "version_names": [
+                ""
+            ],
+            "tsv_path": "/KORG/LEGACYCELL.tsv",
+            "release_dates": [
+                "2004"
+            ],
+            "notes": "",
+            "contributors": [
+                "stin"
             ],
             "todo": ""
         },
