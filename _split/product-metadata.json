@@ -12815,10 +12815,10 @@
             ],
             "todo": ""
         },
-        "kc_monopoly_v1": {
+        "kc_arp_2600": {
             "company": "KORG",
             "product_names": [
-                "Mono/Poly Legacy Collection"
+                "KORG Collection - ARP 2600"
             ],
             "types": [
                 "Software Instrument Plugin"
@@ -12827,11 +12827,11 @@
                 ""
             ],
             "version_names": [
-                "V1"
+                ""
             ],
-            "tsv_path": "/KORG/KC_MONOPOLY_V1.tsv",
+            "tsv_path": "/KORG/KORG_COLLECTION/KC_ARP_2600.tsv",
             "release_dates": [
-                "2007"
+                "July 19, 2024"
             ],
             "notes": "",
             "contributors": [
@@ -12839,10 +12839,10 @@
             ],
             "todo": ""
         },
-        "kc_monopoly_v2": {
+        "kc_arp_odyssey": {
             "company": "KORG",
             "product_names": [
-                "KORG Collection - Mono/Poly"
+                "KORG Collection - ARP Odyssey"
             ],
             "types": [
                 "Software Instrument Plugin"
@@ -12851,17 +12851,65 @@
                 ""
             ],
             "version_names": [
-                "V2"
+                ""
             ],
-            "tsv_path": "/KORG/KC_MONOPOLY_V2.tsv",
+            "tsv_path": "/KORG/KORG_COLLECTION/KC_ARP_ODYSSEY.tsv",
             "release_dates": [
-                "2020"
+                "December 22, 2017"
             ],
             "notes": "",
             "contributors": [
                 "stin"
             ],
-            "todo": "add categories"
+            "todo": ""
+        },
+        "kc_electribe_r": {
+            "company": "KORG",
+            "product_names": [
+                "KORG Collection - ELECTRIBE-R"
+            ],
+            "types": [
+                "Software Instrument Plugin"
+            ],
+            "formats": [
+                ""
+            ],
+            "version_names": [
+                ""
+            ],
+            "tsv_path": "/KORG/KORG_COLLECTION/KC_ELECTRIBE_R.tsv",
+            "release_dates": [
+                "November 23, 2022"
+            ],
+            "notes": "",
+            "contributors": [
+                "stin"
+            ],
+            "todo": ""
+        },
+        "kc_ep1": {
+            "company": "KORG",
+            "product_names": [
+                "KORG Collection - EP-1"
+            ],
+            "types": [
+                "Software Instrument Plugin"
+            ],
+            "formats": [
+                ""
+            ],
+            "version_names": [
+                ""
+            ],
+            "tsv_path": "/KORG/KORG_COLLECTION/KC_EP1.tsv",
+            "release_dates": [
+                "July 19, 2024"
+            ],
+            "notes": "",
+            "contributors": [
+                "stin"
+            ],
+            "todo": ""
         },
         "kc_m1_v1": {
             "company": "KORG",
@@ -12877,7 +12925,7 @@
             "version_names": [
                 "V1"
             ],
-            "tsv_path": "/KORG/M1/KC_M1_V1.tsv",
+            "tsv_path": "/KORG/KORG_COLLECTION/KC_M1_V1.tsv",
             "release_dates": [
                 "2006"
             ],
@@ -12902,7 +12950,7 @@
             "version_names": [
                 "V2"
             ],
-            "tsv_path": "/KORG/M1/KC_M1_V2.tsv",
+            "tsv_path": "/KORG/KORG_COLLECTION/KC_M1_V2.tsv",
             "release_dates": [
                 "2020"
             ],
@@ -12910,6 +12958,102 @@
             "contributors": [
                 "stin",
                 "Voxtricity"
+            ],
+            "todo": ""
+        },
+        "kc_microkorg": {
+            "company": "KORG",
+            "product_names": [
+                "KORG Collection - microKORG"
+            ],
+            "types": [
+                "Software Instrument Plugin"
+            ],
+            "formats": [
+                ""
+            ],
+            "version_names": [
+                ""
+            ],
+            "tsv_path": "/KORG/KORG_COLLECTION/KC_MICROKORG.tsv",
+            "release_dates": [
+                "November 23, 2022"
+            ],
+            "notes": "",
+            "contributors": [
+                "stin"
+            ],
+            "todo": ""
+        },
+        "kc_minikorg": {
+            "company": "KORG",
+            "product_names": [
+                "KORG Collection - miniKORG"
+            ],
+            "types": [
+                "Software Instrument Plugin"
+            ],
+            "formats": [
+                ""
+            ],
+            "version_names": [
+                ""
+            ],
+            "tsv_path": "/KORG/KORG_COLLECTION/KC_MINIKORG.tsv",
+            "release_dates": [
+                "July 29, 2021"
+            ],
+            "notes": "",
+            "contributors": [
+                "stin"
+            ],
+            "todo": ""
+        },
+        "kc_monopoly_v1": {
+            "company": "KORG",
+            "product_names": [
+                "Mono/Poly Legacy Collection"
+            ],
+            "types": [
+                "Software Instrument Plugin"
+            ],
+            "formats": [
+                ""
+            ],
+            "version_names": [
+                "V1"
+            ],
+            "tsv_path": "/KORG/KORG_COLLECTION/KC_MONOPOLY_V1.tsv",
+            "release_dates": [
+                "2007"
+            ],
+            "notes": "",
+            "contributors": [
+                "stin"
+            ],
+            "todo": ""
+        },
+        "kc_monopoly_v2": {
+            "company": "KORG",
+            "product_names": [
+                "KORG Collection - Mono/Poly"
+            ],
+            "types": [
+                "Software Instrument Plugin"
+            ],
+            "formats": [
+                ""
+            ],
+            "version_names": [
+                "V2"
+            ],
+            "tsv_path": "/KORG/KORG_COLLECTION/KC_MONOPOLY_V2.tsv",
+            "release_dates": [
+                "2020"
+            ],
+            "notes": "",
+            "contributors": [
+                "stin"
             ],
             "todo": ""
         },
@@ -12927,7 +13071,7 @@
             "version_names": [
                 "V1"
             ],
-            "tsv_path": "/KORG/KC_MS20_V1.tsv",
+            "tsv_path": "/KORG/KORG_COLLECTION/KC_MS20_V1.tsv",
             "release_dates": [
                 "2004"
             ],
@@ -12951,7 +13095,7 @@
             "version_names": [
                 "V2"
             ],
-            "tsv_path": "/KORG/KC_MS20_V2.tsv",
+            "tsv_path": "/KORG/KORG_COLLECTION/KC_MS20_V2.tsv",
             "release_dates": [
                 "2020"
             ],
@@ -12975,7 +13119,7 @@
             "version_names": [
                 "V1"
             ],
-            "tsv_path": "/KORG/KC_POLYSIX_V1.tsv",
+            "tsv_path": "/KORG/KORG_COLLECTION/KC_POLYSIX_V1.tsv",
             "release_dates": [
                 "2004"
             ],
@@ -12999,7 +13143,7 @@
             "version_names": [
                 "V2"
             ],
-            "tsv_path": "/KORG/KC_POLYSIX_V2.tsv",
+            "tsv_path": "/KORG/KORG_COLLECTION/KC_POLYSIX_V2.tsv",
             "release_dates": [
                 "2020"
             ],
@@ -13023,9 +13167,154 @@
             "version_names": [
                 ""
             ],
-            "tsv_path": "/KORG/KC_PROPHECY.tsv",
+            "tsv_path": "/KORG/KORG_COLLECTION/KC_PROPHECY.tsv",
             "release_dates": [
                 "July 29, 2021"
+            ],
+            "notes": "",
+            "contributors": [
+                "stin"
+            ],
+            "todo": ""
+        },
+        "kc_ps3300": {
+            "company": "KORG",
+            "product_names": [
+                "KORG Collection - PS-3300"
+            ],
+            "types": [
+                "Software Instrument Plugin"
+            ],
+            "formats": [
+                ""
+            ],
+            "version_names": [
+                ""
+            ],
+            "tsv_path": "/KORG/KORG_COLLECTION/KC_PS3300.tsv",
+            "release_dates": [
+                "October 28, 2025"
+            ],
+            "notes": "",
+            "contributors": [
+                "stin"
+            ],
+            "todo": ""
+        },
+        "kc_trinity": {
+            "company": "KORG",
+            "product_names": [
+                "KC TRINITY"
+            ],
+            "types": [
+                "Software Instrument Plugin"
+            ],
+            "formats": [
+                ""
+            ],
+            "version_names": [
+                ""
+            ],
+            "tsv_path": "/KORG/KORG_COLLECTION/KC_TRINITY.tsv",
+            "release_dates": [
+                "October 28, 2025"
+            ],
+            "notes": "",
+            "contributors": [
+                "stin"
+            ],
+            "todo": ""
+        },
+        "kc_triton": {
+            "company": "KORG",
+            "product_names": [
+                "KORG Collection - TRITON"
+            ],
+            "types": [
+                "Software Instrument Plugin"
+            ],
+            "formats": [
+                ""
+            ],
+            "version_names": [
+                ""
+            ],
+            "tsv_path": "/KORG/KORG_COLLECTION/KC_TRITON.tsv",
+            "release_dates": [
+                "December 26, 2019"
+            ],
+            "notes": "",
+            "contributors": [
+                "stin"
+            ],
+            "todo": ""
+        },
+        "kc_triton_extreme": {
+            "company": "KORG",
+            "product_names": [
+                "KORG Collection - TRITON Extreme"
+            ],
+            "types": [
+                "Software Instrument Plugin"
+            ],
+            "formats": [
+                ""
+            ],
+            "version_names": [
+                ""
+            ],
+            "tsv_path": "/KORG/KORG_COLLECTION/KC_TRITON_EXTREME.tsv",
+            "release_dates": [
+                "July 29, 2021"
+            ],
+            "notes": "",
+            "contributors": [
+                "stin"
+            ],
+            "todo": ""
+        },
+        "kc_vox_super_continental": {
+            "company": "KORG",
+            "product_names": [
+                "KORG Collection - VOX Super Continental"
+            ],
+            "types": [
+                "Software Instrument Plugin"
+            ],
+            "formats": [
+                ""
+            ],
+            "version_names": [
+                ""
+            ],
+            "tsv_path": "/KORG/KORG_COLLECTION/KC_VOX_SUPER_CONTINENTAL.tsv",
+            "release_dates": [
+                "July 19, 2024"
+            ],
+            "notes": "",
+            "contributors": [
+                "stin"
+            ],
+            "todo": ""
+        },
+        "kc_wavestation": {
+            "company": "KORG",
+            "product_names": [
+                "WAVESTATION Legacy Collection",
+                "KORG Collection - WAVESTATION"
+            ],
+            "types": [
+                "Software Instrument Plugin"
+            ],
+            "formats": [
+                ""
+            ],
+            "version_names": [
+                ""
+            ],
+            "tsv_path": "/KORG/KORG_COLLECTION/KC_WAVESTATION.tsv",
+            "release_dates": [
+                "2004"
             ],
             "notes": "",
             "contributors": [
@@ -13047,7 +13336,7 @@
             "version_names": [
                 ""
             ],
-            "tsv_path": "/KORG/LEGACYCELL.tsv",
+            "tsv_path": "/KORG/KORG_COLLECTION/LEGACYCELL.tsv",
             "release_dates": [
                 "2004"
             ],
@@ -13459,30 +13748,6 @@
             ],
             "todo": ""
         },
-        "kc_trinity": {
-            "company": "KORG",
-            "product_names": [
-                "KC TRINITY"
-            ],
-            "types": [
-                "Software Instrument Plugin"
-            ],
-            "formats": [
-                ""
-            ],
-            "version_names": [
-                ""
-            ],
-            "tsv_path": "/KORG/TRINITY/KC_TRINITY.tsv",
-            "release_dates": [
-                "October 28, 2025"
-            ],
-            "notes": "",
-            "contributors": [
-                "stin"
-            ],
-            "todo": ""
-        },
         "tr_rack": {
             "company": "KORG",
             "product_names": [
@@ -13605,54 +13870,6 @@
                 "2001"
             ],
             "notes": "Has the same WaveROM as TRITON",
-            "contributors": [
-                "stin"
-            ],
-            "todo": ""
-        },
-        "kc_triton_extreme": {
-            "company": "KORG",
-            "product_names": [
-                "KORG Collection - TRITON Extreme"
-            ],
-            "types": [
-                "Software Instrument Plugin"
-            ],
-            "formats": [
-                ""
-            ],
-            "version_names": [
-                ""
-            ],
-            "tsv_path": "/KORG/TRITON/KC_TRITON_EXTREME.tsv",
-            "release_dates": [
-                "July 29, 2021"
-            ],
-            "notes": "",
-            "contributors": [
-                "stin"
-            ],
-            "todo": ""
-        },
-        "kc_triton": {
-            "company": "KORG",
-            "product_names": [
-                "KORG Collection - TRITON"
-            ],
-            "types": [
-                "Software Instrument Plugin"
-            ],
-            "formats": [
-                ""
-            ],
-            "version_names": [
-                ""
-            ],
-            "tsv_path": "/KORG/TRITON/KC_TRITON.tsv",
-            "release_dates": [
-                "December 26, 2019"
-            ],
-            "notes": "",
             "contributors": [
                 "stin"
             ],
@@ -13803,31 +14020,6 @@
             "tsv_path": "/KORG/TRITON/TRITON.tsv",
             "release_dates": [
                 "1999"
-            ],
-            "notes": "",
-            "contributors": [
-                "stin"
-            ],
-            "todo": ""
-        },
-        "kc_wavestation": {
-            "company": "KORG",
-            "product_names": [
-                "WAVESTATION Legacy Collection",
-                "KORG Collection - WAVESTATION"
-            ],
-            "types": [
-                "Software Instrument Plugin"
-            ],
-            "formats": [
-                ""
-            ],
-            "version_names": [
-                ""
-            ],
-            "tsv_path": "/KORG/WAVESTATION/KC_WAVESTATION.tsv",
-            "release_dates": [
-                "2004"
             ],
             "notes": "",
             "contributors": [

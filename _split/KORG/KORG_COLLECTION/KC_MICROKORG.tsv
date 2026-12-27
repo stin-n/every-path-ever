@@ -1,0 +1,457 @@
+KORG	KC microKORG	Program -> microKORG	A.11 TranceyArpeg	
+KORG	KC microKORG	Program -> microKORG	A.12 AcidSawBass	
+KORG	KC microKORG	Program -> microKORG	A.13 UnisonSawLD	
+KORG	KC microKORG	Program -> microKORG	A.14 UnisonHP+LP	
+KORG	KC microKORG	Program -> microKORG	A.15 WeepyLead	
+KORG	KC microKORG	Program -> microKORG	A.16 Slippy Pad	
+KORG	KC microKORG	Program -> microKORG	A.17 SweepPolyPad	
+KORG	KC microKORG	Program -> microKORG	A.18 FilterString	
+KORG	KC microKORG	Program -> microKORG	A.21 AutoHouse	
+KORG	KC microKORG	Program -> microKORG	A.22 Burnin'Rave	
+KORG	KC microKORG	Program -> microKORG	A.23 X-ModPerc	
+KORG	KC microKORG	Program -> microKORG	A.24 HouseBass	
+KORG	KC microKORG	Program -> microKORG	A.25 DistortedBas	
+KORG	KC microKORG	Program -> microKORG	A.26 AcidSquBass	
+KORG	KC microKORG	Program -> microKORG	A.27 SyncBass	
+KORG	KC microKORG	Program -> microKORG	A.28 HardHouseLD	
+KORG	KC microKORG	Program -> microKORG	A.31 SequencePad	
+KORG	KC microKORG	Program -> microKORG	A.32 BleepsPerc	
+KORG	KC microKORG	Program -> microKORG	A.33 GatedSyncBas	
+KORG	KC microKORG	Program -> microKORG	A.34 Flap&Sweep	
+KORG	KC microKORG	Program -> microKORG	A.35 ReverseLead	
+KORG	KC microKORG	Program -> microKORG	A.36 IDM Pad	
+KORG	KC microKORG	Program -> microKORG	A.37 Flange5thPad	
+KORG	KC microKORG	Program -> microKORG	A.38 VoiceA	
+KORG	KC microKORG	Program -> microKORG	A.41 2StepBass	
+KORG	KC microKORG	Program -> microKORG	A.42 TechRingBass	
+KORG	KC microKORG	Program -> microKORG	A.43 ValveKickBas	
+KORG	KC microKORG	Program -> microKORG	A.44 DriveBass	
+KORG	KC microKORG	Program -> microKORG	A.45 BladeBass	
+KORG	KC microKORG	Program -> microKORG	A.46 SweepSyncLD	
+KORG	KC microKORG	Program -> microKORG	A.47 ScienceLead	
+KORG	KC microKORG	Program -> microKORG	A.48 GatedChord	
+KORG	KC microKORG	Program -> microKORG	A.51 DirtyBass	
+KORG	KC microKORG	Program -> microKORG	A.52 MG Bass 1	
+KORG	KC microKORG	Program -> microKORG	A.53 R&B Lead	
+KORG	KC microKORG	Program -> microKORG	A.54 PWM Strings	
+KORG	KC microKORG	Program -> microKORG	A.55 ReedPiano	
+KORG	KC microKORG	Program -> microKORG	A.56 BritishOrgan	
+KORG	KC microKORG	Program -> microKORG	A.57 SynthClav	
+KORG	KC microKORG	Program -> microKORG	A.58 TapeChoir	
+KORG	KC microKORG	Program -> microKORG	A.61 ElektricArpe	
+KORG	KC microKORG	Program -> microKORG	A.62 WaterEdge	
+KORG	KC microKORG	Program -> microKORG	A.63 80'sSynthBas	
+KORG	KC microKORG	Program -> microKORG	A.64 ReversSyncLD	
+KORG	KC microKORG	Program -> microKORG	A.65 BritePolySyn	
+KORG	KC microKORG	Program -> microKORG	A.66 PolySynth	
+KORG	KC microKORG	Program -> microKORG	A.67 Warm4thPad	
+KORG	KC microKORG	Program -> microKORG	A.68 OctaveString	
+KORG	KC microKORG	Program -> microKORG	A.71 KillaBeez	
+KORG	KC microKORG	Program -> microKORG	A.72 Diginator	
+KORG	KC microKORG	Program -> microKORG	A.73 Stutter	
+KORG	KC microKORG	Program -> microKORG	A.74 Invaders	
+KORG	KC microKORG	Program -> microKORG	A.75 RingChord	
+KORG	KC microKORG	Program -> microKORG	A.76 Sweepmin	
+KORG	KC microKORG	Program -> microKORG	A.77 NoisyHit	
+KORG	KC microKORG	Program -> microKORG	A.78 4OSCm7	
+KORG	KC microKORG	Program -> microKORG	A.81 Male-Ahhh	
+KORG	KC microKORG	Program -> microKORG	A.82 Male-Eeee	
+KORG	KC microKORG	Program -> microKORG	A.83 Male-Ahhh5th	
+KORG	KC microKORG	Program -> microKORG	A.84 VocoderEns	
+KORG	KC microKORG	Program -> microKORG	A.85 VocoderCho	
+KORG	KC microKORG	Program -> microKORG	A.86 Vocoder5th	
+KORG	KC microKORG	Program -> microKORG	A.87 BassVocoder	
+KORG	KC microKORG	Program -> microKORG	A.88 VoiceChanger	
+KORG	KC microKORG	Program -> microKORG	B.11 SynthHarp	
+KORG	KC microKORG	Program -> microKORG	B.12 AcidRingBass	
+KORG	KC microKORG	Program -> microKORG	B.13 UnisonRingLD	
+KORG	KC microKORG	Program -> microKORG	B.14 PhaserLead	
+KORG	KC microKORG	Program -> microKORG	B.15 SynthPizz	
+KORG	KC microKORG	Program -> microKORG	B.16 EuphoricSyn	
+KORG	KC microKORG	Program -> microKORG	B.17 Flashin'Pad	
+KORG	KC microKORG	Program -> microKORG	B.18 StreamPad	
+KORG	KC microKORG	Program -> microKORG	B.21 S&H Signal	
+KORG	KC microKORG	Program -> microKORG	B.22 DirtyMotion	
+KORG	KC microKORG	Program -> microKORG	B.23 RingPerc	
+KORG	KC microKORG	Program -> microKORG	B.24 OrganBass	
+KORG	KC microKORG	Program -> microKORG	B.25 UnisonSquBas	
+KORG	KC microKORG	Program -> microKORG	B.26 DetuneBass	
+KORG	KC microKORG	Program -> microKORG	B.27 ShortSynBass	
+KORG	KC microKORG	Program -> microKORG	B.28 NRG Stab	
+KORG	KC microKORG	Program -> microKORG	B.31 NoizeBlasts	
+KORG	KC microKORG	Program -> microKORG	B.32 FuturePerc	
+KORG	KC microKORG	Program -> microKORG	B.33 RhythmicPad	
+KORG	KC microKORG	Program -> microKORG	B.34 PumpOrgan	
+KORG	KC microKORG	Program -> microKORG	B.35 LazyPitch	
+KORG	KC microKORG	Program -> microKORG	B.36 BPF4thPad	
+KORG	KC microKORG	Program -> microKORG	B.37 FuturePad	
+KORG	KC microKORG	Program -> microKORG	B.38 ShadowPad	
+KORG	KC microKORG	Program -> microKORG	B.41 X-ModBass	
+KORG	KC microKORG	Program -> microKORG	B.42 PipeBass	
+KORG	KC microKORG	Program -> microKORG	B.43 ReverseBass	
+KORG	KC microKORG	Program -> microKORG	B.44 RingSyncBass	
+KORG	KC microKORG	Program -> microKORG	B.45 HPFSweepBass	
+KORG	KC microKORG	Program -> microKORG	B.46 NuSkoolDrop	
+KORG	KC microKORG	Program -> microKORG	B.47 ModLead	
+KORG	KC microKORG	Program -> microKORG	B.48 GrimeyStorm	
+KORG	KC microKORG	Program -> microKORG	B.51 DarkBass	
+KORG	KC microKORG	Program -> microKORG	B.52 MG Bass 2	
+KORG	KC microKORG	Program -> microKORG	B.53 Sub Bass	
+KORG	KC microKORG	Program -> microKORG	B.54 70'sFunkLead	
+KORG	KC microKORG	Program -> microKORG	B.55 RockOrgan	
+KORG	KC microKORG	Program -> microKORG	B.56 PercOrgan	
+KORG	KC microKORG	Program -> microKORG	B.57 PhaserClav	
+KORG	KC microKORG	Program -> microKORG	B.58 StringMachin	
+KORG	KC microKORG	Program -> microKORG	B.61 AnalogBell	
+KORG	KC microKORG	Program -> microKORG	B.62 StairsPad	
+KORG	KC microKORG	Program -> microKORG	B.63 TriangleLead	
+KORG	KC microKORG	Program -> microKORG	B.64 RandomComp	
+KORG	KC microKORG	Program -> microKORG	B.65 StabSaw	
+KORG	KC microKORG	Program -> microKORG	B.66 SquareComp	
+KORG	KC microKORG	Program -> microKORG	B.67 DetunedComp	
+KORG	KC microKORG	Program -> microKORG	B.68 OldStrings	
+KORG	KC microKORG	Program -> microKORG	B.71 TimeZoneSFX	
+KORG	KC microKORG	Program -> microKORG	B.72 Domin8or	
+KORG	KC microKORG	Program -> microKORG	B.73 Thunder	
+KORG	KC microKORG	Program -> microKORG	B.74 Cry	
+KORG	KC microKORG	Program -> microKORG	B.75 HPFm7Chord	
+KORG	KC microKORG	Program -> microKORG	B.76 M3rdChord	
+KORG	KC microKORG	Program -> microKORG	B.77 HardcoreHit	
+KORG	KC microKORG	Program -> microKORG	B.78 ArtcoreM7	
+KORG	KC microKORG	Program -> microKORG	B.81 Female-Ahhh	
+KORG	KC microKORG	Program -> microKORG	B.82 Kid-Eeey	
+KORG	KC microKORG	Program -> microKORG	B.83 Kid-Ahhh-Wow	
+KORG	KC microKORG	Program -> microKORG	B.84 VocoderPulse	
+KORG	KC microKORG	Program -> microKORG	B.85 VocoderSqu	
+KORG	KC microKORG	Program -> microKORG	B.86 VocoderWah	
+KORG	KC microKORG	Program -> microKORG	B.87 VocoderVoxWv	
+KORG	KC microKORG	Program -> microKORG	B.88 VocoderDWGS	
+KORG	KC microKORG	Program -> microKORG S	A.11 Pump Stab	
+KORG	KC microKORG	Program -> microKORG S	A.12 Plucky Synth	
+KORG	KC microKORG	Program -> microKORG S	A.13 UniArpo	
+KORG	KC microKORG	Program -> microKORG S	A.14 Complicados	
+KORG	KC microKORG	Program -> microKORG S	A.15 Growler	
+KORG	KC microKORG	Program -> microKORG S	A.16 Heroic Lead	
+KORG	KC microKORG	Program -> microKORG S	A.17 AMxPM Synth	
+KORG	KC microKORG	Program -> microKORG S	A.18 ClaviPhone	
+KORG	KC microKORG	Program -> microKORG S	A.21 TriStep Jag	
+KORG	KC microKORG	Program -> microKORG S	A.22 Metallic Arp	
+KORG	KC microKORG	Program -> microKORG S	A.23 Build Arp	
+KORG	KC microKORG	Program -> microKORG S	A.24 Gnaw Bass	
+KORG	KC microKORG	Program -> microKORG S	A.25 Stab Base	
+KORG	KC microKORG	Program -> microKORG S	A.26 Child's Play	
+KORG	KC microKORG	Program -> microKORG S	A.27 Planet Lead	
+KORG	KC microKORG	Program -> microKORG S	A.28 Space Cat	
+KORG	KC microKORG	Program -> microKORG S	A.31 PluckSin	
+KORG	KC microKORG	Program -> microKORG S	A.32 Crispy Lead	
+KORG	KC microKORG	Program -> microKORG S	A.33 Birdy Synth	
+KORG	KC microKORG	Program -> microKORG S	A.34 Peacebells	
+KORG	KC microKORG	Program -> microKORG S	A.35 PanPolyfonic	
+KORG	KC microKORG	Program -> microKORG S	A.36 Trills	
+KORG	KC microKORG	Program -> microKORG S	A.37 Tasty Bath	
+KORG	KC microKORG	Program -> microKORG S	A.38 Oscillation	
+KORG	KC microKORG	Program -> microKORG S	A.41 Nasty Bath	
+KORG	KC microKORG	Program -> microKORG S	A.42 ScaryVoxBass	
+KORG	KC microKORG	Program -> microKORG S	A.43 Bad Bass	
+KORG	KC microKORG	Program -> microKORG S	A.44 Jaws' Death	
+KORG	KC microKORG	Program -> microKORG S	A.45 Angry Tiger	
+KORG	KC microKORG	Program -> microKORG S	A.46 Lane Drive	
+KORG	KC microKORG	Program -> microKORG S	A.47 Rampaging	
+KORG	KC microKORG	Program -> microKORG S	A.48 RiseFall Arp	
+KORG	KC microKORG	Program -> microKORG S	A.51 Disco Bass	
+KORG	KC microKORG	Program -> microKORG S	A.52 eF eM Bass	
+KORG	KC microKORG	Program -> microKORG S	A.53 Whip Lead	
+KORG	KC microKORG	Program -> microKORG S	A.54 Bad Stab	
+KORG	KC microKORG	Program -> microKORG S	A.55 Tine E.Piano	
+KORG	KC microKORG	Program -> microKORG S	A.56 eF eM Piano	
+KORG	KC microKORG	Program -> microKORG S	A.57 VelFiltClav	
+KORG	KC microKORG	Program -> microKORG S	A.58 Robot Mouth	
+KORG	KC microKORG	Program -> microKORG S	A.61 NewWave Bass	
+KORG	KC microKORG	Program -> microKORG S	A.62 Classic Lead	
+KORG	KC microKORG	Program -> microKORG S	A.63 Spaceship	
+KORG	KC microKORG	Program -> microKORG S	A.64 Major Lead	
+KORG	KC microKORG	Program -> microKORG S	A.65 Squ Rez Lead	
+KORG	KC microKORG	Program -> microKORG S	A.66 Lofi Beep	
+KORG	KC microKORG	Program -> microKORG S	A.67 Cerebellum	
+KORG	KC microKORG	Program -> microKORG S	A.68 SimpleString	
+KORG	KC microKORG	Program -> microKORG S	A.71 Sickness	
+KORG	KC microKORG	Program -> microKORG S	A.72 Light Gun	
+KORG	KC microKORG	Program -> microKORG S	A.73 Transporter	
+KORG	KC microKORG	Program -> microKORG S	A.74 Antiterror	
+KORG	KC microKORG	Program -> microKORG S	A.75 Sweep Chord	
+KORG	KC microKORG	Program -> microKORG S	A.76 Bruiser	
+KORG	KC microKORG	Program -> microKORG S	A.77 Haus Chord	
+KORG	KC microKORG	Program -> microKORG S	A.78 Love Parade	
+KORG	KC microKORG	Program -> microKORG S	A.81 Vox Chord	
+KORG	KC microKORG	Program -> microKORG S	A.82 Singer	
+KORG	KC microKORG	Program -> microKORG S	A.83 LadyVoyce	
+KORG	KC microKORG	Program -> microKORG S	A.84 DemonVoyce	
+KORG	KC microKORG	Program -> microKORG S	A.85 Crystalize	
+KORG	KC microKORG	Program -> microKORG S	A.86 Chopping	
+KORG	KC microKORG	Program -> microKORG S	A.87 Simple Echo	
+KORG	KC microKORG	Program -> microKORG S	A.88 Coil Spring	
+KORG	KC microKORG	Program -> KC Expansion	A.11 TrancePosse	
+KORG	KC microKORG	Program -> KC Expansion	A.12 Cinematic Pad	
+KORG	KC microKORG	Program -> KC Expansion	A.13 Dist SQ Pluck	
+KORG	KC microKORG	Program -> KC Expansion	A.14 Dirty Electro Bass	
+KORG	KC microKORG	Program -> KC Expansion	A.15 Evil Lead	
+KORG	KC microKORG	Program -> KC Expansion	A.16 Ducking BPF Pad	
+KORG	KC microKORG	Program -> KC Expansion	A.17 Juicy Seq	
+KORG	KC microKORG	Program -> KC Expansion	A.18 Retro Sweep	
+KORG	KC microKORG	Program -> KC Expansion	A.21 5th Warm Pad	
+KORG	KC microKORG	Program -> KC Expansion	A.22 micro E.Piano	
+KORG	KC microKORG	Program -> KC Expansion	A.23 Arpeggi Pluck	
+KORG	KC microKORG	Program -> KC Expansion	A.24 Detroit STR	
+KORG	KC microKORG	Program -> KC Expansion	A.25 FMSQ Bass	
+KORG	KC microKORG	Program -> KC Expansion	A.26 Killer Lead	
+KORG	KC microKORG	Program -> KC Expansion	A.27 The Beggining	
+KORG	KC microKORG	Program -> KC Expansion	A.28 TECHNO Beat	
+KORG	KC microKORG	Program -> KC Expansion	A.31 Birdsong Pad	
+KORG	KC microKORG	Program -> KC Expansion	A.32 Diamond Dust Pad	
+KORG	KC microKORG	Program -> KC Expansion	A.33 Planetarium Pad	
+KORG	KC microKORG	Program -> KC Expansion	A.34 Fairy Tale	
+KORG	KC microKORG	Program -> KC Expansion	A.35 Now Proccessing...	
+KORG	KC microKORG	Program -> KC Expansion	A.36 Ring SEQ	
+KORG	KC microKORG	Program -> KC Expansion	A.37 Virtual Nostalgia	
+KORG	KC microKORG	Program -> KC Expansion	A.38 RAZOR Beat	
+KORG	KC microKORG	Program -> KC Expansion	A.41 Pure Size	
+KORG	KC microKORG	Program -> KC Expansion	A.42 Full Cup	
+KORG	KC microKORG	Program -> KC Expansion	A.43 Undertow	
+KORG	KC microKORG	Program -> KC Expansion	A.44 Basilisk	
+KORG	KC microKORG	Program -> KC Expansion	A.45 Classix Stab	
+KORG	KC microKORG	Program -> KC Expansion	A.46 Harper Lead	
+KORG	KC microKORG	Program -> KC Expansion	A.47 Speeder Arp	
+KORG	KC microKORG	Program -> KC Expansion	A.48 Death Call	
+KORG	KC microKORG	Program -> KC Expansion	A.51 Shuffle Chord	
+KORG	KC microKORG	Program -> KC Expansion	A.52 Tumble Tumble	
+KORG	KC microKORG	Program -> KC Expansion	A.53 Chunks	
+KORG	KC microKORG	Program -> KC Expansion	A.54 Palm Mute	
+KORG	KC microKORG	Program -> KC Expansion	A.55 Sunset Top Down	
+KORG	KC microKORG	Program -> KC Expansion	A.56 Retrorgan	
+KORG	KC microKORG	Program -> KC Expansion	A.57 Mild Trem	
+KORG	KC microKORG	Program -> KC Expansion	A.58 Skitter Poly	
+KORG	KC microKORG	Program -> KC Expansion	A.61 EP & Pad	
+KORG	KC microKORG	Program -> KC Expansion	A.62 Sine Screw	
+KORG	KC microKORG	Program -> KC Expansion	A.63 Vel Rez Bass	
+KORG	KC microKORG	Program -> KC Expansion	A.64 Eightball Bass	
+KORG	KC microKORG	Program -> KC Expansion	A.65 Deep Synth EP	
+KORG	KC microKORG	Program -> KC Expansion	A.66 Morph Lead	
+KORG	KC microKORG	Program -> KC Expansion	A.67 Lolly & Pops	
+KORG	KC microKORG	Program -> KC Expansion	A.68 Vocal Tinkles	
+KORG	KC microKORG	Program -> KC Expansion	A.71 ElektroDrummer	
+KORG	KC microKORG	Program -> KC Expansion	A.72 TOM 09	
+KORG	KC microKORG	Program -> KC Expansion	A.73 MK Alert	
+KORG	KC microKORG	Program -> KC Expansion	A.74 Combatoze	
+KORG	KC microKORG	Program -> KC Expansion	A.75 Hit Rip Wide	
+KORG	KC microKORG	Program -> KC Expansion	A.76 Trailer Bass	
+KORG	KC microKORG	Program -> KC Expansion	A.77 Crystal Clear	
+KORG	KC microKORG	Program -> KC Expansion	A.78 Ultimate Rave	
+KORG	KC microKORG	Program -> KC Expansion	A.81 Mellow Vocoder	
+KORG	KC microKORG	Program -> KC Expansion	A.82 Scoop Glide Vocoder	
+KORG	KC microKORG	Program -> KC Expansion	A.83 Ambient Vocoder	
+KORG	KC microKORG	Program -> KC Expansion	A.84 5th Vox Lead	
+KORG	KC microKORG	Program -> KC Expansion	A.85 Vocoder Mix	
+KORG	KC microKORG	Program -> KC Expansion	A.86 Voco LeadBass	
+KORG	KC microKORG	Program -> KC Expansion	A.87 DWGS Vocoder	
+KORG	KC microKORG	Program -> KC Expansion	A.88 Weird Accompany	
+KORG	KC microKORG	Program -> KORG USA	A.11 Clouds	
+KORG	KC microKORG	Program -> KORG USA	A.12 Yore	
+KORG	KC microKORG	Program -> KORG USA	A.13 Flying	
+KORG	KC microKORG	Program -> KORG USA	A.14 Follow the L	
+KORG	KC microKORG	Program -> KORG USA	A.15 Bada Badadum	
+KORG	KC microKORG	Program -> KORG USA	A.16 Yum Yumz	
+KORG	KC microKORG	Program -> KORG USA	A.17 Seven	
+KORG	KC microKORG	Program -> KORG USA	A.18 Old Computer	
+KORG	KC microKORG	Program -> KORG USA	A.21 Cerebellum	
+KORG	KC microKORG	Program -> KORG USA	A.22 Gut Punch	
+KORG	KC microKORG	Program -> KORG USA	A.23 Deshinifnu	
+KORG	KC microKORG	Program -> KORG USA	A.24 Fun Fun Fun	
+KORG	KC microKORG	Program -> KORG USA	A.25 Nice Ice	
+KORG	KC microKORG	Program -> KORG USA	A.26 Big Saw	
+KORG	KC microKORG	Program -> KORG USA	A.27 Baka Tat	
+KORG	KC microKORG	Program -> KORG USA	A.28 Lily Pad	
+KORG	KC microKORG	Program -> KORG USA	A.31 Three's the	
+KORG	KC microKORG	Program -> KORG USA	A.32 Child's Play	
+KORG	KC microKORG	Program -> KORG USA	A.33 Bicameral	
+KORG	KC microKORG	Program -> KORG USA	A.34 Classic	
+KORG	KC microKORG	Program -> KORG USA	A.35 Whoa there	
+KORG	KC microKORG	Program -> KORG USA	A.36 Death Circus	
+KORG	KC microKORG	Program -> KORG USA	A.37 Crossed	
+KORG	KC microKORG	Program -> KORG USA	A.38 Classic lead	
+KORG	KC microKORG	Program -> KORG USA	A.41 S&H Pad	
+KORG	KC microKORG	Program -> KORG USA	A.42 Elektro	
+KORG	KC microKORG	Program -> KORG USA	A.43 Selector	
+KORG	KC microKORG	Program -> KORG USA	A.44 Use the MOD	
+KORG	KC microKORG	Program -> KORG USA	A.45 Madhe	
+KORG	KC microKORG	Program -> KORG USA	A.46 Reedham	
+KORG	KC microKORG	Program -> KORG USA	A.47 Reedy Wind	
+KORG	KC microKORG	Program -> KORG USA	A.48 Monotron	
+KORG	KC microKORG	Program -> KORG USA	A.51 XistrPiano	
+KORG	KC microKORG	Program -> KORG USA	A.52 Jaws of Deat	
+KORG	KC microKORG	Program -> KORG USA	A.53 TameLoner	
+KORG	KC microKORG	Program -> KORG USA	A.54 Dark Pad	
+KORG	KC microKORG	Program -> KORG USA	A.55 BubBass	
+KORG	KC microKORG	Program -> KORG USA	A.56 SawSquare	
+KORG	KC microKORG	Program -> KORG USA	A.57 Vingnat	
+KORG	KC microKORG	Program -> KORG USA	A.58 Big Synth	
+KORG	KC microKORG	Program -> KORG USA	A.61 70sSquare	
+KORG	KC microKORG	Program -> KORG USA	A.62 VintBrass	
+KORG	KC microKORG	Program -> KORG USA	A.63 atmos	
+KORG	KC microKORG	Program -> KORG USA	A.64 Spaceship	
+KORG	KC microKORG	Program -> KORG USA	A.65 FiltBsSn	
+KORG	KC microKORG	Program -> KORG USA	A.66 Comborgan	
+KORG	KC microKORG	Program -> KORG USA	A.67 padap	
+KORG	KC microKORG	Program -> KORG USA	A.68 Berdlund	
+KORG	KC microKORG	Program -> KORG USA	A.71 70sci-hit	
+KORG	KC microKORG	Program -> KORG USA	A.72 Broken	
+KORG	KC microKORG	Program -> KORG USA	A.73 Beach	
+KORG	KC microKORG	Program -> KORG USA	A.74 cray	
+KORG	KC microKORG	Program -> KORG USA	A.75 duophone	
+KORG	KC microKORG	Program -> KORG USA	A.76 loveparade	
+KORG	KC microKORG	Program -> KORG USA	A.77 Falling	
+KORG	KC microKORG	Program -> KORG USA	A.78 reznotes	
+KORG	KC microKORG	Program -> KORG USA	A.81 Vocodin'	
+KORG	KC microKORG	Program -> KORG USA	A.82 Audiecho	
+KORG	KC microKORG	Program -> KORG USA	A.83 Org'n'code	
+KORG	KC microKORG	Program -> KORG USA	A.84 Cyborg	
+KORG	KC microKORG	Program -> KORG USA	A.85 SingPlay	
+KORG	KC microKORG	Program -> KORG USA	A.86 S&H VOCODE	
+KORG	KC microKORG	Program -> KORG USA	A.87 TmpoKnb	
+KORG	KC microKORG	Program -> KORG USA	A.88 VcdrBass	
+KORG	KC microKORG	Program -> KORG USA	B.11 DUB	
+KORG	KC microKORG	Program -> KORG USA	B.12 Arpejmatr	
+KORG	KC microKORG	Program -> KORG USA	B.13 Stringz	
+KORG	KC microKORG	Program -> KORG USA	B.14 80s	
+KORG	KC microKORG	Program -> KORG USA	B.15 Oowah	
+KORG	KC microKORG	Program -> KORG USA	B.16 Pl	
+KORG	KC microKORG	Program -> KORG USA	B.17 PlyPhz	
+KORG	KC microKORG	Program -> KORG USA	B.18 SqrPad	
+KORG	KC microKORG	Program -> KORG USA	B.21 Pad'n'Arp	
+KORG	KC microKORG	Program -> KORG USA	B.22 Sdluodc	
+KORG	KC microKORG	Program -> KORG USA	B.23 BosBas	
+KORG	KC microKORG	Program -> KORG USA	B.24 Goodness	
+KORG	KC microKORG	Program -> KORG USA	B.25 LFslow	
+KORG	KC microKORG	Program -> KORG USA	B.26 Sawlead	
+KORG	KC microKORG	Program -> KORG USA	B.27 Sickness	
+KORG	KC microKORG	Program -> KORG USA	B.28 Upward	
+KORG	KC microKORG	Program -> KORG USA	B.31 Clubz	
+KORG	KC microKORG	Program -> KORG USA	B.32 Bwah	
+KORG	KC microKORG	Program -> KORG USA	B.33 Wurlesque	
+KORG	KC microKORG	Program -> KORG USA	B.34 HPF Pad	
+KORG	KC microKORG	Program -> KORG USA	B.35 SAX	
+KORG	KC microKORG	Program -> KORG USA	B.36 GreatSynth	
+KORG	KC microKORG	Program -> KORG USA	B.37 Peaceful	
+KORG	KC microKORG	Program -> KORG USA	B.38 Bells	
+KORG	KC microKORG	Program -> KORG USA	B.41 SawBass	
+KORG	KC microKORG	Program -> KORG USA	B.42 Plinky	
+KORG	KC microKORG	Program -> KORG USA	B.43 MS Lead	
+KORG	KC microKORG	Program -> KORG USA	B.44 Skwuts	
+KORG	KC microKORG	Program -> KORG USA	B.45 ModWhPan	
+KORG	KC microKORG	Program -> KORG USA	B.46 BandPoly	
+KORG	KC microKORG	Program -> KORG USA	B.47 Growler	
+KORG	KC microKORG	Program -> KORG USA	B.48 Downward	
+KORG	KC microKORG	Program -> KORG USA	B.51 Cica	
+KORG	KC microKORG	Program -> KORG USA	B.52 Dance Organ	
+KORG	KC microKORG	Program -> KORG USA	B.53 Beef Bass	
+KORG	KC microKORG	Program -> KORG USA	B.54 Sub bass	
+KORG	KC microKORG	Program -> KORG USA	B.55 VelFiltClav	
+KORG	KC microKORG	Program -> KORG USA	B.56 Orange	
+KORG	KC microKORG	Program -> KORG USA	B.57 Spaceship	
+KORG	KC microKORG	Program -> KORG USA	B.58 Suspense	
+KORG	KC microKORG	Program -> KORG USA	B.61 Orguesque	
+KORG	KC microKORG	Program -> KORG USA	B.62 OverTony	
+KORG	KC microKORG	Program -> KORG USA	B.63 UniArpo	
+KORG	KC microKORG	Program -> KORG USA	B.64 ModBreaksIt	
+KORG	KC microKORG	Program -> KORG USA	B.65 Janisch	
+KORG	KC microKORG	Program -> KORG USA	B.66 Plumbing	
+KORG	KC microKORG	Program -> KORG USA	B.67 FatBass	
+KORG	KC microKORG	Program -> KORG USA	B.68 Doodaboop	
+KORG	KC microKORG	Program -> KORG USA	B.71 Seasick	
+KORG	KC microKORG	Program -> KORG USA	B.72 Realease	
+KORG	KC microKORG	Program -> KORG USA	B.73 Gameshow	
+KORG	KC microKORG	Program -> KORG USA	B.74 GarageAlarm	
+KORG	KC microKORG	Program -> KORG USA	B.75 Drop	
+KORG	KC microKORG	Program -> KORG USA	B.76 Nice Try	
+KORG	KC microKORG	Program -> KORG USA	B.77 Shifting	
+KORG	KC microKORG	Program -> KORG USA	B.78 SpaceBugs	
+KORG	KC microKORG	Program -> KORG USA	B.81 LadyVoyce	
+KORG	KC microKORG	Program -> KORG USA	B.82 ManBot	
+KORG	KC microKORG	Program -> KORG USA	B.83 Aliens	
+KORG	KC microKORG	Program -> KORG USA	B.84 EcoyVocSaw	
+KORG	KC microKORG	Program -> KORG USA	B.85 Caveman	
+KORG	KC microKORG	Program -> KORG USA	B.86 Phasey	
+KORG	KC microKORG	Program -> KORG USA	B.87 Devilwhisper	
+KORG	KC microKORG	Program -> KORG USA	B.88 Robob	
+KORG	KC microKORG	OSC1	Saw	
+KORG	KC microKORG	OSC1	Square	
+KORG	KC microKORG	OSC1	Triangle	
+KORG	KC microKORG	OSC1	Sine	
+KORG	KC microKORG	OSC1	Vox	
+KORG	KC microKORG	OSC1 -> DWGS	01:SynSine1	
+KORG	KC microKORG	OSC1 -> DWGS	02:SynSine2	
+KORG	KC microKORG	OSC1 -> DWGS	03:SynSine3	
+KORG	KC microKORG	OSC1 -> DWGS	04:SynSine4	
+KORG	KC microKORG	OSC1 -> DWGS	05:SynSine5	
+KORG	KC microKORG	OSC1 -> DWGS	06:SynSine6	
+KORG	KC microKORG	OSC1 -> DWGS	07:SynSine7	
+KORG	KC microKORG	OSC1 -> DWGS	08:SynBass1	
+KORG	KC microKORG	OSC1 -> DWGS	09:SynBass2	
+KORG	KC microKORG	OSC1 -> DWGS	10:SynBass3	
+KORG	KC microKORG	OSC1 -> DWGS	11:SynBass4	
+KORG	KC microKORG	OSC1 -> DWGS	12:SynBass5	
+KORG	KC microKORG	OSC1 -> DWGS	13:SynBass6	
+KORG	KC microKORG	OSC1 -> DWGS	14:SynBass7	
+KORG	KC microKORG	OSC1 -> DWGS	15:SynWave1	
+KORG	KC microKORG	OSC1 -> DWGS	16:SynWave2	
+KORG	KC microKORG	OSC1 -> DWGS	17:SynWave3	
+KORG	KC microKORG	OSC1 -> DWGS	18:SynWave4	
+KORG	KC microKORG	OSC1 -> DWGS	19:SynWave5	
+KORG	KC microKORG	OSC1 -> DWGS	20:SynWave6	
+KORG	KC microKORG	OSC1 -> DWGS	21:SynWave7	
+KORG	KC microKORG	OSC1 -> DWGS	22:SynWave8	
+KORG	KC microKORG	OSC1 -> DWGS	23:SynWave9	
+KORG	KC microKORG	OSC1 -> DWGS	24:5thWave1	
+KORG	KC microKORG	OSC1 -> DWGS	25:5thWave2	
+KORG	KC microKORG	OSC1 -> DWGS	26:5thWave3	
+KORG	KC microKORG	OSC1 -> DWGS	27:Digi1	
+KORG	KC microKORG	OSC1 -> DWGS	28:Digi2	
+KORG	KC microKORG	OSC1 -> DWGS	29:Digi3	
+KORG	KC microKORG	OSC1 -> DWGS	30:Digi4	
+KORG	KC microKORG	OSC1 -> DWGS	31:Digi5	
+KORG	KC microKORG	OSC1 -> DWGS	32:Digi6	
+KORG	KC microKORG	OSC1 -> DWGS	33:Digi7	
+KORG	KC microKORG	OSC1 -> DWGS	34:Digi8	
+KORG	KC microKORG	OSC1 -> DWGS	35:Endless	
+KORG	KC microKORG	OSC1 -> DWGS	36:E.Piano1	
+KORG	KC microKORG	OSC1 -> DWGS	37:E.Piano2	
+KORG	KC microKORG	OSC1 -> DWGS	38:E.Piano3	
+KORG	KC microKORG	OSC1 -> DWGS	39:E.Piano4	
+KORG	KC microKORG	OSC1 -> DWGS	40:Organ1	
+KORG	KC microKORG	OSC1 -> DWGS	41:Organ2	
+KORG	KC microKORG	OSC1 -> DWGS	42:Organ3	
+KORG	KC microKORG	OSC1 -> DWGS	43:Organ4	
+KORG	KC microKORG	OSC1 -> DWGS	44:Organ5	
+KORG	KC microKORG	OSC1 -> DWGS	45:Organ6	
+KORG	KC microKORG	OSC1 -> DWGS	46:Organ7	
+KORG	KC microKORG	OSC1 -> DWGS	47:Clav1	
+KORG	KC microKORG	OSC1 -> DWGS	48:Clav2	
+KORG	KC microKORG	OSC1 -> DWGS	49:Guitar1	
+KORG	KC microKORG	OSC1 -> DWGS	50:Guitar2	
+KORG	KC microKORG	OSC1 -> DWGS	51:Guitar3	
+KORG	KC microKORG	OSC1 -> DWGS	52:Bass1	
+KORG	KC microKORG	OSC1 -> DWGS	53:Bass2	
+KORG	KC microKORG	OSC1 -> DWGS	54:Bass3	
+KORG	KC microKORG	OSC1 -> DWGS	55:Bass4	
+KORG	KC microKORG	OSC1 -> DWGS	56:Bass5	
+KORG	KC microKORG	OSC1 -> DWGS	57:Bell1	
+KORG	KC microKORG	OSC1 -> DWGS	58:Bell2	
+KORG	KC microKORG	OSC1 -> DWGS	59:Bell3	
+KORG	KC microKORG	OSC1 -> DWGS	60:Bell4	
+KORG	KC microKORG	OSC1 -> DWGS	61:Voice1	
+KORG	KC microKORG	OSC1 -> DWGS	62:Voice2	
+KORG	KC microKORG	OSC1 -> DWGS	63:Voice3	
+KORG	KC microKORG	OSC1 -> DWGS	64:Voice4	
+KORG	KC microKORG	OSC1	Noise	
+KORG	KC microKORG	OSC2	SAW	
+KORG	KC microKORG	OSC2	SQUARE	
+KORG	KC microKORG	OSC2	TRIANGLE	
