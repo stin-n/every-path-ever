@@ -6158,6 +6158,30 @@
             ],
             "todo": ""
         },
+        "prosamples_9_steve_stevens_guitar": {
+            "company": "EastWest",
+            "product_names": [
+                "Prosamples 9 - Steve Stevens - Guitar Sample Collection"
+            ],
+            "types": [
+                "Sample Library"
+            ],
+            "formats": [
+                "AKAI"
+            ],
+            "version_names": [
+                "AKAI"
+            ],
+            "tsv_path": "/EASTWEST/PROSAMPLES/9_STEVE_STEVENS_GUITAR_AKAI.tsv",
+            "release_dates": [
+                "November 1994"
+            ],
+            "notes": "",
+            "contributors": [
+                "stin"
+            ],
+            "todo": ""
+        },
         "prosamples_12_phat_phunky_akai": {
             "company": "EastWest",
             "product_names": [
@@ -12892,7 +12916,7 @@
         "kc_ms20_v1": {
             "company": "KORG",
             "product_names": [
-                "KORG Collection - MS-20"
+                "MS-20 Legacy Collection"
             ],
             "types": [
                 "Software Instrument Plugin"
@@ -12940,7 +12964,7 @@
         "kc_polysix_v1": {
             "company": "KORG",
             "product_names": [
-                "KORG Collection - Polysix"
+                "Polysix Legacy Collection"
             ],
             "types": [
                 "Software Instrument Plugin"
@@ -13765,6 +13789,7 @@
         "kc_wavestation": {
             "company": "KORG",
             "product_names": [
+                "WAVESTATION Legacy Collection",
                 "KORG Collection - WAVESTATION"
             ],
             "types": [
