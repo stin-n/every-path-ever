@@ -13009,6 +13009,30 @@
             ],
             "todo": ""
         },
+        "kc_prophecy": {
+            "company": "KORG",
+            "product_names": [
+                "KORG Collection - Prophecy"
+            ],
+            "types": [
+                "Software Instrument Plugin"
+            ],
+            "formats": [
+                ""
+            ],
+            "version_names": [
+                ""
+            ],
+            "tsv_path": "/KORG/KC_PROPHECY.tsv",
+            "release_dates": [
+                "July 29, 2021"
+            ],
+            "notes": "",
+            "contributors": [
+                "stin"
+            ],
+            "todo": ""
+        },
         "legacycell": {
             "company": "KORG",
             "product_names": [
