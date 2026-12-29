@@ -349,7 +349,7 @@
             "release_dates": [
                 "September 1993"
             ],
-            "notes": "Included with the CD3000",
+            "notes": "Came bundled with the AKAI CD3000",
             "contributors": [
                 "stin"
             ],
@@ -5720,7 +5720,7 @@
             "release_dates": [
                 "September 1993"
             ],
-            "notes": "",
+            "notes": "Came bundled with the AKAI CD3000",
             "contributors": [
                 "stin"
             ],
@@ -6008,7 +6008,7 @@
             "release_dates": [
                 "September 1993"
             ],
-            "notes": "",
+            "notes": "Came bundled with the AKAI CD3000",
             "contributors": [
                 "stin"
             ],
@@ -8890,6 +8890,30 @@
                 "Colou"
             ],
             "todo": ""
+        },
+        "the_super_single": {
+            "company": "The Hollywood Edge",
+            "product_names": [
+                "The Super Single for AKAI CD3000"
+            ],
+            "types": [
+                "Sample Library"
+            ],
+            "formats": [
+                "AKAI"
+            ],
+            "version_names": [
+                ""
+            ],
+            "tsv_path": "/HOLLYWOOD_EDGE/THE_SUPER_SINGLE.tsv",
+            "release_dates": [
+                "September 1993"
+            ],
+            "notes": "Came bundled with the AKAI CD3000",
+            "contributors": [
+                "stin"
+            ],
+            "todo": ""
         }
     },
     "ik_multimedia": {
@@ -10904,7 +10928,7 @@
         "lightware_akai_1_stratus": {
             "company": "InVision",
             "product_names": [
-                "Lightware 1 Stratus"
+                "Lightware 1 Stratus Sound Sampler"
             ],
             "types": [
                 "Sample Library"
@@ -10919,7 +10943,7 @@
             "release_dates": [
                 "September 1993"
             ],
-            "notes": "",
+            "notes": "Came bundled with the AKAI CD3000",
             "contributors": [
                 "stin"
             ],
