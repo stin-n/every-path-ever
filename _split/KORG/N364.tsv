@@ -934,6 +934,22 @@ KORG	N364	Program -> Bank GM	133 Brush kit
 KORG	N364	Program -> Bank GM	134 Perc Kit	
 KORG	N364	Program -> Bank GM	135 Dance Kit	
 KORG	N364	Program -> Bank GM	136 Orch Kit	
+KORG	N364	Drumkit -> Internal	Drum Kit A1	
+KORG	N364	Drumkit -> Internal	Drum Kit A2	
+KORG	N364	Drumkit -> Internal	Drum Kit B1	
+KORG	N364	Drumkit -> Internal	Drum Kit B2	
+KORG	N364	Drumkit -> Internal	Drum Kit C1	
+KORG	N364	Drumkit -> Internal	Drum Kit C2	
+KORG	N364	Drumkit -> Internal	Drum Kit D1	
+KORG	N364	Drumkit -> Internal	Drum Kit D2	
+KORG	N364	Drumkit -> ROM	1 GM Kit	
+KORG	N364	Drumkit -> ROM	2 Power Kit	
+KORG	N364	Drumkit -> ROM	3 Analog Kit	
+KORG	N364	Drumkit -> ROM	4 Jazz Kit	
+KORG	N364	Drumkit -> ROM	5 Bruch Kit	
+KORG	N364	Drumkit -> ROM	6 Percussion Kit	
+KORG	N364	Drumkit -> ROM	7 Dance Kit	
+KORG	N364	Drumkit -> ROM	8 Orchestra Kit	
 KORG	N364	Multisound	000 A.Piano 1	
 KORG	N364	Multisound	001 A.Piano1LP	
 KORG	N364	Multisound	002 A.Piano 2	

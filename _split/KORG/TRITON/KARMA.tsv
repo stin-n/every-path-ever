@@ -766,3 +766,1131 @@ KORG	KARMA	Programs -> Bank E	E124 Bassik SynthBass
 KORG	KARMA	Programs -> Bank E	E125 Nasty TRicKy Kit	
 KORG	KARMA	Programs -> Bank E	E126 Euphoric Trancer	
 KORG	KARMA	Programs -> Bank E	E127 Hubble Pad	
+KORG	KARMA	Programs -> Bank G	G001 Acoustic Piano	
+KORG	KARMA	Programs -> Bank G	G002 Bright Piano	
+KORG	KARMA	Programs -> Bank G	G003 El.Grand Piano	
+KORG	KARMA	Programs -> Bank G	G004 Honkey-Tonk	
+KORG	KARMA	Programs -> Bank G	G005 Electric Piano 1	
+KORG	KARMA	Programs -> Bank G	G006 Electric Piano 2	
+KORG	KARMA	Programs -> Bank G	G007 Harpsichord	
+KORG	KARMA	Programs -> Bank G	G008 Clavi.	
+KORG	KARMA	Programs -> Bank G	G009 Celesta	
+KORG	KARMA	Programs -> Bank G	G010 Glockenspiel	
+KORG	KARMA	Programs -> Bank G	G011 Music Box	
+KORG	KARMA	Programs -> Bank G	G012 Vibraphone	
+KORG	KARMA	Programs -> Bank G	G013 Marimba	
+KORG	KARMA	Programs -> Bank G	G014 Xylophone	
+KORG	KARMA	Programs -> Bank G	G015 Tubular Bells	
+KORG	KARMA	Programs -> Bank G	G016 Santur	
+KORG	KARMA	Programs -> Bank G	G017 Drawbar Organ 1	
+KORG	KARMA	Programs -> Bank G	G018 PercussiveOrgan1	
+KORG	KARMA	Programs -> Bank G	G019 Rock Organ	
+KORG	KARMA	Programs -> Bank G	G020 Church Organ	
+KORG	KARMA	Programs -> Bank G	G021 Reed Organ	
+KORG	KARMA	Programs -> Bank G	G022 Accordion 1	
+KORG	KARMA	Programs -> Bank G	G023 Harmonica	
+KORG	KARMA	Programs -> Bank G	G024 Bandoneon	
+KORG	KARMA	Programs -> Bank G	G025 Nylon Guitar 1	
+KORG	KARMA	Programs -> Bank G	G026 Steel Guitar	
+KORG	KARMA	Programs -> Bank G	G027 Jazz Guitar	
+KORG	KARMA	Programs -> Bank G	G028 Clean Guitar	
+KORG	KARMA	Programs -> Bank G	G029 Muted Guitar	
+KORG	KARMA	Programs -> Bank G	G030 Overdrive Guitar	
+KORG	KARMA	Programs -> Bank G	G031 DistortionGuitar	
+KORG	KARMA	Programs -> Bank G	G032 Guitar Harmonics	
+KORG	KARMA	Programs -> Bank G	G033 Acoustic Bass	
+KORG	KARMA	Programs -> Bank G	G034 Fingered Bass	
+KORG	KARMA	Programs -> Bank G	G035 Picked Bass	
+KORG	KARMA	Programs -> Bank G	G036 Fretless Bass	
+KORG	KARMA	Programs -> Bank G	G037 Slap Bass 1	
+KORG	KARMA	Programs -> Bank G	G038 Slap Bass 2	
+KORG	KARMA	Programs -> Bank G	G039 Synth Bass 1	
+KORG	KARMA	Programs -> Bank G	G040 Synth Bass 2	
+KORG	KARMA	Programs -> Bank G	G041 Violin	
+KORG	KARMA	Programs -> Bank G	G042 Viola	
+KORG	KARMA	Programs -> Bank G	G043 Cello	
+KORG	KARMA	Programs -> Bank G	G044 Contrabass	
+KORG	KARMA	Programs -> Bank G	G045 Tremolo Strings	
+KORG	KARMA	Programs -> Bank G	G046 Pizzicato Str.	
+KORG	KARMA	Programs -> Bank G	G047 Orchestral Harp	
+KORG	KARMA	Programs -> Bank G	G048 Timpani	
+KORG	KARMA	Programs -> Bank G	G049 Strings	
+KORG	KARMA	Programs -> Bank G	G050 Slow Strings	
+KORG	KARMA	Programs -> Bank G	G051 Synth Strings 1	
+KORG	KARMA	Programs -> Bank G	G052 Synth Strings 2	
+KORG	KARMA	Programs -> Bank G	G053 Choir Aahs 1	
+KORG	KARMA	Programs -> Bank G	G054 Voice Oohs	
+KORG	KARMA	Programs -> Bank G	G055 Synth Vox	
+KORG	KARMA	Programs -> Bank G	G056 Orchestra Hit	
+KORG	KARMA	Programs -> Bank G	G057 Trumpet	
+KORG	KARMA	Programs -> Bank G	G058 Trombone 1	
+KORG	KARMA	Programs -> Bank G	G059 Tuba	
+KORG	KARMA	Programs -> Bank G	G060 Muted Trumpet 1	
+KORG	KARMA	Programs -> Bank G	G061 French Horn	
+KORG	KARMA	Programs -> Bank G	G062 Brass Section 1	
+KORG	KARMA	Programs -> Bank G	G063 Synth Brass 1	
+KORG	KARMA	Programs -> Bank G	G064 Synth Brass 2	
+KORG	KARMA	Programs -> Bank G	G065 Soprano Sax	
+KORG	KARMA	Programs -> Bank G	G066 Alto Sax	
+KORG	KARMA	Programs -> Bank G	G067 Tenor Sax	
+KORG	KARMA	Programs -> Bank G	G068 Baritone Sax	
+KORG	KARMA	Programs -> Bank G	G069 Oboe	
+KORG	KARMA	Programs -> Bank G	G070 English Horn	
+KORG	KARMA	Programs -> Bank G	G071 Bassoon	
+KORG	KARMA	Programs -> Bank G	G072 Clarinet	
+KORG	KARMA	Programs -> Bank G	G073 Piccolo	
+KORG	KARMA	Programs -> Bank G	G074 Flute	
+KORG	KARMA	Programs -> Bank G	G075 Recorder	
+KORG	KARMA	Programs -> Bank G	G076 Pan Flute	
+KORG	KARMA	Programs -> Bank G	G077 Blown Bottle	
+KORG	KARMA	Programs -> Bank G	G078 Shakuhachi	
+KORG	KARMA	Programs -> Bank G	G079 Whistle	
+KORG	KARMA	Programs -> Bank G	G080 Ocarina	
+KORG	KARMA	Programs -> Bank G	G081 Detuned Square	
+KORG	KARMA	Programs -> Bank G	G082 Detuned Sawtooth	
+KORG	KARMA	Programs -> Bank G	G083 Synth Calliope	
+KORG	KARMA	Programs -> Bank G	G084 Chiff Lead	
+KORG	KARMA	Programs -> Bank G	G085 Charang	
+KORG	KARMA	Programs -> Bank G	G086 Air Voice	
+KORG	KARMA	Programs -> Bank G	G087 5th Sawtooth	
+KORG	KARMA	Programs -> Bank G	G088 Bass & Lead	
+KORG	KARMA	Programs -> Bank G	G089 Fantasia	
+KORG	KARMA	Programs -> Bank G	G090 Warm Pad	
+KORG	KARMA	Programs -> Bank G	G091 Polyphonic Synth	
+KORG	KARMA	Programs -> Bank G	G092 Space Voice	
+KORG	KARMA	Programs -> Bank G	G093 Bowed Glass	
+KORG	KARMA	Programs -> Bank G	G094 Metallic Pad	
+KORG	KARMA	Programs -> Bank G	G095 Halo Pad	
+KORG	KARMA	Programs -> Bank G	G096 Sweep Pad	
+KORG	KARMA	Programs -> Bank G	G097 Ice Rain	
+KORG	KARMA	Programs -> Bank G	G098 Sound Track	
+KORG	KARMA	Programs -> Bank G	G099 Crystal	
+KORG	KARMA	Programs -> Bank G	G100 Atmosphere	
+KORG	KARMA	Programs -> Bank G	G101 Brightness	
+KORG	KARMA	Programs -> Bank G	G102 Goblins	
+KORG	KARMA	Programs -> Bank G	G103 Echo Drops	
+KORG	KARMA	Programs -> Bank G	G104 Star Theme	
+KORG	KARMA	Programs -> Bank G	G105 Sitar 1	
+KORG	KARMA	Programs -> Bank G	G106 Banjo	
+KORG	KARMA	Programs -> Bank G	G107 Shamisen	
+KORG	KARMA	Programs -> Bank G	G108 Koto	
+KORG	KARMA	Programs -> Bank G	G109 Kalimba	
+KORG	KARMA	Programs -> Bank G	G110 Bagpipe	
+KORG	KARMA	Programs -> Bank G	G111 Fiddle	
+KORG	KARMA	Programs -> Bank G	G112 Shanai	
+KORG	KARMA	Programs -> Bank G	G113 Tinkle Bell	
+KORG	KARMA	Programs -> Bank G	G114 Agogo	
+KORG	KARMA	Programs -> Bank G	G115 Steel Drums	
+KORG	KARMA	Programs -> Bank G	G116 Woodblock	
+KORG	KARMA	Programs -> Bank G	G117 Taiko	
+KORG	KARMA	Programs -> Bank G	G118 Melodic Tom 1	
+KORG	KARMA	Programs -> Bank G	G119 Synth Drum	
+KORG	KARMA	Programs -> Bank G	G120 Reverse Cymbal	
+KORG	KARMA	Programs -> Bank G	G121 Gtr.Fret Noise	
+KORG	KARMA	Programs -> Bank G	G122 Breath Noise	
+KORG	KARMA	Programs -> Bank G	G123 Seashore	
+KORG	KARMA	Programs -> Bank G	G124 Bird Tweet 1	
+KORG	KARMA	Programs -> Bank G	G125 Telephone Ring 1	
+KORG	KARMA	Programs -> Bank G	G126 Helicopter	
+KORG	KARMA	Programs -> Bank G	G127 Applause	
+KORG	KARMA	Programs -> Bank G	G128 Gun Shot	
+KORG	KARMA	Programs -> Bank g(1)	g(1)001 Acoustic Piano w	
+KORG	KARMA	Programs -> Bank g(1)	g(1)002 Bright Piano w	
+KORG	KARMA	Programs -> Bank g(1)	g(1)003 El.Grand Piano w	
+KORG	KARMA	Programs -> Bank g(1)	g(1)004 Honkey-Tonk w	
+KORG	KARMA	Programs -> Bank g(1)	g(1)005 Detuned E.Piano1	
+KORG	KARMA	Programs -> Bank g(1)	g(1)006 Detuned E.Piano2	
+KORG	KARMA	Programs -> Bank g(1)	g(1)007 Harpsi. oct-mix	
+KORG	KARMA	Programs -> Bank g(1)	g(1)008 Pulse Clavi.	
+KORG	KARMA	Programs -> Bank g(1)	g(1)012 Vibraphone w	
+KORG	KARMA	Programs -> Bank g(1)	g(1)013 Marimba w	
+KORG	KARMA	Programs -> Bank g(1)	g(1)015 Church Bell	
+KORG	KARMA	Programs -> Bank g(1)	g(1)017 Det.DrawbarOrgan	
+KORG	KARMA	Programs -> Bank g(1)	g(1)018 Det.Perc-Organ	
+KORG	KARMA	Programs -> Bank g(1)	g(1)020 Church Org Oct.	
+KORG	KARMA	Programs -> Bank g(1)	g(1)021 Puff Organ	
+KORG	KARMA	Programs -> Bank g(1)	g(1)022 Accordion 2	
+KORG	KARMA	Programs -> Bank g(1)	g(1)025 Ukulele	
+KORG	KARMA	Programs -> Bank g(1)	g(1)026 12-StringsGuitar	
+KORG	KARMA	Programs -> Bank g(1)	g(1)027 Pedal Steel Gtr.	
+KORG	KARMA	Programs -> Bank g(1)	g(1)028 Detuned Clean Gt	
+KORG	KARMA	Programs -> Bank g(1)	g(1)029 Funky Guitar	
+KORG	KARMA	Programs -> Bank g(1)	g(1)030 Guitar Pinch	
+KORG	KARMA	Programs -> Bank g(1)	g(1)031 Feedback Guitar	
+KORG	KARMA	Programs -> Bank g(1)	g(1)032 Guitar Feedback	
+KORG	KARMA	Programs -> Bank g(1)	g(1)034 Finger Slap Bass	
+KORG	KARMA	Programs -> Bank g(1)	g(1)039 Warm Synth Bass	
+KORG	KARMA	Programs -> Bank g(1)	g(1)040 Synth Bass 4	
+KORG	KARMA	Programs -> Bank g(1)	g(1)041 Slow Violin	
+KORG	KARMA	Programs -> Bank g(1)	g(1)047 Yang Chin	
+KORG	KARMA	Programs -> Bank g(1)	g(1)049 Strings & Brass	
+KORG	KARMA	Programs -> Bank g(1)	g(1)051 Synth Strings 3	
+KORG	KARMA	Programs -> Bank g(1)	g(1)053 Choir Aahs 2	
+KORG	KARMA	Programs -> Bank g(1)	g(1)054 Humming	
+KORG	KARMA	Programs -> Bank g(1)	g(1)055 Analog Voice	
+KORG	KARMA	Programs -> Bank g(1)	g(1)056 Bass Hit Plus	
+KORG	KARMA	Programs -> Bank g(1)	g(1)057 Soft Trumpet	
+KORG	KARMA	Programs -> Bank g(1)	g(1)058 Trombone 2	
+KORG	KARMA	Programs -> Bank g(1)	g(1)060 Muted Trumpet 2	
+KORG	KARMA	Programs -> Bank g(1)	g(1)061 Warm French Horn	
+KORG	KARMA	Programs -> Bank g(1)	g(1)062 Brass Section 2	
+KORG	KARMA	Programs -> Bank g(1)	g(1)063 Synth Brass 3	
+KORG	KARMA	Programs -> Bank g(1)	g(1)064 Synth Brass 4	
+KORG	KARMA	Programs -> Bank g(1)	g(1)081 Simple Square	
+KORG	KARMA	Programs -> Bank g(1)	g(1)082 Simple Sawtooth	
+KORG	KARMA	Programs -> Bank g(1)	g(1)085 Wire Lead	
+KORG	KARMA	Programs -> Bank g(1)	g(1)088 Soft Wurl	
+KORG	KARMA	Programs -> Bank g(1)	g(1)090 Sine Pad	
+KORG	KARMA	Programs -> Bank g(1)	g(1)092 Itopia	
+KORG	KARMA	Programs -> Bank g(1)	g(1)099 Synth Mallet	
+KORG	KARMA	Programs -> Bank g(1)	g(1)103 Echo Bell	
+KORG	KARMA	Programs -> Bank g(1)	g(1)105 Sitar 2	
+KORG	KARMA	Programs -> Bank g(1)	g(1)108 Taisho Koto	
+KORG	KARMA	Programs -> Bank g(1)	g(1)116 Castanets	
+KORG	KARMA	Programs -> Bank g(1)	g(1)117 Concert BassDrum	
+KORG	KARMA	Programs -> Bank g(1)	g(1)118 Melodic Tom 2	
+KORG	KARMA	Programs -> Bank g(1)	g(1)119 Analog Tom	
+KORG	KARMA	Programs -> Bank g(1)	g(1)121 Gtr.CuttingNoise	
+KORG	KARMA	Programs -> Bank g(1)	g(1)122 Flute Key Click	
+KORG	KARMA	Programs -> Bank g(1)	g(1)123 Rain	
+KORG	KARMA	Programs -> Bank g(1)	g(1)124 Dog	
+KORG	KARMA	Programs -> Bank g(1)	g(1)125 Telephone Ring 2	
+KORG	KARMA	Programs -> Bank g(1)	g(1)126 Car Engine	
+KORG	KARMA	Programs -> Bank g(1)	g(1)127 Laughing	
+KORG	KARMA	Programs -> Bank g(1)	g(1)128 Machine Gun	
+KORG	KARMA	Programs -> Bank g(2)	g(2)001 Acoustic Piano d	
+KORG	KARMA	Programs -> Bank g(2)	g(2)005 ElectricPiano1 v	
+KORG	KARMA	Programs -> Bank g(2)	g(2)006 ElectricPiano2 v	
+KORG	KARMA	Programs -> Bank g(2)	g(2)007 Harpsichord w	
+KORG	KARMA	Programs -> Bank g(2)	g(2)015 Carillon	
+KORG	KARMA	Programs -> Bank g(2)	g(2)017 Italian60'sOrgan	
+KORG	KARMA	Programs -> Bank g(2)	g(2)018 PercussiveOrgan2	
+KORG	KARMA	Programs -> Bank g(2)	g(2)020 Det.Church Org	
+KORG	KARMA	Programs -> Bank g(2)	g(2)025 NylonGtr.key-off	
+KORG	KARMA	Programs -> Bank g(2)	g(2)026 Mandolin	
+KORG	KARMA	Programs -> Bank g(2)	g(2)028 Mid Tone Guitar	
+KORG	KARMA	Programs -> Bank g(2)	g(2)029 Muted Guitar v	
+KORG	KARMA	Programs -> Bank g(2)	g(2)031 Dist. Rhythm Gtr	
+KORG	KARMA	Programs -> Bank g(2)	g(2)039 Synth Bass 3	
+KORG	KARMA	Programs -> Bank g(2)	g(2)040 Rubber Bass	
+KORG	KARMA	Programs -> Bank g(2)	g(2)049 60's Strings	
+KORG	KARMA	Programs -> Bank g(2)	g(2)056 6th Hit	
+KORG	KARMA	Programs -> Bank g(2)	g(2)058 Bright Trombone	
+KORG	KARMA	Programs -> Bank g(2)	g(2)063 Analog Brass 1	
+KORG	KARMA	Programs -> Bank g(2)	g(2)064 Analog Brass 2	
+KORG	KARMA	Programs -> Bank g(2)	g(2)081 Simple Sine	
+KORG	KARMA	Programs -> Bank g(2)	g(2)082 Sawtooth + Pulse	
+KORG	KARMA	Programs -> Bank g(2)	g(2)103 Echo Pan	
+KORG	KARMA	Programs -> Bank g(2)	g(2)119 Electric Drum	
+KORG	KARMA	Programs -> Bank g(2)	g(2)121 Bass String Slap	
+KORG	KARMA	Programs -> Bank g(2)	g(2)123 Thunder	
+KORG	KARMA	Programs -> Bank g(2)	g(2)124 Horse Gallop	
+KORG	KARMA	Programs -> Bank g(2)	g(2)125 Door Creaking	
+KORG	KARMA	Programs -> Bank g(2)	g(2)126 Car Stop	
+KORG	KARMA	Programs -> Bank g(2)	g(2)127 Screaming	
+KORG	KARMA	Programs -> Bank g(2)	g(2)128 Lasergun	
+KORG	KARMA	Programs -> Bank g(3)	g(3)005 60's E.Piano	
+KORG	KARMA	Programs -> Bank g(3)	g(3)006 E.Piano Legend	
+KORG	KARMA	Programs -> Bank g(3)	g(3)007 Harpsi. key-off	
+KORG	KARMA	Programs -> Bank g(3)	g(3)017 Drawbar Organ 2	
+KORG	KARMA	Programs -> Bank g(3)	g(3)025 Nylon Guitar 2	
+KORG	KARMA	Programs -> Bank g(3)	g(3)026 Steel Gtr. Body	
+KORG	KARMA	Programs -> Bank g(3)	g(3)029 Jazz Man	
+KORG	KARMA	Programs -> Bank g(3)	g(3)039 Clavi Bass	
+KORG	KARMA	Programs -> Bank g(3)	g(3)040 Attack Pulse	
+KORG	KARMA	Programs -> Bank g(3)	g(3)056 Euro Hit	
+KORG	KARMA	Programs -> Bank g(3)	g(3)063 Jump Brass	
+KORG	KARMA	Programs -> Bank g(3)	g(3)082 Double Sawtooth	
+KORG	KARMA	Programs -> Bank g(3)	g(3)123 Wind	
+KORG	KARMA	Programs -> Bank g(3)	g(3)124 Bird Tweet 2	
+KORG	KARMA	Programs -> Bank g(3)	g(3)125 Door Slamming	
+KORG	KARMA	Programs -> Bank g(3)	g(3)126 Car Pass	
+KORG	KARMA	Programs -> Bank g(3)	g(3)127 Punch	
+KORG	KARMA	Programs -> Bank g(3)	g(3)128 Explosion	
+KORG	KARMA	Programs -> Bank g(4)	g(4)006 E.Piano Phase	
+KORG	KARMA	Programs -> Bank g(4)	g(4)039 Hammer	
+KORG	KARMA	Programs -> Bank g(4)	g(4)082 Sequenced Analog	
+KORG	KARMA	Programs -> Bank g(4)	g(4)123 Stream	
+KORG	KARMA	Programs -> Bank g(4)	g(4)125 Scratch	
+KORG	KARMA	Programs -> Bank g(4)	g(4)126 Car Crash	
+KORG	KARMA	Programs -> Bank g(4)	g(4)127 Heart Beat	
+KORG	KARMA	Programs -> Bank g(5)	g(5)123 Bubble	
+KORG	KARMA	Programs -> Bank g(5)	g(5)125 Wind Chime	
+KORG	KARMA	Programs -> Bank g(5)	g(5)126 Siren	
+KORG	KARMA	Programs -> Bank g(5)	g(5)127 Footsteps	
+KORG	KARMA	Programs -> Bank g(6)	g(6)126 Train	
+KORG	KARMA	Programs -> Bank g(7)	g(7)126 Jetplane	
+KORG	KARMA	Programs -> Bank g(8)	g(8)126 Starship	
+KORG	KARMA	Programs -> Bank g(9)	g(9)126 Burst Noise	
+KORG	KARMA	Programs -> Bank g(d)	g(d)001 STANDARD Kit	
+KORG	KARMA	Programs -> Bank g(d)	g(d)009 ROOM Kit	
+KORG	KARMA	Programs -> Bank g(d)	g(d)017 POWER Kit	
+KORG	KARMA	Programs -> Bank g(d)	g(d)025 ELECTRONIC Kit	
+KORG	KARMA	Programs -> Bank g(d)	g(d)026 ANALOG Kit	
+KORG	KARMA	Programs -> Bank g(d)	g(d)033 JAZZ Kit	
+KORG	KARMA	Programs -> Bank g(d)	g(d)041 BRUSH Kit	
+KORG	KARMA	Programs -> Bank g(d)	g(d)049 ORCHESTRA Kit	
+KORG	KARMA	Programs -> Bank g(d)	g(d)057 SFX Kit	
+KORG	KARMA	Drum Kits	00(A/B) Standard Kit	
+KORG	KARMA	Drum Kits	01(A/B) Standard Kit 2	
+KORG	KARMA	Drum Kits	02(A/B) Processed Kit	
+KORG	KARMA	Drum Kits	03(A/B) Jazz/Brush Kit	
+KORG	KARMA	Drum Kits	04(A/B) House Kit	
+KORG	KARMA	Drum Kits	05(A/B) Tricky Kit	
+KORG	KARMA	Drum Kits	06(A/B) Drum'n'Bass Kit	
+KORG	KARMA	Drum Kits	07(A/B) Hip Hop Kit	
+KORG	KARMA	Drum Kits	08(A/B) Psycho Kit	
+KORG	KARMA	Drum Kits	09(A/B) Percussion Kit	
+KORG	KARMA	Drum Kits	10(A/B) Orchestra&Ethnic	
+KORG	KARMA	Drum Kits	11(A/B) Cymbals Catalog	
+KORG	KARMA	Drum Kits	12(A/B) BD&SD Catalog 1	
+KORG	KARMA	Drum Kits	13(A/B) BD&SD Catalog 2	
+KORG	KARMA	Drum Kits	14(A/B) 01/W Total Kit	
+KORG	KARMA	Drum Kits	15(A/B) 01/W Producer's	
+KORG	KARMA	Drum Kits	64(GM) STANDARD	
+KORG	KARMA	Drum Kits	65(GM) ROOM	
+KORG	KARMA	Drum Kits	66(GM) POWER	
+KORG	KARMA	Drum Kits	67(GM) ELECTRONIC	
+KORG	KARMA	Drum Kits	68(GM) ANALOG	
+KORG	KARMA	Drum Kits	69(GM) JAZZ	
+KORG	KARMA	Drum Kits	70(GM) BRUSH	
+KORG	KARMA	Drum Kits	71(GM) ORCHESTRA	
+KORG	KARMA	Drum Kits	72(GM) SFX	
+KORG	KARMA	Multisamples -> ROM	000 A.Piano	
+KORG	KARMA	Multisamples -> ROM	001 A.Piano-M1	
+KORG	KARMA	Multisamples -> ROM	002 E.Grand Piano	
+KORG	KARMA	Multisamples -> ROM	003 E.P.-FM 1	
+KORG	KARMA	Multisamples -> ROM	004 E.P.-FM 1 LP	
+KORG	KARMA	Multisamples -> ROM	005 E.P.-FM 2	
+KORG	KARMA	Multisamples -> ROM	006 E.P.-FM 3	
+KORG	KARMA	Multisamples -> ROM	007 E.P.-FM 3 LP	
+KORG	KARMA	Multisamples -> ROM	008 E.P.-Dyno Soft	
+KORG	KARMA	Multisamples -> ROM	009 E.P.-Dyno Sft LP	
+KORG	KARMA	Multisamples -> ROM	010 E.P.-Dyno Medium	
+KORG	KARMA	Multisamples -> ROM	011 E.P.-Dyno Med LP	
+KORG	KARMA	Multisamples -> ROM	012 E.P.-Stage Soft	
+KORG	KARMA	Multisamples -> ROM	013 E.P.-Sta Soft LP	
+KORG	KARMA	Multisamples -> ROM	014 E.P.-Stage Hard	
+KORG	KARMA	Multisamples -> ROM	015 E.P.-Sta Hard LP	
+KORG	KARMA	Multisamples -> ROM	016 E.P.-Wurly	
+KORG	KARMA	Multisamples -> ROM	017 E.P.-Wurly LP	
+KORG	KARMA	Multisamples -> ROM	018 E.P. Pad 1	
+KORG	KARMA	Multisamples -> ROM	019 E.P. Pad 1 LP	
+KORG	KARMA	Multisamples -> ROM	020 E.P. Pad 2	
+KORG	KARMA	Multisamples -> ROM	021 E.P. Pad 3	
+KORG	KARMA	Multisamples -> ROM	022 E.P. Pad 3 LP	
+KORG	KARMA	Multisamples -> ROM	023 Clav 1	
+KORG	KARMA	Multisamples -> ROM	024 Harpsichord-Sngl	
+KORG	KARMA	Multisamples -> ROM	025 E.Organ-Perc 1	
+KORG	KARMA	Multisamples -> ROM	026 E.Organ-Perc 2	
+KORG	KARMA	Multisamples -> ROM	027 E.Organ-Perc 3	
+KORG	KARMA	Multisamples -> ROM	028 E.Organ-2' Perc	
+KORG	KARMA	Multisamples -> ROM	029 E.Organ-M1 1	
+KORG	KARMA	Multisamples -> ROM	030 E.Organ-M1 2	
+KORG	KARMA	Multisamples -> ROM	031 E.Organ-N1 5	
+KORG	KARMA	Multisamples -> ROM	032 E.Organ-N1 3	
+KORG	KARMA	Multisamples -> ROM	033 E.Organ-N1 3 LP	
+KORG	KARMA	Multisamples -> ROM	034 E.Organ-Jazz 1TR	
+KORG	KARMA	Multisamples -> ROM	035 E.Organ-Jazz 3TR	
+KORG	KARMA	Multisamples -> ROM	036 E.Organ-Perc 3rd	
+KORG	KARMA	Multisamples -> ROM	037 E.Organ-Vox	
+KORG	KARMA	Multisamples -> ROM	038 E.Organ-Vox 1TR	
+KORG	KARMA	Multisamples -> ROM	039 E.Organ-Vox 2TR	
+KORG	KARMA	Multisamples -> ROM	040 E.Organ-Vox 3TR	
+KORG	KARMA	Multisamples -> ROM	041 E.Organ-Soft	
+KORG	KARMA	Multisamples -> ROM	042 E.Organ-Full	
+KORG	KARMA	Multisamples -> ROM	043 E.Organ-Dist	
+KORG	KARMA	Multisamples -> ROM	044 Positive 1	
+KORG	KARMA	Multisamples -> ROM	045 Positive 2	
+KORG	KARMA	Multisamples -> ROM	046 Pipe-Mixture 1	
+KORG	KARMA	Multisamples -> ROM	047 Pipe-Mixture 2	
+KORG	KARMA	Multisamples -> ROM	048 Pipe-Reed	
+KORG	KARMA	Multisamples -> ROM	049 Pipe-Full	
+KORG	KARMA	Multisamples -> ROM	050 Kalimba	
+KORG	KARMA	Multisamples -> ROM	051 Kalimba-Mute	
+KORG	KARMA	Multisamples -> ROM	052 Kalimba N1	
+KORG	KARMA	Multisamples -> ROM	053 Music Box 1	
+KORG	KARMA	Multisamples -> ROM	054 Music Box 1 LP	
+KORG	KARMA	Multisamples -> ROM	055 Music Box 2	
+KORG	KARMA	Multisamples -> ROM	056 Music Box 2 LP	
+KORG	KARMA	Multisamples -> ROM	057 Marimba	
+KORG	KARMA	Multisamples -> ROM	058 Marimba LP	
+KORG	KARMA	Multisamples -> ROM	059 Xylophone	
+KORG	KARMA	Multisamples -> ROM	060 Vibraphone	
+KORG	KARMA	Multisamples -> ROM	061 Vibraphone LP	
+KORG	KARMA	Multisamples -> ROM	062 Celesta	
+KORG	KARMA	Multisamples -> ROM	063 Celesta LP	
+KORG	KARMA	Multisamples -> ROM	064 Glockenspiel	
+KORG	KARMA	Multisamples -> ROM	065 Glockenspiel LP	
+KORG	KARMA	Multisamples -> ROM	066 Tubular Bell	
+KORG	KARMA	Multisamples -> ROM	067 Log Drum	
+KORG	KARMA	Multisamples -> ROM	068 Steel Drum	
+KORG	KARMA	Multisamples -> ROM	069 Steel Drum LP	
+KORG	KARMA	Multisamples -> ROM	070 Gamelan	
+KORG	KARMA	Multisamples -> ROM	071 Metal FM Bell	
+KORG	KARMA	Multisamples -> ROM	072 FM Bell	
+KORG	KARMA	Multisamples -> ROM	073 FM Glass Bell	
+KORG	KARMA	Multisamples -> ROM	074 Ensemble Bell	
+KORG	KARMA	Multisamples -> ROM	075 Flute	
+KORG	KARMA	Multisamples -> ROM	076 Piccolo	
+KORG	KARMA	Multisamples -> ROM	077 Pan Flute	
+KORG	KARMA	Multisamples -> ROM	078 Shakuhachi	
+KORG	KARMA	Multisamples -> ROM	079 Shakuhachi-Atk	
+KORG	KARMA	Multisamples -> ROM	080 Bottle	
+KORG	KARMA	Multisamples -> ROM	081 Recorder	
+KORG	KARMA	Multisamples -> ROM	082 Ocarina	
+KORG	KARMA	Multisamples -> ROM	083 Clarinet	
+KORG	KARMA	Multisamples -> ROM	084 DoubleReed	
+KORG	KARMA	Multisamples -> ROM	085 Oboe	
+KORG	KARMA	Multisamples -> ROM	086 English Horn	
+KORG	KARMA	Multisamples -> ROM	087 Bassoon	
+KORG	KARMA	Multisamples -> ROM	088 Baritone Sax-T1	
+KORG	KARMA	Multisamples -> ROM	089 Baritone Sax	
+KORG	KARMA	Multisamples -> ROM	090 Tenor Sax-M1	
+KORG	KARMA	Multisamples -> ROM	091 TenorSax-Medium	
+KORG	KARMA	Multisamples -> ROM	092 Alto Sax-01/W	
+KORG	KARMA	Multisamples -> ROM	093 Alto Sax-Soft	
+KORG	KARMA	Multisamples -> ROM	094 SopranoSax-Soft	
+KORG	KARMA	Multisamples -> ROM	095 Musette	
+KORG	KARMA	Multisamples -> ROM	096 Musette LP	
+KORG	KARMA	Multisamples -> ROM	097 Accordion	
+KORG	KARMA	Multisamples -> ROM	098 Harmonica	
+KORG	KARMA	Multisamples -> ROM	099 Bagpipe	
+KORG	KARMA	Multisamples -> ROM	100 F.Horn-T1	
+KORG	KARMA	Multisamples -> ROM	101 French HornEns.	
+KORG	KARMA	Multisamples -> ROM	102 Flugel Horn	
+KORG	KARMA	Multisamples -> ROM	103 Tuba	
+KORG	KARMA	Multisamples -> ROM	104 Trombone-Soft	
+KORG	KARMA	Multisamples -> ROM	105 Trombone-Bright	
+KORG	KARMA	Multisamples -> ROM	106 Trumpet-Medium	
+KORG	KARMA	Multisamples -> ROM	107 Trumpet-Muted	
+KORG	KARMA	Multisamples -> ROM	108 Brass Ens-Sharp	
+KORG	KARMA	Multisamples -> ROM	109 Brass Ens-1	
+KORG	KARMA	Multisamples -> ROM	110 Brass Ens-1 LP	
+KORG	KARMA	Multisamples -> ROM	111 Brass Ens-2	
+KORG	KARMA	Multisamples -> ROM	112 Brass Ens-2 LP	
+KORG	KARMA	Multisamples -> ROM	113 Voice-Choir	
+KORG	KARMA	Multisamples -> ROM	114 Voice-Choir REV	
+KORG	KARMA	Multisamples -> ROM	115 Voice-Pop Ooh	
+KORG	KARMA	Multisamples -> ROM	116 Voice-PopOoh REV	
+KORG	KARMA	Multisamples -> ROM	117 Voice-Pop Ah	
+KORG	KARMA	Multisamples -> ROM	118 Voice-Pop Ah REV	
+KORG	KARMA	Multisamples -> ROM	119 Voice-Doo	
+KORG	KARMA	Multisamples -> ROM	120 Voice-Doo LP	
+KORG	KARMA	Multisamples -> ROM	121 Voice Wave 1	
+KORG	KARMA	Multisamples -> ROM	122 Voice Wave 2	
+KORG	KARMA	Multisamples -> ROM	123 String Ens.	
+KORG	KARMA	Multisamples -> ROM	124 String Ens. REV	
+KORG	KARMA	Multisamples -> ROM	125 Pizzicato Ens.	
+KORG	KARMA	Multisamples -> ROM	126 Violin	
+KORG	KARMA	Multisamples -> ROM	127 Viola	
+KORG	KARMA	Multisamples -> ROM	128 Cello&Contrabass	
+KORG	KARMA	Multisamples -> ROM	129 String Quartet 1	
+KORG	KARMA	Multisamples -> ROM	130 String Quartet 2	
+KORG	KARMA	Multisamples -> ROM	131 String Qurt2 REV	
+KORG	KARMA	Multisamples -> ROM	132 Pizzicato	
+KORG	KARMA	Multisamples -> ROM	133 A.Guitar-Nylon	
+KORG	KARMA	Multisamples -> ROM	134 A.Guitar-Finger	
+KORG	KARMA	Multisamples -> ROM	135 A.Guitar-Pick	
+KORG	KARMA	Multisamples -> ROM	136 A.Gtr-Harmonics	
+KORG	KARMA	Multisamples -> ROM	137 Clean Gtr 1-Stra	
+KORG	KARMA	Multisamples -> ROM	138 Clean Gtr 2-Stra	
+KORG	KARMA	Multisamples -> ROM	139 Clean Gtr 3-Tele	
+KORG	KARMA	Multisamples -> ROM	140 Clean Gtr-Mute 1	
+KORG	KARMA	Multisamples -> ROM	141 Clean Gtr-Mute 2	
+KORG	KARMA	Multisamples -> ROM	142 Funky Gtr 1-Stra	
+KORG	KARMA	Multisamples -> ROM	143 Funky Gtr 2-Stra	
+KORG	KARMA	Multisamples -> ROM	144 Jazz Guitar	
+KORG	KARMA	Multisamples -> ROM	145 Pedal Steel Gtr.	
+KORG	KARMA	Multisamples -> ROM	146 E.Gtr-Harmonics	
+KORG	KARMA	Multisamples -> ROM	147 OverDrive Guitar	
+KORG	KARMA	Multisamples -> ROM	148 Dist. Guitar 1	
+KORG	KARMA	Multisamples -> ROM	149 Dist. Guitar 2	
+KORG	KARMA	Multisamples -> ROM	150 Dist.Gtr-Harmo	
+KORG	KARMA	Multisamples -> ROM	151 Dist.Gtr-Mute	
+KORG	KARMA	Multisamples -> ROM	152 Power Chord	
+KORG	KARMA	Multisamples -> ROM	153 Fret Noise	
+KORG	KARMA	Multisamples -> ROM	154 A.Bass 1	
+KORG	KARMA	Multisamples -> ROM	155 A.Bass 2	
+KORG	KARMA	Multisamples -> ROM	156 A.Bass 2 LP	
+KORG	KARMA	Multisamples -> ROM	157 FingerBass-Clear	
+KORG	KARMA	Multisamples -> ROM	158 Finger Bass 1	
+KORG	KARMA	Multisamples -> ROM	159 Finger Bass 1 LP	
+KORG	KARMA	Multisamples -> ROM	160 Finger Bass 2	
+KORG	KARMA	Multisamples -> ROM	161 Finger Bass 2 LP	
+KORG	KARMA	Multisamples -> ROM	162 Pick Bass-M1	
+KORG	KARMA	Multisamples -> ROM	163 Pick Bass-Hard	
+KORG	KARMA	Multisamples -> ROM	164 Pick Bass	
+KORG	KARMA	Multisamples -> ROM	165 Pick Bass LP	
+KORG	KARMA	Multisamples -> ROM	166 SlapBass-ThumbJB	
+KORG	KARMA	Multisamples -> ROM	167 SlapBass-Thumb 1	
+KORG	KARMA	Multisamples -> ROM	168 SlapBass-Thum1LP	
+KORG	KARMA	Multisamples -> ROM	169 SlapBass-Thumb 2	
+KORG	KARMA	Multisamples -> ROM	170 SlapBass-Thum2LP	
+KORG	KARMA	Multisamples -> ROM	171 SlapBass-Pull JB	
+KORG	KARMA	Multisamples -> ROM	172 SlapBass-Pull	
+KORG	KARMA	Multisamples -> ROM	173 SlapBass-Mute	
+KORG	KARMA	Multisamples -> ROM	174 SlapBass-Mute LP	
+KORG	KARMA	Multisamples -> ROM	175 SlapBass-M1	
+KORG	KARMA	Multisamples -> ROM	176 Fretless Bass	
+KORG	KARMA	Multisamples -> ROM	177 Fretless Bass-M1	
+KORG	KARMA	Multisamples -> ROM	178 Bass Harmonics	
+KORG	KARMA	Multisamples -> ROM	179 Bass Harmo LP	
+KORG	KARMA	Multisamples -> ROM	180 Sitar	
+KORG	KARMA	Multisamples -> ROM	181 Sitar&Tambura	
+KORG	KARMA	Multisamples -> ROM	182 Sitar&Tambura LP	
+KORG	KARMA	Multisamples -> ROM	183 Santur	
+KORG	KARMA	Multisamples -> ROM	184 Santur LP	
+KORG	KARMA	Multisamples -> ROM	185 Mandolin	
+KORG	KARMA	Multisamples -> ROM	186 Mandolin LP	
+KORG	KARMA	Multisamples -> ROM	187 Banjo	
+KORG	KARMA	Multisamples -> ROM	188 Banjo LP	
+KORG	KARMA	Multisamples -> ROM	189 Shamisen	
+KORG	KARMA	Multisamples -> ROM	190 Koto	
+KORG	KARMA	Multisamples -> ROM	191 Harp	
+KORG	KARMA	Multisamples -> ROM	192 Harp LP	
+KORG	KARMA	Multisamples -> ROM	193 Harp-Glissando	
+KORG	KARMA	Multisamples -> ROM	194 Harp-Gliss REV	
+KORG	KARMA	Multisamples -> ROM	195 Sine Pop Bass	
+KORG	KARMA	Multisamples -> ROM	196 Syn Bass-Reso 1	
+KORG	KARMA	Multisamples -> ROM	197 Syn Bass-Reso 2	
+KORG	KARMA	Multisamples -> ROM	198 Syn Bass-Dirty	
+KORG	KARMA	Multisamples -> ROM	199 Syn Bass-FM 1	
+KORG	KARMA	Multisamples -> ROM	200 Syn Bass-FM 1 LP	
+KORG	KARMA	Multisamples -> ROM	201 Syn Bass-FM 2	
+KORG	KARMA	Multisamples -> ROM	202 Syn Bass-FM 2 LP	
+KORG	KARMA	Multisamples -> ROM	203 Syn Bass-TB	
+KORG	KARMA	Multisamples -> ROM	204 Syn Bass-RBSaw	
+KORG	KARMA	Multisamples -> ROM	205 Syn Bass-RBSqr	
+KORG	KARMA	Multisamples -> ROM	206 Sync	
+KORG	KARMA	Multisamples -> ROM	207 ChromRes	
+KORG	KARMA	Multisamples -> ROM	208 Syn-Pop	
+KORG	KARMA	Multisamples -> ROM	209 Detuned-Super	
+KORG	KARMA	Multisamples -> ROM	210 Detuned-SuperREV	
+KORG	KARMA	Multisamples -> ROM	211 Detuned-Super 2	
+KORG	KARMA	Multisamples -> ROM	212 Detun-Super2 REV	
+KORG	KARMA	Multisamples -> ROM	213 Detuned-PWM	
+KORG	KARMA	Multisamples -> ROM	214 Detuned-PWM REV	
+KORG	KARMA	Multisamples -> ROM	215 Analog Strings 1	
+KORG	KARMA	Multisamples -> ROM	216 AnaStrings 1 REV	
+KORG	KARMA	Multisamples -> ROM	217 Analog Strings 2	
+KORG	KARMA	Multisamples -> ROM	218 AnaStrings 2 REV	
+KORG	KARMA	Multisamples -> ROM	219 White Pad	
+KORG	KARMA	Multisamples -> ROM	220 White Pad REV	
+KORG	KARMA	Multisamples -> ROM	221 Glass Vox	
+KORG	KARMA	Multisamples -> ROM	222 Glass Vox REV	
+KORG	KARMA	Multisamples -> ROM	223 Syn-Air Vox	
+KORG	KARMA	Multisamples -> ROM	224 Syn-Air Vox REV	
+KORG	KARMA	Multisamples -> ROM	225 Syn-Ghostly	
+KORG	KARMA	Multisamples -> ROM	226 Syn-Ghostly REV	
+KORG	KARMA	Multisamples -> ROM	227 Syn-Air Pad	
+KORG	KARMA	Multisamples -> ROM	228 Syn-Air Pad REV	
+KORG	KARMA	Multisamples -> ROM	229 Syn-Flute Pad	
+KORG	KARMA	Multisamples -> ROM	230 Syn-FlutePad REV	
+KORG	KARMA	Multisamples -> ROM	231 Syn-DreamStrings	
+KORG	KARMA	Multisamples -> ROM	232 Syn-DreamStr REV	
+KORG	KARMA	Multisamples -> ROM	233 Syn-Golithan	
+KORG	KARMA	Multisamples -> ROM	234 Syn-Golithan REV	
+KORG	KARMA	Multisamples -> ROM	235 Syn-Air Vortex	
+KORG	KARMA	Multisamples -> ROM	236 Syn-AirVortexREV	
+KORG	KARMA	Multisamples -> ROM	237 Syn-FX01Z	
+KORG	KARMA	Multisamples -> ROM	238 Syn-FX01Z REV	
+KORG	KARMA	Multisamples -> ROM	239 Syn-Palawan	
+KORG	KARMA	Multisamples -> ROM	240 Syn-Palawan REV	
+KORG	KARMA	Multisamples -> ROM	241 WaveSweep	
+KORG	KARMA	Multisamples -> ROM	242 WaveSweepA	
+KORG	KARMA	Multisamples -> ROM	243 WaveSweepA REV	
+KORG	KARMA	Multisamples -> ROM	244 WaveSweepB	
+KORG	KARMA	Multisamples -> ROM	245 Syn-Clicker	
+KORG	KARMA	Multisamples -> ROM	246 Syn-Clicker REV	
+KORG	KARMA	Multisamples -> ROM	247 Xylo-Spectrum	
+KORG	KARMA	Multisamples -> ROM	248 Cricket Spectrum	
+KORG	KARMA	Multisamples -> ROM	249 Syn-FX07Z	
+KORG	KARMA	Multisamples -> ROM	250 Swish Terra	
+KORG	KARMA	Multisamples -> ROM	251 Noise	
+KORG	KARMA	Multisamples -> ROM	252 Noise Spectrum 1	
+KORG	KARMA	Multisamples -> ROM	253 Noise Spectrum 2	
+KORG	KARMA	Multisamples -> ROM	254 Space Lore	
+KORG	KARMA	Multisamples -> ROM	255 Space Lore REV	
+KORG	KARMA	Multisamples -> ROM	256 Telephone Ring	
+KORG	KARMA	Multisamples -> ROM	257 Tele Ring REV	
+KORG	KARMA	Multisamples -> ROM	258 Syn-FX02Z	
+KORG	KARMA	Multisamples -> ROM	259 Syn-FX02Z REV	
+KORG	KARMA	Multisamples -> ROM	260 Pole	
+KORG	KARMA	Multisamples -> ROM	261 Pole LP	
+KORG	KARMA	Multisamples -> ROM	262 Gamelan Wave	
+KORG	KARMA	Multisamples -> ROM	263 Saw	
+KORG	KARMA	Multisamples -> ROM	264 Saw-MG3	
+KORG	KARMA	Multisamples -> ROM	265 Saw-Chroma	
+KORG	KARMA	Multisamples -> ROM	266 Pulse-02%	
+KORG	KARMA	Multisamples -> ROM	267 Pulse-05%	
+KORG	KARMA	Multisamples -> ROM	268 Pulse-08%	
+KORG	KARMA	Multisamples -> ROM	269 Pulse-16%	
+KORG	KARMA	Multisamples -> ROM	270 Pulse-33%	
+KORG	KARMA	Multisamples -> ROM	271 Pulse-40%	
+KORG	KARMA	Multisamples -> ROM	272 Square	
+KORG	KARMA	Multisamples -> ROM	273 Sqr-mMG	
+KORG	KARMA	Multisamples -> ROM	274 Square-JP	
+KORG	KARMA	Multisamples -> ROM	275 Triangle-MG3	
+KORG	KARMA	Multisamples -> ROM	276 Ramp	
+KORG	KARMA	Multisamples -> ROM	277 Ramp-mMG	
+KORG	KARMA	Multisamples -> ROM	278 Sine	
+KORG	KARMA	Multisamples -> ROM	279 Sine-JP	
+KORG	KARMA	Multisamples -> ROM	280 DWGS-Syn Sine 1	
+KORG	KARMA	Multisamples -> ROM	281 DWGS-Syn Sine 2	
+KORG	KARMA	Multisamples -> ROM	282 DWGS-E.P.1	
+KORG	KARMA	Multisamples -> ROM	283 DWGS-E.P.2	
+KORG	KARMA	Multisamples -> ROM	284 DWGS-E.P.3	
+KORG	KARMA	Multisamples -> ROM	285 DWGS-E.P.4	
+KORG	KARMA	Multisamples -> ROM	286 DWGS-E.P.5	
+KORG	KARMA	Multisamples -> ROM	287 DWGS-Organ 1	
+KORG	KARMA	Multisamples -> ROM	288 DWGS-Organ 2	
+KORG	KARMA	Multisamples -> ROM	289 DWGS-Organ 3	
+KORG	KARMA	Multisamples -> ROM	290 DWGS-Organ 4	
+KORG	KARMA	Multisamples -> ROM	291 DWGS-Organ 5	
+KORG	KARMA	Multisamples -> ROM	292 DWGS-Accordion	
+KORG	KARMA	Multisamples -> ROM	293 DWGS Guitar 1	
+KORG	KARMA	Multisamples -> ROM	294 DWGS-Guitar 2	
+KORG	KARMA	Multisamples -> ROM	295 DWGS-Bell 1	
+KORG	KARMA	Multisamples -> ROM	296 DWGS-Bell 2	
+KORG	KARMA	Multisamples -> ROM	297 DWGS-Bell 3	
+KORG	KARMA	Multisamples -> ROM	298 DWGS-Bell 4	
+KORG	KARMA	Multisamples -> ROM	299 DWGS-Clav 1	
+KORG	KARMA	Multisamples -> ROM	300 DWGS-Clav 2	
+KORG	KARMA	Multisamples -> ROM	301 DWGS-Clav 3	
+KORG	KARMA	Multisamples -> ROM	302 DWGS-Digi 1	
+KORG	KARMA	Multisamples -> ROM	303 DWGS-Digi 2	
+KORG	KARMA	Multisamples -> ROM	304 DWGS-Digi 3	
+KORG	KARMA	Multisamples -> ROM	305 DWGS-Wire 1	
+KORG	KARMA	Multisamples -> ROM	306 DWGS-Wire 2	
+KORG	KARMA	Multisamples -> ROM	307 DWGS-Sync 1	
+KORG	KARMA	Multisamples -> ROM	308 DWGS-Sync 2	
+KORG	KARMA	Multisamples -> ROM	309 DWGS-Sync 3	
+KORG	KARMA	Multisamples -> ROM	310 Orchestra Hit	
+KORG	KARMA	Multisamples -> ROM	311 Pizz Hit	
+KORG	KARMA	Multisamples -> ROM	312 Band Hit	
+KORG	KARMA	Multisamples -> ROM	313 Impact Hit L	
+KORG	KARMA	Multisamples -> ROM	314 Impact Hit R	
+KORG	KARMA	Multisamples -> ROM	315 Philly Hit	
+KORG	KARMA	Multisamples -> ROM	316 Brass Fall	
+KORG	KARMA	Multisamples -> ROM	317 Organ Hit	
+KORG	KARMA	Multisamples -> ROM	318 FunkyGuitarHit	
+KORG	KARMA	Multisamples -> ROM	319 Pop Guitar Hit	
+KORG	KARMA	Multisamples -> ROM	320 ReggaeGuitar Hit	
+KORG	KARMA	Multisamples -> ROM	321 Vox-Wah Gtr	
+KORG	KARMA	Multisamples -> ROM	322 GtCutNois 1	
+KORG	KARMA	Multisamples -> ROM	323 GtCutNois 2	
+KORG	KARMA	Multisamples -> ROM	324 String Slap	
+KORG	KARMA	Multisamples -> ROM	325 Voice Set	
+KORG	KARMA	Multisamples -> ROM	326 Voice *Do it*	
+KORG	KARMA	Multisamples -> ROM	327 Voice *Do it* LP	
+KORG	KARMA	Multisamples -> ROM	328 VibeChord 1	
+KORG	KARMA	Multisamples -> ROM	329 VibeChord 2	
+KORG	KARMA	Multisamples -> ROM	330 VibeChord 1&2	
+KORG	KARMA	Multisamples -> ROM	331 Cyber Drum	
+KORG	KARMA	Multisamples -> ROM	332 Cyber Drum RPT	
+KORG	KARMA	Multisamples -> ROM	333 Industry	
+KORG	KARMA	Multisamples -> ROM	334 Industry RPT	
+KORG	KARMA	Multisamples -> ROM	335 SD-Metal Striker	
+KORG	KARMA	Multisamples -> ROM	336 SD-M.Striker RPT	
+KORG	KARMA	Multisamples -> ROM	337 SD-Air Explosion	
+KORG	KARMA	Multisamples -> ROM	338 Metal Hit 4	
+KORG	KARMA	Multisamples -> ROM	339 Metal Hit 4 RPT	
+KORG	KARMA	Multisamples -> ROM	340 Industry-66	
+KORG	KARMA	Multisamples -> ROM	341 Industry-66 RPT	
+KORG	KARMA	Multisamples -> ROM	342 Industry-21	
+KORG	KARMA	Multisamples -> ROM	343 BD-Cannon	
+KORG	KARMA	Multisamples -> ROM	344 Zap 1	
+KORG	KARMA	Multisamples -> ROM	345 Zap 2	
+KORG	KARMA	Multisamples -> ROM	346 Scratch Hi	
+KORG	KARMA	Multisamples -> ROM	347 DJ-Old Record	
+KORG	KARMA	Multisamples -> ROM	348 Stadium	
+KORG	KARMA	Multisamples -> ROM	349 Applause	
+KORG	KARMA	Multisamples -> ROM	350 Birds 1	
+KORG	KARMA	Multisamples -> ROM	351 Birds 1 REV	
+KORG	KARMA	Multisamples -> ROM	352 Bird 2	
+KORG	KARMA	Multisamples -> ROM	353 Crickets 1	
+KORG	KARMA	Multisamples -> ROM	354 Crickets 1 REV	
+KORG	KARMA	Multisamples -> ROM	355 Crickets 2	
+KORG	KARMA	Multisamples -> ROM	356 ChurchBell	
+KORG	KARMA	Multisamples -> ROM	357 ChurchBell REV	
+KORG	KARMA	Multisamples -> ROM	358 Thunder	
+KORG	KARMA	Multisamples -> ROM	359 Stream	
+KORG	KARMA	Multisamples -> ROM	360 Bubble	
+KORG	KARMA	Multisamples -> ROM	361 Bubble REV	
+KORG	KARMA	Multisamples -> ROM	362 Dog	
+KORG	KARMA	Multisamples -> ROM	363 Gallop	
+KORG	KARMA	Multisamples -> ROM	364 Gallop REV	
+KORG	KARMA	Multisamples -> ROM	365 Laughing	
+KORG	KARMA	Multisamples -> ROM	366 Scream	
+KORG	KARMA	Multisamples -> ROM	367 Punch	
+KORG	KARMA	Multisamples -> ROM	368 Heart Beat	
+KORG	KARMA	Multisamples -> ROM	369 Footstep 1	
+KORG	KARMA	Multisamples -> ROM	370 Footstep 2	
+KORG	KARMA	Multisamples -> ROM	371 Door Creak	
+KORG	KARMA	Multisamples -> ROM	372 Door Slam	
+KORG	KARMA	Multisamples -> ROM	373 Car Engine	
+KORG	KARMA	Multisamples -> ROM	374 Car Engine LP	
+KORG	KARMA	Multisamples -> ROM	375 Car Stop	
+KORG	KARMA	Multisamples -> ROM	376 Car Pass	
+KORG	KARMA	Multisamples -> ROM	377 Car Crash	
+KORG	KARMA	Multisamples -> ROM	378 Train	
+KORG	KARMA	Multisamples -> ROM	379 Train REV	
+KORG	KARMA	Multisamples -> ROM	380 Helicopter	
+KORG	KARMA	Multisamples -> ROM	381 Helicopter REV	
+KORG	KARMA	Multisamples -> ROM	382 Gun Shot 2	
+KORG	KARMA	Multisamples -> ROM	383 Machine Gun	
+KORG	KARMA	Multisamples -> ROM	384 Machine Gun REV	
+KORG	KARMA	Multisamples -> ROM	385 Laser Gun	
+KORG	KARMA	Multisamples -> ROM	386 Explosion	
+KORG	KARMA	Multisamples -> ROM	387 Wind	
+KORG	KARMA	Multisamples -> ROM	388 Timpani	
+KORG	KARMA	Multisamples -> ROM	389 Crash 1	
+KORG	KARMA	Multisamples -> ROM	390 Crash 2	
+KORG	KARMA	Multisamples -> ROM	391 Cymbal Reverse	
+KORG	KARMA	Multisamples -> ROM	392 Orch. Cymbal	
+KORG	KARMA	Multisamples -> ROM	393 Ride-Jazz	
+KORG	KARMA	Multisamples -> ROM	394 Ride-Edge 1	
+KORG	KARMA	Multisamples -> ROM	395 Ride-Edge 2	
+KORG	KARMA	Multisamples -> ROM	396 H.Hat-Closed	
+KORG	KARMA	Multisamples -> ROM	397 88-HHat Open	
+KORG	KARMA	Multisamples -> ROM	398 88-Cowbell	
+KORG	KARMA	Multisamples -> ROM	399 88-Tom	
+KORG	KARMA	Multisamples -> ROM	400 88-Conga	
+KORG	KARMA	Multisamples -> ROM	401 88-Crash	
+KORG	KARMA	Multisamples -> ROM	402 Tom	
+KORG	KARMA	Multisamples -> ROM	403 Tom-Brush	
+KORG	KARMA	Multisamples -> ROM	404 Tom-Processed	
+KORG	KARMA	Multisamples -> ROM	405 Real E.Tom	
+KORG	KARMA	Multisamples -> ROM	406 Flexatone	
+KORG	KARMA	Multisamples -> ROM	407 Tambourine	
+KORG	KARMA	Multisamples -> ROM	408 Tambourine-RPT	
+KORG	KARMA	Multisamples -> ROM	409 Agogo Bell	
+KORG	KARMA	Multisamples -> ROM	410 Cowbell	
+KORG	KARMA	Multisamples -> ROM	411 Marc Tree	
+KORG	KARMA	Multisamples -> ROM	412 Marc Tree LP	
+KORG	KARMA	Multisamples -> ROM	413 Bell Tree	
+KORG	KARMA	Multisamples -> ROM	414 Bell Tree LP	
+KORG	KARMA	Multisamples -> ROM	415 Rainstick	
+KORG	KARMA	Multisamples -> ROM	416 TempleBlocks	
+KORG	KARMA	Multisamples -> ROM	417 WoodBlock	
+KORG	KARMA	Multisamples -> ROM	418 Click	
+KORG	KARMA	Multisamples -> ROM	419 Castanet	
+KORG	KARMA	Multisamples -> ROM	420 Taiko	
+KORG	KARMA	Multisamples -> ROM	421 Orch BD	
+KORG	KARMA	Multisamples -> ROM	422 Djembe-Open	
+KORG	KARMA	Multisamples -> ROM	423 Djembe-Mute	
+KORG	KARMA	Multisamples -> ROM	424 Chinese Gong	
+KORG	KARMA	Drumsamples -> ROM	000 BD-Dry 1	
+KORG	KARMA	Drumsamples -> ROM	001 BD-Dry 2	
+KORG	KARMA	Drumsamples -> ROM	002 BD-Dry 3	
+KORG	KARMA	Drumsamples -> ROM	003 BD-Dry 4	
+KORG	KARMA	Drumsamples -> ROM	004 BD-Dry 5	
+KORG	KARMA	Drumsamples -> ROM	005 BD-Dry 6	
+KORG	KARMA	Drumsamples -> ROM	006 BD-Soft	
+KORG	KARMA	Drumsamples -> ROM	007 BD-Soft Room	
+KORG	KARMA	Drumsamples -> ROM	008 BD-Jazz 1	
+KORG	KARMA	Drumsamples -> ROM	009 BD-Jazz 2	
+KORG	KARMA	Drumsamples -> ROM	010 BD-Pillow	
+KORG	KARMA	Drumsamples -> ROM	011 BD-Woofer	
+KORG	KARMA	Drumsamples -> ROM	012 BD-Mondo Kill	
+KORG	KARMA	Drumsamples -> ROM	013 BD-Terminator	
+KORG	KARMA	Drumsamples -> ROM	014 BD-Tubby	
+KORG	KARMA	Drumsamples -> ROM	015 BD-Gated	
+KORG	KARMA	Drumsamples -> ROM	016 BD-Tight	
+KORG	KARMA	Drumsamples -> ROM	017 BD-Squash	
+KORG	KARMA	Drumsamples -> ROM	018 BD-Dance 1	
+KORG	KARMA	Drumsamples -> ROM	019 BD-Dance 2	
+KORG	KARMA	Drumsamples -> ROM	020 BD-Dance 3	
+KORG	KARMA	Drumsamples -> ROM	021 BD-Dance 4	
+KORG	KARMA	Drumsamples -> ROM	022 BD-Hip 1	
+KORG	KARMA	Drumsamples -> ROM	023 BD-Hip 2	
+KORG	KARMA	Drumsamples -> ROM	024 BD-Hip 3	
+KORG	KARMA	Drumsamples -> ROM	025 BD-Hip 4	
+KORG	KARMA	Drumsamples -> ROM	026 BD-Dark	
+KORG	KARMA	Drumsamples -> ROM	027 BD-Pop	
+KORG	KARMA	Drumsamples -> ROM	028 BD-Ringy	
+KORG	KARMA	Drumsamples -> ROM	029 BD-Short88	
+KORG	KARMA	Drumsamples -> ROM	030 BD-Dance99	
+KORG	KARMA	Drumsamples -> ROM	031 BD-Ambi	
+KORG	KARMA	Drumsamples -> ROM	032 BD-Ambi Crackle	
+KORG	KARMA	Drumsamples -> ROM	033 BD-Ambi Soft	
+KORG	KARMA	Drumsamples -> ROM	034 BD-Dance Soft	
+KORG	KARMA	Drumsamples -> ROM	035 BD-AmbiRocker	
+KORG	KARMA	Drumsamples -> ROM	036 BD-Chili	
+KORG	KARMA	Drumsamples -> ROM	037 BD-PhatJaz	
+KORG	KARMA	Drumsamples -> ROM	038 BD-Cannon	
+KORG	KARMA	Drumsamples -> ROM	039 BD-Klanger	
+KORG	KARMA	Drumsamples -> ROM	040 SD-Dry 1	
+KORG	KARMA	Drumsamples -> ROM	041 SD-Dry 2	
+KORG	KARMA	Drumsamples -> ROM	042 SD-Dry 3	
+KORG	KARMA	Drumsamples -> ROM	043 SD-Normal	
+KORG	KARMA	Drumsamples -> ROM	044 SD-GhostSet roll	
+KORG	KARMA	Drumsamples -> ROM	045 SD-GhostSet f	
+KORG	KARMA	Drumsamples -> ROM	046 SD-GhostSet p1	
+KORG	KARMA	Drumsamples -> ROM	047 SD-GhostSet p2	
+KORG	KARMA	Drumsamples -> ROM	048 SD-Full Room	
+KORG	KARMA	Drumsamples -> ROM	049 SD-Off Center	
+KORG	KARMA	Drumsamples -> ROM	050 SD-Jazz Ring	
+KORG	KARMA	Drumsamples -> ROM	051 SD-Amb.Piccolo 1	
+KORG	KARMA	Drumsamples -> ROM	052 SD-Amb.Piccolo 2	
+KORG	KARMA	Drumsamples -> ROM	053 SD-Paper	
+KORG	KARMA	Drumsamples -> ROM	054 SD-Classic Room	
+KORG	KARMA	Drumsamples -> ROM	055 SD-Brush Hit	
+KORG	KARMA	Drumsamples -> ROM	056 SD-Brush Tap 1	
+KORG	KARMA	Drumsamples -> ROM	057 SD-Brush Tap 2	
+KORG	KARMA	Drumsamples -> ROM	058 SD-Brush Swirl	
+KORG	KARMA	Drumsamples -> ROM	059 SD-Atomic	
+KORG	KARMA	Drumsamples -> ROM	060 SD-Big Rock	
+KORG	KARMA	Drumsamples -> ROM	061 SD-Yowie	
+KORG	KARMA	Drumsamples -> ROM	062 SD-Processed 1	
+KORG	KARMA	Drumsamples -> ROM	063 SD-Processed 2	
+KORG	KARMA	Drumsamples -> ROM	064 SD-Cracker Room	
+KORG	KARMA	Drumsamples -> ROM	065 Sidestick-Dry	
+KORG	KARMA	Drumsamples -> ROM	066 Sidestick-Amb	
+KORG	KARMA	Drumsamples -> ROM	067 SD-Amb.House	
+KORG	KARMA	Drumsamples -> ROM	068 SD-Dance	
+KORG	KARMA	Drumsamples -> ROM	069 SD-Rap 1	
+KORG	KARMA	Drumsamples -> ROM	070 SD-Rap 2	
+KORG	KARMA	Drumsamples -> ROM	071 SD-Noise	
+KORG	KARMA	Drumsamples -> ROM	072 SD-Sizzle	
+KORG	KARMA	Drumsamples -> ROM	073 SD-Reverse	
+KORG	KARMA	Drumsamples -> ROM	074 SD-Hip 1	
+KORG	KARMA	Drumsamples -> ROM	075 SD-Hip 2	
+KORG	KARMA	Drumsamples -> ROM	076 SD-Hip 3	
+KORG	KARMA	Drumsamples -> ROM	077 SD-Hip 4	
+KORG	KARMA	Drumsamples -> ROM	078 SD-Hip 5	
+KORG	KARMA	Drumsamples -> ROM	079 SD-Hip 6	
+KORG	KARMA	Drumsamples -> ROM	080 SD-Ringy	
+KORG	KARMA	Drumsamples -> ROM	081 SD-Tiny	
+KORG	KARMA	Drumsamples -> ROM	082 SD-Vintage 1	
+KORG	KARMA	Drumsamples -> ROM	083 SD-Vintage 2	
+KORG	KARMA	Drumsamples -> ROM	084 SD-Vintage 3	
+KORG	KARMA	Drumsamples -> ROM	085 SD-Vintage 4	
+KORG	KARMA	Drumsamples -> ROM	086 SD-Vintage 5	
+KORG	KARMA	Drumsamples -> ROM	087 SD-Vintage 6	
+KORG	KARMA	Drumsamples -> ROM	088 SD-AmbiCrackle 1	
+KORG	KARMA	Drumsamples -> ROM	089 SD-AmbiCrackle 2	
+KORG	KARMA	Drumsamples -> ROM	090 SD-AmbiCrackle 3	
+KORG	KARMA	Drumsamples -> ROM	091 SD-AmbiHop	
+KORG	KARMA	Drumsamples -> ROM	092 SD-Brasser	
+KORG	KARMA	Drumsamples -> ROM	093 SD-Chili	
+KORG	KARMA	Drumsamples -> ROM	094 SD-Klanger	
+KORG	KARMA	Drumsamples -> ROM	095 SD-Whopper	
+KORG	KARMA	Drumsamples -> ROM	096 SD-Dry Present	
+KORG	KARMA	Drumsamples -> ROM	097 SD-Ambi Pop	
+KORG	KARMA	Drumsamples -> ROM	098 SD-Ambi Hit 1	
+KORG	KARMA	Drumsamples -> ROM	099 SD-Ambi Hit 2	
+KORG	KARMA	Drumsamples -> ROM	100 SD-Ambi Hit 3	
+KORG	KARMA	Drumsamples -> ROM	101 Tom 1-Hi	
+KORG	KARMA	Drumsamples -> ROM	102 Tom 1-Lo	
+KORG	KARMA	Drumsamples -> ROM	103 Tom 1-Floor	
+KORG	KARMA	Drumsamples -> ROM	104 Tom 2-Hi	
+KORG	KARMA	Drumsamples -> ROM	105 Tom 2-Lo	
+KORG	KARMA	Drumsamples -> ROM	106 Tom 2-Floor	
+KORG	KARMA	Drumsamples -> ROM	107 Tom 3-Hi	
+KORG	KARMA	Drumsamples -> ROM	108 Tom 3-Lo	
+KORG	KARMA	Drumsamples -> ROM	109 Tom 3-Floor	
+KORG	KARMA	Drumsamples -> ROM	110 Tom-Processed	
+KORG	KARMA	Drumsamples -> ROM	111 Tom-Jazz Hi	
+KORG	KARMA	Drumsamples -> ROM	112 Tom-Jazz Hi Rim	
+KORG	KARMA	Drumsamples -> ROM	113 Tom-Jazz Floor	
+KORG	KARMA	Drumsamples -> ROM	114 Tom-Brush Hi	
+KORG	KARMA	Drumsamples -> ROM	115 Tom-Brush Floor	
+KORG	KARMA	Drumsamples -> ROM	116 Tom-Dirty Funk	
+KORG	KARMA	Drumsamples -> ROM	117 Tom-Old R&B	
+KORG	KARMA	Drumsamples -> ROM	118 H.Hat 1-Closed 1	
+KORG	KARMA	Drumsamples -> ROM	119 H.Hat 1-Closed 2	
+KORG	KARMA	Drumsamples -> ROM	120 H.Hat 1-Foot	
+KORG	KARMA	Drumsamples -> ROM	121 H.Hat 1-FootOpen	
+KORG	KARMA	Drumsamples -> ROM	122 H.Hat 1-Open 1	
+KORG	KARMA	Drumsamples -> ROM	123 H.Hat 1-Open 2	
+KORG	KARMA	Drumsamples -> ROM	124 H.Hat 1-Sizzle	
+KORG	KARMA	Drumsamples -> ROM	125 H.Hat 2-Closed 1	
+KORG	KARMA	Drumsamples -> ROM	126 H.Hat 2-Closed 2	
+KORG	KARMA	Drumsamples -> ROM	127 H.Hat 2-Foot	
+KORG	KARMA	Drumsamples -> ROM	128 H.Hat 2-FootOpen	
+KORG	KARMA	Drumsamples -> ROM	129 H.Hat 2-Open 1	
+KORG	KARMA	Drumsamples -> ROM	130 H.Hat 2-Open 2	
+KORG	KARMA	Drumsamples -> ROM	131 H.Hat 2-Sizzle	
+KORG	KARMA	Drumsamples -> ROM	132 H.Hat-Chili	
+KORG	KARMA	Drumsamples -> ROM	133 H.Hat-Crisp Cl 1	
+KORG	KARMA	Drumsamples -> ROM	134 H.Hat-Crisp Cl 2	
+KORG	KARMA	Drumsamples -> ROM	135 H.Hat-Crisp Open	
+KORG	KARMA	Drumsamples -> ROM	136 H.Hat-Grange	
+KORG	KARMA	Drumsamples -> ROM	137 H.Hat-Vintage 1	
+KORG	KARMA	Drumsamples -> ROM	138 H.Hat-Vintage 2	
+KORG	KARMA	Drumsamples -> ROM	139 H.Hat-Tight 1	
+KORG	KARMA	Drumsamples -> ROM	140 H.Hat-Tight 2	
+KORG	KARMA	Drumsamples -> ROM	141 H.Hat-Old Cl 1	
+KORG	KARMA	Drumsamples -> ROM	142 H.Hat-Old Cl 2	
+KORG	KARMA	Drumsamples -> ROM	143 H.Hat-Old Cl 3	
+KORG	KARMA	Drumsamples -> ROM	144 H.Hat-Old Open	
+KORG	KARMA	Drumsamples -> ROM	145 H.Hat-Hip 1	
+KORG	KARMA	Drumsamples -> ROM	146 H.Hat-Hip 2	
+KORG	KARMA	Drumsamples -> ROM	147 H.Hat-AmbCrackle	
+KORG	KARMA	Drumsamples -> ROM	148 H.Hat-Ambi	
+KORG	KARMA	Drumsamples -> ROM	149 H.Hat-ClangyOpen	
+KORG	KARMA	Drumsamples -> ROM	150 H.Hat-Whispy	
+KORG	KARMA	Drumsamples -> ROM	151 H.Hat-Alpo Close	
+KORG	KARMA	Drumsamples -> ROM	152 Crash Cymbal 1	
+KORG	KARMA	Drumsamples -> ROM	153 Crash Cymbal 2	
+KORG	KARMA	Drumsamples -> ROM	154 Crash Cymbal 3	
+KORG	KARMA	Drumsamples -> ROM	155 China Cymbal	
+KORG	KARMA	Drumsamples -> ROM	156 Splash Cymbal	
+KORG	KARMA	Drumsamples -> ROM	157 Cymbal Reverse	
+KORG	KARMA	Drumsamples -> ROM	158 Crash-Dance 99	
+KORG	KARMA	Drumsamples -> ROM	159 Crash-Dance DDD1	
+KORG	KARMA	Drumsamples -> ROM	160 Ride-Dance 99	
+KORG	KARMA	Drumsamples -> ROM	161 Ride-Dance DDD1	
+KORG	KARMA	Drumsamples -> ROM	162 Ride-Edge 1	
+KORG	KARMA	Drumsamples -> ROM	163 Ride-Edge 2	
+KORG	KARMA	Drumsamples -> ROM	164 Ride-Jazz	
+KORG	KARMA	Drumsamples -> ROM	165 Ride-Cup	
+KORG	KARMA	Drumsamples -> ROM	166 BD-Orchestral	
+KORG	KARMA	Drumsamples -> ROM	167 Orch Cym.-Closed	
+KORG	KARMA	Drumsamples -> ROM	168 Orch Cym.-Open	
+KORG	KARMA	Drumsamples -> ROM	169 Timpani	
+KORG	KARMA	Drumsamples -> ROM	170 SD-Orch.Roll 1	
+KORG	KARMA	Drumsamples -> ROM	171 SD-Orch.Roll 2	
+KORG	KARMA	Drumsamples -> ROM	172 SD-Orchestral	
+KORG	KARMA	Drumsamples -> ROM	173 88-BD 1(Rap)	
+KORG	KARMA	Drumsamples -> ROM	174 88-BD 2(R&B)	
+KORG	KARMA	Drumsamples -> ROM	175 88-BD 3	
+KORG	KARMA	Drumsamples -> ROM	176 99-BD 1	
+KORG	KARMA	Drumsamples -> ROM	177 99-BD 2	
+KORG	KARMA	Drumsamples -> ROM	178 99-BD 3	
+KORG	KARMA	Drumsamples -> ROM	179 99-BD 4	
+KORG	KARMA	Drumsamples -> ROM	180 99-BD 5	
+KORG	KARMA	Drumsamples -> ROM	181 88-SD 1(New)	
+KORG	KARMA	Drumsamples -> ROM	182 88-SD 2(Old)	
+KORG	KARMA	Drumsamples -> ROM	183 99-SD 1	
+KORG	KARMA	Drumsamples -> ROM	184 99-SD 2	
+KORG	KARMA	Drumsamples -> ROM	185 88-Rimshot	
+KORG	KARMA	Drumsamples -> ROM	186 88-Claps	
+KORG	KARMA	Drumsamples -> ROM	187 88-HHat Closed	
+KORG	KARMA	Drumsamples -> ROM	188 88-HHat Open	
+KORG	KARMA	Drumsamples -> ROM	189 99-HHat Closed	
+KORG	KARMA	Drumsamples -> ROM	190 99-HHat Open	
+KORG	KARMA	Drumsamples -> ROM	191 88-Crash	
+KORG	KARMA	Drumsamples -> ROM	192 88-Tom	
+KORG	KARMA	Drumsamples -> ROM	193 88-Conga	
+KORG	KARMA	Drumsamples -> ROM	194 88-Clave	
+KORG	KARMA	Drumsamples -> ROM	195 88-Cowbell	
+KORG	KARMA	Drumsamples -> ROM	196 88-Maraca	
+KORG	KARMA	Drumsamples -> ROM	197 FM E.Tom	
+KORG	KARMA	Drumsamples -> ROM	198 Real E.Tom	
+KORG	KARMA	Drumsamples -> ROM	199 Vocal SD	
+KORG	KARMA	Drumsamples -> ROM	200 Vocal Cowbell	
+KORG	KARMA	Drumsamples -> ROM	201 Vocal Woodblock	
+KORG	KARMA	Drumsamples -> ROM	202 Dance Perc-Hip	
+KORG	KARMA	Drumsamples -> ROM	203 Dance Perc-Hous1	
+KORG	KARMA	Drumsamples -> ROM	204 Dance Perc-Hous2	
+KORG	KARMA	Drumsamples -> ROM	205 Zap 1	
+KORG	KARMA	Drumsamples -> ROM	206 Zap 2	
+KORG	KARMA	Drumsamples -> ROM	207 Zap 3	
+KORG	KARMA	Drumsamples -> ROM	208 DJ-Scratch 1	
+KORG	KARMA	Drumsamples -> ROM	209 DJ-Scratch 2	
+KORG	KARMA	Drumsamples -> ROM	210 DJ-Scratch 3a	
+KORG	KARMA	Drumsamples -> ROM	211 DJ-Scratch 3b	
+KORG	KARMA	Drumsamples -> ROM	212 DJ-Scratch 3c	
+KORG	KARMA	Drumsamples -> ROM	213 DJ-Scratch 4	
+KORG	KARMA	Drumsamples -> ROM	214 DJ-Hit Rub	
+KORG	KARMA	Drumsamples -> ROM	215 DJ-1c Vocal Rub	
+KORG	KARMA	Drumsamples -> ROM	216 DJ-1c Vocal Rub	
+KORG	KARMA	Drumsamples -> ROM	217 DJ-BD Rub	
+KORG	KARMA	Drumsamples -> ROM	218 DJ-SD Rub	
+KORG	KARMA	Drumsamples -> ROM	219 DJ-Record Stop	
+KORG	KARMA	Drumsamples -> ROM	220 DJ-Reverse	
+KORG	KARMA	Drumsamples -> ROM	221 DJ-Old Record	
+KORG	KARMA	Drumsamples -> ROM	222 Orchestra Hit	
+KORG	KARMA	Drumsamples -> ROM	223 Pizz Hit	
+KORG	KARMA	Drumsamples -> ROM	224 Band Hit	
+KORG	KARMA	Drumsamples -> ROM	225 ImpactHit	
+KORG	KARMA	Drumsamples -> ROM	226 Philly Hit	
+KORG	KARMA	Drumsamples -> ROM	227 Drumstick Hit	
+KORG	KARMA	Drumsamples -> ROM	228 Finger Snap	
+KORG	KARMA	Drumsamples -> ROM	229 Hand Claps	
+KORG	KARMA	Drumsamples -> ROM	230 Hand Claps-Hip	
+KORG	KARMA	Drumsamples -> ROM	231 Hand Claps-Happy	
+KORG	KARMA	Drumsamples -> ROM	232 Conga Lo-Open	
+KORG	KARMA	Drumsamples -> ROM	233 Conga Lo-MtSlap	
+KORG	KARMA	Drumsamples -> ROM	234 Conga Lo-Slap	
+KORG	KARMA	Drumsamples -> ROM	235 Conga Hi-Open	
+KORG	KARMA	Drumsamples -> ROM	236 Conga Hi-Mute	
+KORG	KARMA	Drumsamples -> ROM	237 Conga Hi-MtSlap	
+KORG	KARMA	Drumsamples -> ROM	238 Conga Hi-Slap 1	
+KORG	KARMA	Drumsamples -> ROM	239 Conga Hi-Slap 2	
+KORG	KARMA	Drumsamples -> ROM	240 Conga-Heel	
+KORG	KARMA	Drumsamples -> ROM	241 Conga-Toe	
+KORG	KARMA	Drumsamples -> ROM	242 Bongo Lo-Open	
+KORG	KARMA	Drumsamples -> ROM	243 Bongo Lo-Slap	
+KORG	KARMA	Drumsamples -> ROM	244 Bongo Lo-Stick	
+KORG	KARMA	Drumsamples -> ROM	245 Bongo Hi-Open	
+KORG	KARMA	Drumsamples -> ROM	246 Bongo Hi-Slap	
+KORG	KARMA	Drumsamples -> ROM	247 Bongo Hi-Stick 1	
+KORG	KARMA	Drumsamples -> ROM	248 Bongo Hi-Stick 2	
+KORG	KARMA	Drumsamples -> ROM	249 Djembe-Open	
+KORG	KARMA	Drumsamples -> ROM	250 Djembe-Mute	
+KORG	KARMA	Drumsamples -> ROM	251 Djembe-Slap	
+KORG	KARMA	Drumsamples -> ROM	252 Castanet-Single	
+KORG	KARMA	Drumsamples -> ROM	253 Castanet-Dble 1	
+KORG	KARMA	Drumsamples -> ROM	254 Castanet-Dble 2	
+KORG	KARMA	Drumsamples -> ROM	255 Guiro-Long	
+KORG	KARMA	Drumsamples -> ROM	256 Guiro-Short	
+KORG	KARMA	Drumsamples -> ROM	257 Guiro-Tap	
+KORG	KARMA	Drumsamples -> ROM	258 Maracas-Push	
+KORG	KARMA	Drumsamples -> ROM	259 Maracas-Pull	
+KORG	KARMA	Drumsamples -> ROM	260 Baya-Open	
+KORG	KARMA	Drumsamples -> ROM	261 Baya-Ghe	
+KORG	KARMA	Drumsamples -> ROM	262 Baya-Mute 1	
+KORG	KARMA	Drumsamples -> ROM	263 Baya-Mute 2	
+KORG	KARMA	Drumsamples -> ROM	264 Baya-Mute 3	
+KORG	KARMA	Drumsamples -> ROM	265 Baya-Mute 4	
+KORG	KARMA	Drumsamples -> ROM	266 Baya-Mute 5	
+KORG	KARMA	Drumsamples -> ROM	267 Tabla-Na	
+KORG	KARMA	Drumsamples -> ROM	268 Tabla-Open	
+KORG	KARMA	Drumsamples -> ROM	269 Tabla-Tin	
+KORG	KARMA	Drumsamples -> ROM	270 Tabla-Mute 1	
+KORG	KARMA	Drumsamples -> ROM	271 Tabla-Mute 2	
+KORG	KARMA	Drumsamples -> ROM	272 Tabla-Mute 3	
+KORG	KARMA	Drumsamples -> ROM	273 Tabla-Mute 4	
+KORG	KARMA	Drumsamples -> ROM	274 Taiko-Open	
+KORG	KARMA	Drumsamples -> ROM	275 Taiko-Rim	
+KORG	KARMA	Drumsamples -> ROM	276 Tsuzumi	
+KORG	KARMA	Drumsamples -> ROM	277 Vibraslap	
+KORG	KARMA	Drumsamples -> ROM	278 Claves	
+KORG	KARMA	Drumsamples -> ROM	279 Woodblock 1	
+KORG	KARMA	Drumsamples -> ROM	280 Woodblock 2	
+KORG	KARMA	Drumsamples -> ROM	281 Timbale Lo-Open	
+KORG	KARMA	Drumsamples -> ROM	282 Timbale Lo-Mute	
+KORG	KARMA	Drumsamples -> ROM	283 Timbale Lo-Rim	
+KORG	KARMA	Drumsamples -> ROM	284 Timbale Hi-Edge	
+KORG	KARMA	Drumsamples -> ROM	285 Timbale Hi-Rim 1	
+KORG	KARMA	Drumsamples -> ROM	286 Timbale Hi-Rim 2	
+KORG	KARMA	Drumsamples -> ROM	287 Timbale-Paila	
+KORG	KARMA	Drumsamples -> ROM	288 Tambourine-Push	
+KORG	KARMA	Drumsamples -> ROM	289 Tambourine-Pull	
+KORG	KARMA	Drumsamples -> ROM	290 Tambourine-Acc.1	
+KORG	KARMA	Drumsamples -> ROM	291 Tambourine-Acc.2	
+KORG	KARMA	Drumsamples -> ROM	292 Triangle-Open	
+KORG	KARMA	Drumsamples -> ROM	293 Triangle-Mute	
+KORG	KARMA	Drumsamples -> ROM	294 Triangle-Roll	
+KORG	KARMA	Drumsamples -> ROM	295 Cuica-Hi	
+KORG	KARMA	Drumsamples -> ROM	296 Cuica-Lo	
+KORG	KARMA	Drumsamples -> ROM	297 Shaker 1	
+KORG	KARMA	Drumsamples -> ROM	298 Shaker 2	
+KORG	KARMA	Drumsamples -> ROM	299 Cabasa-Up	
+KORG	KARMA	Drumsamples -> ROM	300 Cabasa-Down	
+KORG	KARMA	Drumsamples -> ROM	301 Cabasa-Tap	
+KORG	KARMA	Drumsamples -> ROM	302 Caxixi-Hard	
+KORG	KARMA	Drumsamples -> ROM	303 Caxixi-Soft	
+KORG	KARMA	Drumsamples -> ROM	304 Agogo Bell	
+KORG	KARMA	Drumsamples -> ROM	305 Cowbell 1	
+KORG	KARMA	Drumsamples -> ROM	306 Cowbell 2	
+KORG	KARMA	Drumsamples -> ROM	307 Chacha Bell	
+KORG	KARMA	Drumsamples -> ROM	308 Mambo Bell	
+KORG	KARMA	Drumsamples -> ROM	309 Sleigh Bell	
+KORG	KARMA	Drumsamples -> ROM	310 Rap Sleighbell	
+KORG	KARMA	Drumsamples -> ROM	311 Finger Cymbal	
+KORG	KARMA	Drumsamples -> ROM	312 Marc Tree	
+KORG	KARMA	Drumsamples -> ROM	313 Marc Tree LP	
+KORG	KARMA	Drumsamples -> ROM	314 Bell Tree	
+KORG	KARMA	Drumsamples -> ROM	315 Flexatone	
+KORG	KARMA	Drumsamples -> ROM	316 Samba Whistle	
+KORG	KARMA	Drumsamples -> ROM	317 Chinese Gong	
+KORG	KARMA	Drumsamples -> ROM	318 Industry	
+KORG	KARMA	Drumsamples -> ROM	319 Cyber Drum	
+KORG	KARMA	Drumsamples -> ROM	320 SD-Metal Striker	
+KORG	KARMA	Drumsamples -> ROM	321 SD-Air Explosion	
+KORG	KARMA	Drumsamples -> ROM	322 Industry Loop 1	
+KORG	KARMA	Drumsamples -> ROM	323 Industry Loop 2	
+KORG	KARMA	Drumsamples -> ROM	324 Metal Hit	
+KORG	KARMA	Drumsamples -> ROM	325 Yea Solo	
+KORG	KARMA	Drumsamples -> ROM	326 Year solo	
+KORG	KARMA	Drumsamples -> ROM	327 Uhh Solo	
+KORG	KARMA	Drumsamples -> ROM	328 Hit It	
+KORG	KARMA	Drumsamples -> ROM	329 Uhhhh Solo	
+KORG	KARMA	Drumsamples -> ROM	330 CompuVoice-Beep	
+KORG	KARMA	Drumsamples -> ROM	331 CompuVoice-Noise	
+KORG	KARMA	Drumsamples -> ROM	332 CompuVoice-Chi	
+KORG	KARMA	Drumsamples -> ROM	333 CompuVoice-Test	
+KORG	KARMA	Drumsamples -> ROM	334 CompuVoice-Do it	
+KORG	KARMA	Drumsamples -> ROM	335 CompuVoice-When	
+KORG	KARMA	Drumsamples -> ROM	336 CompuVoice-Toi	
+KORG	KARMA	Drumsamples -> ROM	337 CompuVoice-Ti	
+KORG	KARMA	Drumsamples -> ROM	338 "Four..." Solo	
+KORG	KARMA	Drumsamples -> ROM	339 "Three..." Solo	
+KORG	KARMA	Drumsamples -> ROM	340 "Two..." Solo	
+KORG	KARMA	Drumsamples -> ROM	341 "One..." Solo	
+KORG	KARMA	Drumsamples -> ROM	342 PC Vox-Sis	
+KORG	KARMA	Drumsamples -> ROM	343 PC Vox-Dunc	
+KORG	KARMA	Drumsamples -> ROM	344 PC Vox-Cks	
+KORG	KARMA	Drumsamples -> ROM	345 PC Vox-For	
+KORG	KARMA	Drumsamples -> ROM	346 PC Vox-One	
+KORG	KARMA	Drumsamples -> ROM	347 PC Vox-If	
+KORG	KARMA	Drumsamples -> ROM	348 PC Vox-Zee	
+KORG	KARMA	Drumsamples -> ROM	349 PC Vox-Ae	
+KORG	KARMA	Drumsamples -> ROM	350 PC Vox-Pa	
+KORG	KARMA	Drumsamples -> ROM	351 PC Vox-Sh	
+KORG	KARMA	Drumsamples -> ROM	352 PC Vox-O	
+KORG	KARMA	Drumsamples -> ROM	353 PC Vox-Tu	
+KORG	KARMA	Drumsamples -> ROM	354 Stadium	
+KORG	KARMA	Drumsamples -> ROM	355 Applause	
+KORG	KARMA	Drumsamples -> ROM	356 Scream	
+KORG	KARMA	Drumsamples -> ROM	357 Laughing	
+KORG	KARMA	Drumsamples -> ROM	358 Footstep 1	
+KORG	KARMA	Drumsamples -> ROM	359 Footstep 2	
+KORG	KARMA	Drumsamples -> ROM	360 Click	
+KORG	KARMA	Drumsamples -> ROM	361 Bird 1	
+KORG	KARMA	Drumsamples -> ROM	362 Bird 2	
+KORG	KARMA	Drumsamples -> ROM	363 Dog	
+KORG	KARMA	Drumsamples -> ROM	364 Gallop	
+KORG	KARMA	Drumsamples -> ROM	365 Crickets 1	
+KORG	KARMA	Drumsamples -> ROM	366 Crickets 2	
+KORG	KARMA	Drumsamples -> ROM	367 Hart Beat	
+KORG	KARMA	Drumsamples -> ROM	368 Punch	
+KORG	KARMA	Drumsamples -> ROM	369 Tribe	
+KORG	KARMA	Drumsamples -> ROM	370 GunShot	
+KORG	KARMA	Drumsamples -> ROM	371 Rainstick	
+KORG	KARMA	Drumsamples -> ROM	372 Door Creak	
+KORG	KARMA	Drumsamples -> ROM	373 Door Slam	
+KORG	KARMA	Drumsamples -> ROM	374 Car Engine	
+KORG	KARMA	Drumsamples -> ROM	375 Car Stop	
+KORG	KARMA	Drumsamples -> ROM	376 Car Pass	
+KORG	KARMA	Drumsamples -> ROM	377 Car Crash	
+KORG	KARMA	Drumsamples -> ROM	378 Train	
+KORG	KARMA	Drumsamples -> ROM	379 Helicopter	
+KORG	KARMA	Drumsamples -> ROM	380 Gun Shot 2	
+KORG	KARMA	Drumsamples -> ROM	381 MachineGun	
+KORG	KARMA	Drumsamples -> ROM	382 Laser Gun	
+KORG	KARMA	Drumsamples -> ROM	383 Explosion	
+KORG	KARMA	Drumsamples -> ROM	384 Thunder	
+KORG	KARMA	Drumsamples -> ROM	385 Wind	
+KORG	KARMA	Drumsamples -> ROM	386 Stream	
+KORG	KARMA	Drumsamples -> ROM	387 Bubble	
+KORG	KARMA	Drumsamples -> ROM	388 ChurchBell	
+KORG	KARMA	Drumsamples -> ROM	389 Telephone Ring	
+KORG	KARMA	Drumsamples -> ROM	390 Space Lore	
+KORG	KARMA	Drumsamples -> ROM	391 Swish Terra	
+KORG	KARMA	Drumsamples -> ROM	392 Xylophone Spectr	
+KORG	KARMA	Drumsamples -> ROM	393 Cricket Spectrum	
+KORG	KARMA	Drumsamples -> ROM	394 Air Vortex	
+KORG	KARMA	Drumsamples -> ROM	395 Noise-White	
+KORG	KARMA	Drumsamples -> ROM	396 Noise-FM Mod	
+KORG	KARMA	Drumsamples -> ROM	397 Tubular	
+KORG	KARMA	Drumsamples -> ROM	398 Gamelan	
+KORG	KARMA	Drumsamples -> ROM	399 Tambura	
+KORG	KARMA	Drumsamples -> ROM	400 GtCutNois1	
+KORG	KARMA	Drumsamples -> ROM	401 GtCutNois2	
+KORG	KARMA	Drumsamples -> ROM	402 StringSlap	
+KORG	KARMA	Drumsamples -> ROM	403 HarpGliss	
+KORG	KARMA	Drumsamples -> ROM	404 Power Chord	
+KORG	KARMA	Drumsamples -> ROM	405 Fret Noise	
+KORG	KARMA	Drumsamples -> ROM	406 Dist.Slide 1	
+KORG	KARMA	Drumsamples -> ROM	407 Dist.Slide 2	
+KORG	KARMA	Drumsamples -> ROM	408 E.Guitar Pick 1	
+KORG	KARMA	Drumsamples -> ROM	409 E.Guitar Pick 2	
+KORG	KARMA	Drumsamples -> ROM	410 E.Guitar Pick 3	
+KORG	KARMA	Drumsamples -> ROM	411 Guitar Scratch	
+KORG	KARMA	Drumsamples -> ROM	412 Amp Noise	

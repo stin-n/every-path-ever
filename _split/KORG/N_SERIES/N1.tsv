@@ -1,7 +1,2601 @@
 KORG	N1	CmbU	000 Alignment	
 KORG	N1	CmbU	001 Zinger EP	
+KORG	N1	CmbU	002 Acappella	
+KORG	N1	CmbU	003 Rain Dance	
+KORG	N1	CmbU	004 Blue Bass	
+KORG	N1	CmbU	005 Fast Perc	
+KORG	N1	CmbU	006 VoxD'House	
+KORG	N1	CmbU	007 Midnight	
+KORG	N1	CmbU	008 Pulse:Mod	
+KORG	N1	CmbU	009 FilmDrama	
+KORG	N1	CmbU	010 Moonrise	
+KORG	N1	CmbU	011 PianoMagic	
+KORG	N1	CmbU	012 12ToneBelz	
+KORG	N1	CmbU	013 Afro/Cuban	
+KORG	N1	CmbU	014 CrankItUp!	
+KORG	N1	CmbU	015 SwingHorns	
+KORG	N1	CmbU	016 Hip House	
+KORG	N1	CmbU	017 Sweeteners	
+KORG	N1	CmbU	018 Mega Pulse	
+KORG	N1	CmbU	019 Wild Rave	
+KORG	N1	CmbU	020 Flangesty	
+KORG	N1	CmbU	021 Dynamite	
+KORG	N1	CmbU	022 Goodbyes	
+KORG	N1	CmbU	023 Indian Jam	
+KORG	N1	CmbU	024 FolkGuitar	
+KORG	N1	CmbU	025 Mr. "BX-3"	
+KORG	N1	CmbU	026 Split Keys	
+KORG	N1	CmbU	027 Pizz A Pie	
+KORG	N1	CmbU	028 DroidRoad	
+KORG	N1	CmbU	029 DJ*ToolBox	
+KORG	N1	CmbU	030 Futurist	
+KORG	N1	CmbU	031 Cyclic EP	
+KORG	N1	CmbU	032 Vox Bells	
+KORG	N1	CmbU	033 NightTrain	
+KORG	N1	CmbU	034 Tune Smith	
+KORG	N1	CmbU	035 16 Horns	
+KORG	N1	CmbU	036 Rezzo Rave	
+KORG	N1	CmbU	037 LegatoReed	
+KORG	N1	CmbU	038 CanyonView	
+KORG	N1	CmbU	039 UnderWorld	
+KORG	N1	CmbU	040 Dizzying	
+KORG	N1	CmbU	041 Vox King	
+KORG	N1	CmbU	042 IceClimber	
+KORG	N1	CmbU	043 Zen Garden	
+KORG	N1	CmbU	044 Iron Keys	
+KORG	N1	CmbU	045 GreatOrgan	
+KORG	N1	CmbU	046 ForceField	
+KORG	N1	CmbU	047 The Loner	
+KORG	N1	CmbU	048 New Rave	
+KORG	N1	CmbU	049 Stereo Kit	
+KORG	N1	CmbU	050 Chem Lab	
+KORG	N1	CmbU	051 Beefy EP	
+KORG	N1	CmbU	052 Wordless	
+KORG	N1	CmbU	053 Discovery	
+KORG	N1	CmbU	054 Gtr/Flute	
+KORG	N1	CmbU	055 Fanfare	
+KORG	N1	CmbU	056 Virtuals	
+KORG	N1	CmbU	057 5000 BC	
+KORG	N1	CmbU	058 TheModKnob	
+KORG	N1	CmbU	059 Borg Space	
+KORG	N1	CmbU	060 DreamPulse	
+KORG	N1	CmbU	061 InYourEyes	
+KORG	N1	CmbU	062 The Light	
+KORG	N1	CmbU	063 Big Ben	
+KORG	N1	CmbU	064 Mr. Metal	
+KORG	N1	CmbU	065 TheJazzMan	
+KORG	N1	CmbU	066 Split Bass	
+KORG	N1	CmbU	067 Strings	
+KORG	N1	CmbU	068 PureAnalog	
+KORG	N1	CmbU	069 Invaders	
+KORG	N1	CmbU	070 Luminous	
+KORG	N1	CmbU	071 Ballad EP	
+KORG	N1	CmbU	072 Nashville	
+KORG	N1	CmbU	073 Witch Hunt	
+KORG	N1	CmbU	074 WaveGuitar	
+KORG	N1	CmbU	075 Trpt&Bones	
+KORG	N1	CmbU	076 Bass/Piano	
+KORG	N1	CmbU	077 Heavy Bows	
+KORG	N1	CmbU	078 TheLastOne	
+KORG	N1	CmbU	079 Beam Me Up	
+KORG	N1	CmbU	080 Generators	
+KORG	N1	CmbU	081 ProStageEP	
+KORG	N1	CmbU	082 Child Song	
+KORG	N1	CmbU	083 Instanbul	
+KORG	N1	CmbU	084 RezStakBS	
+KORG	N1	CmbU	085 OverLoad!	
+KORG	N1	CmbU	086 Latin Band	
+KORG	N1	CmbU	087 FreshRosin	
+KORG	N1	CmbU	088 GlassPipes	
+KORG	N1	CmbU	089 Elements	
+KORG	N1	CmbU	090 PowderSnow	
+KORG	N1	CmbU	091 Mouth Harp	
+KORG	N1	CmbU	092 Sea Horses	
+KORG	N1	CmbU	093 Trinidad	
+KORG	N1	CmbU	094 AtTheFeast	
+KORG	N1	CmbU	095 Eruption	
+KORG	N1	CmbU	096 CelticBand	
+KORG	N1	CmbU	097 HarpString	
+KORG	N1	CmbU	098 Unison	
+KORG	N1	CmbU	099 MotherShip	
+KORG	N1	CmbA	000 Megatron	
+KORG	N1	CmbA	001 Rock Piano	
+KORG	N1	CmbA	002 Boys Choir	
+KORG	N1	CmbA	003 SongOfLife	
+KORG	N1	CmbA	004 StickSplit	
+KORG	N1	CmbA	005 Stax Organ	
+KORG	N1	CmbA	006 NeuroFunk	
+KORG	N1	CmbA	007 NightMusic	
+KORG	N1	CmbA	008 Hard Sync	
+KORG	N1	CmbA	009 Slammin'	
+KORG	N1	CmbA	010 Melotronic	
+KORG	N1	CmbA	011 Power Comp	
+KORG	N1	CmbA	012 TheRedSun	
+KORG	N1	CmbA	013 Ethnetic	
+KORG	N1	CmbA	014 Guitar Man	
+KORG	N1	CmbA	015 MutedHorns	
+KORG	N1	CmbA	016 Euroman	
+KORG	N1	CmbA	017 BigStrings	
+KORG	N1	CmbA	018 SkyCatLead	
+KORG	N1	CmbA	019 HouseOfSki	
+KORG	N1	CmbA	020 Warriors	
+KORG	N1	CmbA	021 Velo EP	
+KORG	N1	CmbA	022 Dreaming	
+KORG	N1	CmbA	023 IndianOrch	
+KORG	N1	CmbA	024 12 String	
+KORG	N1	CmbA	025 Deep Organ	
+KORG	N1	CmbA	026 SplitOrgan	
+KORG	N1	CmbA	027 Pizz & Bow	
+KORG	N1	CmbA	028 ODriveLead	
+KORG	N1	CmbA	029 PowerHouse	
+KORG	N1	CmbA	030 FreeTime	
+KORG	N1	CmbA	031 Emmabama	
+KORG	N1	CmbA	032 VoxGamelan	
+KORG	N1	CmbA	033 EastAfrica	
+KORG	N1	CmbA	034 Fat Pluck	
+KORG	N1	CmbA	035 Big Band	
+KORG	N1	CmbA	036 RezzoSplit	
+KORG	N1	CmbA	037 Sonata	
+KORG	N1	CmbA	038 Maxi Stab	
+KORG	N1	CmbA	039 Sea Storm	
+KORG	N1	CmbA	040 Vectoring	
+KORG	N1	CmbA	041 The Gospel	
+KORG	N1	CmbA	042 LunarBells	
+KORG	N1	CmbA	043 Sting&Wind	
+KORG	N1	CmbA	044 Slap & Pop	
+KORG	N1	CmbA	045 WeddingDay	
+KORG	N1	CmbA	046 Type Aline	
+KORG	N1	CmbA	047 DelayedHit	
+KORG	N1	CmbA	048 Have Fun	
+KORG	N1	CmbA	049 Wild Drums	
+KORG	N1	CmbA	050 Mast World	
+KORG	N1	CmbA	051 FunkySpice	
+KORG	N1	CmbA	052 Voices2Men	
+KORG	N1	CmbA	053 TheGamelan	
+KORG	N1	CmbA	054 Chorus Gtr	
+KORG	N1	CmbA	055 Full Brass	
+KORG	N1	CmbA	056 Orch Split	
+KORG	N1	CmbA	057 The Finale	
+KORG	N1	CmbA	058 CymbalLife	
+KORG	N1	CmbA	059 HeadHunter	
+KORG	N1	CmbA	060 L.F.O.City	
+KORG	N1	CmbA	061 Power Keys	
+KORG	N1	CmbA	062 Aquarium	
+KORG	N1	CmbA	063 Ice Bells	
+KORG	N1	CmbA	064 Oh-La-La !	
+KORG	N1	CmbA	065 Super Jazz	
+KORG	N1	CmbA	066 MasterFunk	
+KORG	N1	CmbA	067 ChamberStr	
+KORG	N1	CmbA	068 LayerSynth	
+KORG	N1	CmbA	069 Space Port	
+KORG	N1	CmbA	070 Uni Verse	
+KORG	N1	CmbA	071 Stak'oMidi	
+KORG	N1	CmbA	072 Airiana	
+KORG	N1	CmbA	073 Wet Lands	
+KORG	N1	CmbA	074 Guitar&Pad	
+KORG	N1	CmbA	075 Trombhorns	
+KORG	N1	CmbA	076 Bass&Vibes	
+KORG	N1	CmbA	077 Double Bow	
+KORG	N1	CmbA	078 Sophism	
+KORG	N1	CmbA	079 Dagobar	
+KORG	N1	CmbA	080 TheyAppear	
+KORG	N1	CmbA	081 Piano Pad	
+KORG	N1	CmbA	082 Milagro	
+KORG	N1	CmbA	083 RhythmPipe	
+KORG	N1	CmbA	084 DynamoBass	
+KORG	N1	CmbA	085 Rock Organ	
+KORG	N1	CmbA	086 Osaka Jazz	
+KORG	N1	CmbA	087 Leti Theme	
+KORG	N1	CmbA	088 Pad+Alpha	
+KORG	N1	CmbA	089 <N> File	
+KORG	N1	CmbA	090 Fade Away	
+KORG	N1	CmbA	091 Accordion	
+KORG	N1	CmbA	092 Moon Stone	
+KORG	N1	CmbA	093 Morocco	
+KORG	N1	CmbA	094 Dulcimer	
+KORG	N1	CmbA	095 FullManual	
+KORG	N1	CmbA	096 GiantSplit	
+KORG	N1	CmbA	097 Bolshoi	
+KORG	N1	CmbA	098 Synth Fat	
+KORG	N1	CmbA	099 TimeTunnel	
+KORG	N1	CmbB	000 Pollenesk	
+KORG	N1	CmbB	001 Fat Pianos	
+KORG	N1	CmbB	002 TheSingers	
+KORG	N1	CmbB	003 NeverLand	
+KORG	N1	CmbB	004 World Bass	
+KORG	N1	CmbB	005 L'ilBit O'	
+KORG	N1	CmbB	006 House Mix	
+KORG	N1	CmbB	007 Allegro	
+KORG	N1	CmbB	008 Rezzo Funk	
+KORG	N1	CmbB	009 Dance Trak	
+KORG	N1	CmbB	010 SunOfTron	
+KORG	N1	CmbB	011 EP&String	
+KORG	N1	CmbB	012 AlienSings	
+KORG	N1	CmbB	013 Hot Salsa	
+KORG	N1	CmbB	014 InTheArena	
+KORG	N1	CmbB	015 SmokyHorn	
+KORG	N1	CmbB	016 PhaseTwins	
+KORG	N1	CmbB	017 AnaStrings	
+KORG	N1	CmbB	018 Sync Home	
+KORG	N1	CmbB	019 EtherScape	
+KORG	N1	CmbB	020 Star*Burst	
+KORG	N1	CmbB	021 Super EP	
+KORG	N1	CmbB	022 Star Lense	
+KORG	N1	CmbB	023 Calcutta	
+KORG	N1	CmbB	024 Malaguena	
+KORG	N1	CmbB	025 O.D. Organ	
+KORG	N1	CmbB	026 Bass/Horn	
+KORG	N1	CmbB	027 Nutcracker	
+KORG	N1	CmbB	028 PowerStack	
+KORG	N1	CmbB	029 Rave Hits	
+KORG	N1	CmbB	030 First*Snow	
+KORG	N1	CmbB	031 SamAntic	
+KORG	N1	CmbB	032 SilkRoad33	
+KORG	N1	CmbB	033 AfricaMood	
+KORG	N1	CmbB	034 12 Stereo	
+KORG	N1	CmbB	035 PhantomSax	
+KORG	N1	CmbB	036 BiggerIdea	
+KORG	N1	CmbB	037 Serenade	
+KORG	N1	CmbB	038 Ruff&Ready	
+KORG	N1	CmbB	039 Worm Hole	
+KORG	N1	CmbB	040 Galaxia	
+KORG	N1	CmbB	041 Two In One	
+KORG	N1	CmbB	042 Bell Come!	
+KORG	N1	CmbB	043 TheOldWest	
+KORG	N1	CmbB	044 Slappin'	
+KORG	N1	CmbB	045 Mixture	
+KORG	N1	CmbB	046 BreakADish	
+KORG	N1	CmbB	047 WoodSector	
+KORG	N1	CmbB	048 Multi Rez	
+KORG	N1	CmbB	049 RapToolKit	
+KORG	N1	CmbB	050 StormOf'97	
+KORG	N1	CmbB	051 ChorusClav	
+KORG	N1	CmbB	052 Goldmine	
+KORG	N1	CmbB	053 <The East>	
+KORG	N1	CmbB	054 HeartBreak	
+KORG	N1	CmbB	055 BrassSwell	
+KORG	N1	CmbB	056 Cool Duet	
+KORG	N1	CmbB	057 Overture	
+KORG	N1	CmbB	058 HitTheDust	
+KORG	N1	CmbB	059 Wild Split	
+KORG	N1	CmbB	060 N:Wave:Seq	
+KORG	N1	CmbB	061 M-1LayerEP	
+KORG	N1	CmbB	062 DeathStars	
+KORG	N1	CmbB	063 Java Bells	
+KORG	N1	CmbB	064 Maya Dance	
+KORG	N1	CmbB	065 The Legend	
+KORG	N1	CmbB	066 X-Voxsplit	
+KORG	N1	CmbB	067 ChamberOrc	
+KORG	N1	CmbB	068 Emmalog	
+KORG	N1	CmbB	069 AlienProbe	
+KORG	N1	CmbB	070 Nebulae	
+KORG	N1	CmbB	071 Digi Piano	
+KORG	N1	CmbB	072 VeloVoices	
+KORG	N1	CmbB	073 Botswana	
+KORG	N1	CmbB	074 Prog Split	
+KORG	N1	CmbB	075 Trpt.Brass	
+KORG	N1	CmbB	076 Bass/Brass	
+KORG	N1	CmbB	077 Bows&Brass	
+KORG	N1	CmbB	078 TheSweeper	
+KORG	N1	CmbB	079 TheDentist	
+KORG	N1	CmbB	080 Rezolution	
+KORG	N1	CmbB	081 Dreamy P	
+KORG	N1	CmbB	082 Echo Suite	
+KORG	N1	CmbB	083 Blues Harp	
+KORG	N1	CmbB	084 Split Bass	
+KORG	N1	CmbB	085 Cathedral	
+KORG	N1	CmbB	086 Jazz Duet	
+KORG	N1	CmbB	087 Philarmony	
+KORG	N1	CmbB	088 Enose Horn	
+KORG	N1	CmbB	089 Bug Forest	
+KORG	N1	CmbB	090 InTheMaze	
+KORG	N1	CmbB	091 MasterFisa	
+KORG	N1	CmbB	092 ProxiMidi	
+KORG	N1	CmbB	093 SugarBells	
+KORG	N1	CmbB	094 Bavaria	
+KORG	N1	CmbB	095 BigDrawbar	
+KORG	N1	CmbB	096 There&Back	
+KORG	N1	CmbB	097 HornMelody	
+KORG	N1	CmbB	098 Lead &Pad	
+KORG	N1	CmbB	099 <<<Hell>>>	
+KORG	N1	CmbC	000 The Abyss	
+KORG	N1	CmbC	001 StereoKeys	
+KORG	N1	CmbC	002 <<Heaven>>	
+KORG	N1	CmbC	003 Pacifica	
+KORG	N1	CmbC	004 Slap Stick	
+KORG	N1	CmbC	005 Grinding B	
+KORG	N1	CmbC	006 Green Rave	
+KORG	N1	CmbC	007 Delicato	
+KORG	N1	CmbC	008 Big Swell	
+KORG	N1	CmbC	009 RagaTrance	
+KORG	N1	CmbC	010 QuarkSpark	
+KORG	N1	CmbC	011 PianoSings	
+KORG	N1	CmbC	012 New Worlds	
+KORG	N1	CmbC	013 Percolator	
+KORG	N1	CmbC	014 Velo Chord	
+KORG	N1	CmbC	015 SweetMutes	
+KORG	N1	CmbC	016 Asidic	
+KORG	N1	CmbC	017 StringsAtk	
+KORG	N1	CmbC	018 Rezzo Comp	
+KORG	N1	CmbC	019 HouseParty	
+KORG	N1	CmbC	020 Vaporizer	
+KORG	N1	CmbC	021 MIDIEP-Pad	
+KORG	N1	CmbC	022 Lassie&Tim	
+KORG	N1	CmbC	023 Ghame Jana	
+KORG	N1	CmbC	024 Folk Picks	
+KORG	N1	CmbC	025 Hippy's	
+KORG	N1	CmbC	026 Piano&Str	
+KORG	N1	CmbC	027 Velo-Pizz	
+KORG	N1	CmbC	028 PolyChords	
+KORG	N1	CmbC	029 TheBigBang	
+KORG	N1	CmbC	030 SolarFlare	
+KORG	N1	CmbC	031 LayerPiano	
+KORG	N1	CmbC	032 PizzoSynth	
+KORG	N1	CmbC	033 The Sphinx	
+KORG	N1	CmbC	034 ShoeString	
+KORG	N1	CmbC	035 MillerTime	
+KORG	N1	CmbC	036 Anna Split	
+KORG	N1	CmbC	037 WoodWinds	
+KORG	N1	CmbC	038 AnalogKing	
+KORG	N1	CmbC	039 RainForest	
+KORG	N1	CmbC	040 Beach Walk	
+KORG	N1	CmbC	041 Satellite	
+KORG	N1	CmbC	042 Rain Chime	
+KORG	N1	CmbC	043 Sir Robin	
+KORG	N1	CmbC	044 Acid Tools	
+KORG	N1	CmbC	045 Pipe Organ	
+KORG	N1	CmbC	046 Busy Split	
+KORG	N1	CmbC	047 Madrigal	
+KORG	N1	CmbC	048 ChrisTall	
+KORG	N1	CmbC	049 Marching	
+KORG	N1	CmbC	050 Encounters	
+KORG	N1	CmbC	051 Harpsicord	
+KORG	N1	CmbC	052 AngelChoir	
+KORG	N1	CmbC	053 <The West>	
+KORG	N1	CmbC	054 Dole Bee	
+KORG	N1	CmbC	055 Horn Stabs	
+KORG	N1	CmbC	056 Str/Oboe	
+KORG	N1	CmbC	057 Ensembled	
+KORG	N1	CmbC	058 Centrefold	
+KORG	N1	CmbC	059 THE Deep	
+KORG	N1	CmbC	060 FlutterPad	
+KORG	N1	CmbC	061 Layer Cake	
+KORG	N1	CmbC	062 HumanBeam	
+KORG	N1	CmbC	063 ChinaBell	
+KORG	N1	CmbC	064 Mr. Tone	
+KORG	N1	CmbC	065 Ultra Perc	
+KORG	N1	CmbC	066 WaveJammer	
+KORG	N1	CmbC	067 EthnicOrch	
+KORG	N1	CmbC	068 OctaveLead	
+KORG	N1	CmbC	069 Max Impact	
+KORG	N1	CmbC	070 HereItComz	
+KORG	N1	CmbC	071 Tiny&Tiny	
+KORG	N1	CmbC	072 Sing To Me	
+KORG	N1	CmbC	073 Lost Tribe	
+KORG	N1	CmbC	074 Power Band	
+KORG	N1	CmbC	075 Real Horns	
+KORG	N1	CmbC	076 Bs/EP&Str	
+KORG	N1	CmbC	077 Bows/Trpt	
+KORG	N1	CmbC	078 Blade Runs	
+KORG	N1	CmbC	079 Half Moons	
+KORG	N1	CmbC	080 Alienesque	
+KORG	N1	CmbC	081 DynoPiano	
+KORG	N1	CmbC	082 Rave Vox	
+KORG	N1	CmbC	083 Ethno Geo	
+KORG	N1	CmbC	084 Fret-Not!	
+KORG	N1	CmbC	085 Full Pipe	
+KORG	N1	CmbC	086 Bass&Piano	
+KORG	N1	CmbC	087 Grandioso	
+KORG	N1	CmbC	088 Torquemada	
+KORG	N1	CmbC	089 GABBA	
+KORG	N1	CmbC	090 FirstLight	
+KORG	N1	CmbC	091 Mazurca	
+KORG	N1	CmbC	092 VeloVoxBel	
+KORG	N1	CmbC	093 Javanese	
+KORG	N1	CmbC	094 Warm Koto	
+KORG	N1	CmbC	095 Super Perc	
+KORG	N1	CmbC	096 ChiffSplit	
+KORG	N1	CmbC	097 OrchDivisi	
+KORG	N1	CmbC	098 Midi Winds	
+KORG	N1	CmbC	099 Bad Dream	
 KORG	N1	PrgU	000 Expansions	
 KORG	N1	PrgU	001 St. Piano	
+KORG	N1	PrgU	002 BigBadBari	
+KORG	N1	PrgU	003 Droid Beat	
+KORG	N1	PrgU	004 RosewoodGt	
+KORG	N1	PrgU	005 Rock Organ	
+KORG	N1	PrgU	006 WalkinBass	
+KORG	N1	PrgU	007 Symphony	
+KORG	N1	PrgU	008 Modular 3C	
+KORG	N1	PrgU	009 Techno Kit	
+KORG	N1	PrgU	010 Color Pad	
+KORG	N1	PrgU	011 Piano&Air	
+KORG	N1	PrgU	012 Big Brass	
+KORG	N1	PrgU	013 Band Hit	
+KORG	N1	PrgU	014 AcousticGT	
+KORG	N1	PrgU	015 VintageBX3	
+KORG	N1	PrgU	016 Solid Bass	
+KORG	N1	PrgU	017 LightVoice	
+KORG	N1	PrgU	018 Solo Synth	
+KORG	N1	PrgU	019 Harp Gliss	
+KORG	N1	PrgU	020 PlanetS+H	
+KORG	N1	PrgU	021 DWGS Dream	
+KORG	N1	PrgU	022 Reed&Flute	
+KORG	N1	PrgU	023 Throbmastr	
+KORG	N1	PrgU	024 Air Guitar	
+KORG	N1	PrgU	025 TremoloOrg	
+KORG	N1	PrgU	026 AnaSawBass	
+KORG	N1	PrgU	027 WindString	
+KORG	N1	PrgU	028 Mega Keys	
+KORG	N1	PrgU	029 Power Drum	
+KORG	N1	PrgU	030 GlideSweep	
+KORG	N1	PrgU	031 GrandPiano	
+KORG	N1	PrgU	032 TP & Brass	
+KORG	N1	PrgU	033 Visitors	
+KORG	N1	PrgU	034 PedalSteel	
+KORG	N1	PrgU	035 StageOrgan	
+KORG	N1	PrgU	036 SuperRound	
+KORG	N1	PrgU	037 Divisi	
+KORG	N1	PrgU	038 SynthBrass	
+KORG	N1	PrgU	039 ODRaveKit	
+KORG	N1	PrgU	040 AnaSquares	
+KORG	N1	PrgU	041 Velvet EP	
+KORG	N1	PrgU	042 V.S. Brass	
+KORG	N1	PrgU	043 PluggedIn	
+KORG	N1	PrgU	044 Strummers	
+KORG	N1	PrgU	045 SmallPipes	
+KORG	N1	PrgU	046 Slap&Slide	
+KORG	N1	PrgU	047 MixedChoir	
+KORG	N1	PrgU	048 Pizarro's	
+KORG	N1	PrgU	049 SteelDrums	
+KORG	N1	PrgU	050 Intro Pad	
+KORG	N1	PrgU	051 Wire Grand	
+KORG	N1	PrgU	052 Fox Horns	
+KORG	N1	PrgU	053 Ark Textur	
+KORG	N1	PrgU	054 Electric12	
+KORG	N1	PrgU	055 VS Organ	
+KORG	N1	PrgU	056 Snap Bass	
+KORG	N1	PrgU	057 Horns&Bows	
+KORG	N1	PrgU	058 Syn Bottle	
+KORG	N1	PrgU	059 BadWeather	
+KORG	N1	PrgU	060 KorgStatio	
+KORG	N1	PrgU	061 StagePiano	
+KORG	N1	PrgU	062 SopranoAir	
+KORG	N1	PrgU	063 Synthasaur	
+KORG	N1	PrgU	064 O.D. Lead	
+KORG	N1	PrgU	065 Brilliant	
+KORG	N1	PrgU	066 StringSlap	
+KORG	N1	PrgU	067 St.Quartet	
+KORG	N1	PrgU	068 Pulse	
+KORG	N1	PrgU	069 [ComboKit]	
+KORG	N1	PrgU	070 Padonomic	
+KORG	N1	PrgU	071 Crystal EP	
+KORG	N1	PrgU	072 Orch&Horns	
+KORG	N1	PrgU	073 CraterDust	
+KORG	N1	PrgU	074 Stadium GT	
+KORG	N1	PrgU	075 WhiteShade	
+KORG	N1	PrgU	076 Digi Bass	
+KORG	N1	PrgU	077 ArcoString	
+KORG	N1	PrgU	078 WhiteHorns	
+KORG	N1	PrgU	079 ChurchBell	
+KORG	N1	PrgU	080 The Voyage	
+KORG	N1	PrgU	081 Tine Waves	
+KORG	N1	PrgU	082 SuperBrass	
+KORG	N1	PrgU	083 Smash It	
+KORG	N1	PrgU	084 Fly Clav	
+KORG	N1	PrgU	085 MasterFisa	
+KORG	N1	PrgU	086 LowRezBass	
+KORG	N1	PrgU	087 Super Pizz	
+KORG	N1	PrgU	088 SynLead 1	
+KORG	N1	PrgU	089 InTheTrees	
+KORG	N1	PrgU	090 VeloSweep	
+KORG	N1	PrgU	091 Classic EP	
+KORG	N1	PrgU	092 Big Bones	
+KORG	N1	PrgU	093 SonicBlast	
+KORG	N1	PrgU	094 Guitar Pad	
+KORG	N1	PrgU	095 Perc Trem	
+KORG	N1	PrgU	096 Big Mini	
+KORG	N1	PrgU	097 GlassVoice	
+KORG	N1	PrgU	098 Lead Stab	
+KORG	N1	PrgU	099 Good Vibes	
+KORG	N1	PrgA	000 RunawayPad	
+KORG	N1	PrgA	001 N Piano	
+KORG	N1	PrgA	002 Tenor&Alto	
+KORG	N1	PrgA	003 Chord Vox	
+KORG	N1	PrgA	004 Flamenco	
+KORG	N1	PrgA	005 RockSteady	
+KORG	N1	PrgA	006 Upright	
+KORG	N1	PrgA	007 N Strings	
+KORG	N1	PrgA	008 LA Synth	
+KORG	N1	PrgA	009 Street Kit	
+KORG	N1	PrgA	010 Alaska	
+KORG	N1	PrgA	011 PF&Strings	
+KORG	N1	PrgA	012 Octa Brass	
+KORG	N1	PrgA	013 Rave Mix	
+KORG	N1	PrgA	014 BriteSteel	
+KORG	N1	PrgA	015 Rotary Org	
+KORG	N1	PrgA	016 BassPicker	
+KORG	N1	PrgA	017 Boys Choir	
+KORG	N1	PrgA	018 MonoLead	
+KORG	N1	PrgA	019 TheSunrise	
+KORG	N1	PrgA	020 Vortex	
+KORG	N1	PrgA	021 VS E.Piano	
+KORG	N1	PrgA	022 Dyno Flute	
+KORG	N1	PrgA	023 WhiteNoise	
+KORG	N1	PrgA	024 Bouzouki	
+KORG	N1	PrgA	025 Jazz Organ	
+KORG	N1	PrgA	026 ReMixBass	
+KORG	N1	PrgA	027 Air Vox	
+KORG	N1	PrgA	028 Stab Pad	
+KORG	N1	PrgA	029 Lazer Toms	
+KORG	N1	PrgA	030 Sunrise	
+KORG	N1	PrgA	031 Rock Piano	
+KORG	N1	PrgA	032 Classic TP	
+KORG	N1	PrgA	033 Velo rez	
+KORG	N1	PrgA	034 HollowBody	
+KORG	N1	PrgA	035 R&B Organ	
+KORG	N1	PrgA	036 SweetStick	
+KORG	N1	PrgA	037 TheStrings	
+KORG	N1	PrgA	038 Xanalog	
+KORG	N1	PrgA	039 VeloGated	
+KORG	N1	PrgA	040 Swell Pad	
+KORG	N1	PrgA	041 Vintage EP	
+KORG	N1	PrgA	042 Brass Ens1	
+KORG	N1	PrgA	043 Coco	
+KORG	N1	PrgA	044 Parker Gt	
+KORG	N1	PrgA	045 Full Pipes	
+KORG	N1	PrgA	046 Slap It	
+KORG	N1	PrgA	047 VocalChoir	
+KORG	N1	PrgA	048 MiniODLead	
+KORG	N1	PrgA	049 Gamelan	
+KORG	N1	PrgA	050 Universe X	
+KORG	N1	PrgA	051 Piano Pad	
+KORG	N1	PrgA	052 FlugelHorn	
+KORG	N1	PrgA	053 SynMallet	
+KORG	N1	PrgA	054 Mr. Clean	
+KORG	N1	PrgA	055 60's Organ	
+KORG	N1	PrgA	056 Dance Bass	
+KORG	N1	PrgA	057 Quick Bows	
+KORG	N1	PrgA	058 Fresh Air	
+KORG	N1	PrgA	059 VoodooSong	
+KORG	N1	PrgA	060 Antartica	
+KORG	N1	PrgA	061 PowerPiano	
+KORG	N1	PrgA	062 AvantGarde	
+KORG	N1	PrgA	063 DreamWorld	
+KORG	N1	PrgA	064 TubeCrunch	
+KORG	N1	PrgA	065 Mixture	
+KORG	N1	PrgA	066 NuFretless	
+KORG	N1	PrgA	067 Aggiatato	
+KORG	N1	PrgA	068 Split Sync	
+KORG	N1	PrgA	069 [KrazyKit]	
+KORG	N1	PrgA	070 LandingPad	
+KORG	N1	PrgA	071 NightTines	
+KORG	N1	PrgA	072 SalsaHorns	
+KORG	N1	PrgA	073 Up We Go	
+KORG	N1	PrgA	074 TheRipper	
+KORG	N1	PrgA	075 DanceOrgan	
+KORG	N1	PrgA	076 FatRezBass	
+KORG	N1	PrgA	077 ViolinSect	
+KORG	N1	PrgA	078 Pulsator	
+KORG	N1	PrgA	079 DreamBells	
+KORG	N1	PrgA	080 In The Pad	
+KORG	N1	PrgA	081 LA Layer	
+KORG	N1	PrgA	082 Big Band	
+KORG	N1	PrgA	083 Stereo Hit	
+KORG	N1	PrgA	084 Funk Clav	
+KORG	N1	PrgA	085 Polka Box	
+KORG	N1	PrgA	086 Ultra Rez	
+KORG	N1	PrgA	087 Light Pizz	
+KORG	N1	PrgA	088 AT Rsonanz	
+KORG	N1	PrgA	089 [Jet star]	
+KORG	N1	PrgA	090 Fragments	
+KORG	N1	PrgA	091 SuperTines	
+KORG	N1	PrgA	092 Trombones	
+KORG	N1	PrgA	093 CyberTrash	
+KORG	N1	PrgA	094 Mandolin	
+KORG	N1	PrgA	095 BX3 Medium	
+KORG	N1	PrgA	096 ChromeBass	
+KORG	N1	PrgA	097 SopranoVox	
+KORG	N1	PrgA	098 Syn Brass	
+KORG	N1	PrgA	099 Logs&Bells	
+KORG	N1	PrgB	000 LostWrldMS	
+KORG	N1	PrgB	001 Studio	
+KORG	N1	PrgB	002 AltoBreath	
+KORG	N1	PrgB	003 DanceReMix	
+KORG	N1	PrgB	004 BriteNylon	
+KORG	N1	PrgB	005 Distortion	
+KORG	N1	PrgB	006 ParkerBass	
+KORG	N1	PrgB	007 Legato Str	
+KORG	N1	PrgB	008 EtherBells	
+KORG	N1	PrgB	009 ProducrKit	
+KORG	N1	PrgB	010 Transforms	
+KORG	N1	PrgB	011 EP&Strings	
+KORG	N1	PrgB	012 Brass Ens2	
+KORG	N1	PrgB	013 Break It Up	to-do: check name on hardware (over 10 characters)
+KORG	N1	PrgB	014 12StringGt	
+KORG	N1	PrgB	015 Organomics	
+KORG	N1	PrgB	016 Heavy Pick	
+KORG	N1	PrgB	017 Humm Vox	
+KORG	N1	PrgB	018 Square	
+KORG	N1	PrgB	019 Mark Tree	
+KORG	N1	PrgB	020 Sputnik	
+KORG	N1	PrgB	021 HarmonicEP	
+KORG	N1	PrgB	022 Arabesque	
+KORG	N1	PrgB	023 50's SciFi	
+KORG	N1	PrgB	024 Follow Me	
+KORG	N1	PrgB	025 Warm Organ	
+KORG	N1	PrgB	026 SquareBass	
+KORG	N1	PrgB	027 AnalogPad	
+KORG	N1	PrgB	028 Residue	
+KORG	N1	PrgB	029 [Manimals]	
+KORG	N1	PrgB	030 BellShower	
+KORG	N1	PrgB	031 Elec.Grand	
+KORG	N1	PrgB	032 TB&TP	
+KORG	N1	PrgB	033 RoboticRez	
+KORG	N1	PrgB	034 StereoClav	
+KORG	N1	PrgB	035 Velo Organ	
+KORG	N1	PrgB	036 Stein Bass	
+KORG	N1	PrgB	037 OrchDivisi	
+KORG	N1	PrgB	038 Fatfilterz	
+KORG	N1	PrgB	039 SFX1	
+KORG	N1	PrgB	040 Wire Pad	
+KORG	N1	PrgB	041 Whirly EP	
+KORG	N1	PrgB	042 BrassSwell	
+KORG	N1	PrgB	043 SynTronic	
+KORG	N1	PrgB	044 Stratified	
+KORG	N1	PrgB	045 Principal	
+KORG	N1	PrgB	046 Super Bass	
+KORG	N1	PrgB	047 Full Choir	
+KORG	N1	PrgB	048 EOEknobSqr	
+KORG	N1	PrgB	049 Orch Perc	
+KORG	N1	PrgB	050 Fish Pad	
+KORG	N1	PrgB	051 MagicPiano	
+KORG	N1	PrgB	052 Soft Horns	
+KORG	N1	PrgB	053 New Era	
+KORG	N1	PrgB	054 Rock Mutes	
+KORG	N1	PrgB	055 CX-3 Organ	
+KORG	N1	PrgB	056 Deep House	
+KORG	N1	PrgB	057 OrchString	
+KORG	N1	PrgB	058 PowerLayer	
+KORG	N1	PrgB	059 PipeDreams	
+KORG	N1	PrgB	060 Ravel Pad	
+KORG	N1	PrgB	061 M1PianoL&R	
+KORG	N1	PrgB	062 Bag Pipes	
+KORG	N1	PrgB	063 !!!Bang!!!	
+KORG	N1	PrgB	064 FeedbackGt	
+KORG	N1	PrgB	065 Vox Organ	
+KORG	N1	PrgB	066 Roto Bass	
+KORG	N1	PrgB	067 Cello Ens	
+KORG	N1	PrgB	068 SyncNoEvil	
+KORG	N1	PrgB	069 Total Kit	
+KORG	N1	PrgB	070 SlowSunset	
+KORG	N1	PrgB	071 Motion EP	
+KORG	N1	PrgB	072 PowerHorns	
+KORG	N1	PrgB	073 TimeWarper	
+KORG	N1	PrgB	074 RockGuitar	
+KORG	N1	PrgB	075 Key Click	
+KORG	N1	PrgB	076 JackSlide	
+KORG	N1	PrgB	077 Wide Bows	
+KORG	N1	PrgB	078 Total Synth	probably TotalSynth instead (over 10 characters)
+KORG	N1	PrgB	079 JewelryBox	
+KORG	N1	PrgB	080 Dustette	
+KORG	N1	PrgB	081 Wave Piano	
+KORG	N1	PrgB	082 Fanfare	
+KORG	N1	PrgB	083 MachineAge	
+KORG	N1	PrgB	084 D6 Clav	
+KORG	N1	PrgB	085 Fisa 8'	
+KORG	N1	PrgB	086 Super Rez	
+KORG	N1	PrgB	087 HarpString	
+KORG	N1	PrgB	088 03R/WPulse	
+KORG	N1	PrgB	089 Waterphone	
+KORG	N1	PrgB	090 Spectrum	
+KORG	N1	PrgB	091 Dream EP	
+KORG	N1	PrgB	092 StereoHorn	
+KORG	N1	PrgB	093 [Down Low]	
+KORG	N1	PrgB	094 Sitars	
+KORG	N1	PrgB	095 Super BX-3	
+KORG	N1	PrgB	096 Velo Pick	
+KORG	N1	PrgB	097 FilmVoices	
+KORG	N1	PrgB	098 Analogist	
+KORG	N1	PrgB	099 OldKalimba	
+KORG	N1	PrgC	000 Introspect	
+KORG	N1	PrgC	001 Concert	
+KORG	N1	PrgC	002 Air Shaku	
+KORG	N1	PrgC	003 [Mr. Gong]	
+KORG	N1	PrgC	004 NylonDream	
+KORG	N1	PrgC	005 Knife Edge	
+KORG	N1	PrgC	006 Stand Up	
+KORG	N1	PrgC	007 DynoString	
+KORG	N1	PrgC	008 Super→Stab	
+KORG	N1	PrgC	009 Modern Kit	
+KORG	N1	PrgC	010 GlideSynth	
+KORG	N1	PrgC	011 PianoHaven	
+KORG	N1	PrgC	012 BrassFalls	
+KORG	N1	PrgC	013 Glass Hit	
+KORG	N1	PrgC	014 Guitar L+R	
+KORG	N1	PrgC	015 RotorNoise	
+KORG	N1	PrgC	016 FingerBass	
+KORG	N1	PrgC	017 RealVoices	
+KORG	N1	PrgC	018 EOEknobSaw	
+KORG	N1	PrgC	019 Asian Jung	
+KORG	N1	PrgC	020 Motion	
+KORG	N1	PrgC	021 Syn Piano	
+KORG	N1	PrgC	022 Synth Fife	
+KORG	N1	PrgC	023 Heartbeat	
+KORG	N1	PrgC	024 Harmonics	
+KORG	N1	PrgC	025 ComboOrgan	
+KORG	N1	PrgC	026 AnaSQ-Bass	
+KORG	N1	PrgC	027 AnaStrings	
+KORG	N1	PrgC	028 Chester	
+KORG	N1	PrgC	029 MalletLoop	
+KORG	N1	PrgC	030 WaveSweep	
+KORG	N1	PrgC	031 Piano & EP	
+KORG	N1	PrgC	032 Trumpets	
+KORG	N1	PrgC	033 Chrome Rez	
+KORG	N1	PrgC	034 MadlinTrem	
+KORG	N1	PrgC	035 Classic"B"	
+KORG	N1	PrgC	036 Rap Bass	
+KORG	N1	PrgC	037 Underscore	
+KORG	N1	PrgC	038 Composure	
+KORG	N1	PrgC	039 SFX2	
+KORG	N1	PrgC	040 Pulse Pad	
+KORG	N1	PrgC	041 Stage Tine	
+KORG	N1	PrgC	042 Brass Band	
+KORG	N1	PrgC	043 Repeater	
+KORG	N1	PrgC	044 Clean Funk	
+KORG	N1	PrgC	045 MediumPipe	
+KORG	N1	PrgC	046 Thumb&Slap	
+KORG	N1	PrgC	047 Vox Angels	
+KORG	N1	PrgC	048 AnalogSync	
+KORG	N1	PrgC	049 Flutter	
+KORG	N1	PrgC	050 Soft Pad	
+KORG	N1	PrgC	051 MIDI Grand	
+KORG	N1	PrgC	052 Woodwinds	
+KORG	N1	PrgC	053 Industrial	
+KORG	N1	PrgC	054 R&R Guitar	
+KORG	N1	PrgC	055 Drawbars	
+KORG	N1	PrgC	056 Bass Zap	
+KORG	N1	PrgC	057 VoxStrings	
+KORG	N1	PrgC	058 CompThing!	
+KORG	N1	PrgC	059 CicadaBugs	
+KORG	N1	PrgC	060 Wavetables	
+KORG	N1	PrgC	061 M1 Piano	
+KORG	N1	PrgC	062 SmokyTenor	
+KORG	N1	PrgC	063 Space Pets	
+KORG	N1	PrgC	064 Rock On!!!	
+KORG	N1	PrgC	065 Tube Organ	
+KORG	N1	PrgC	066 Fat Fretty	
+KORG	N1	PrgC	067 StringSect	
+KORG	N1	PrgC	068 Busy Boy	
+KORG	N1	PrgC	069 Zulu Kit	
+KORG	N1	PrgC	070 Polysix	
+KORG	N1	PrgC	071 Velo Stage	
+KORG	N1	PrgC	072 MutedBrass	
+KORG	N1	PrgC	073 Multi Rez	
+KORG	N1	PrgC	074 MonsterWah	
+KORG	N1	PrgC	075 Gospel Org	
+KORG	N1	PrgC	076 SynthBass3	
+KORG	N1	PrgC	077 SilkString	
+KORG	N1	PrgC	078 Sawtooth	
+KORG	N1	PrgC	079 Ice Bell	
+KORG	N1	PrgC	080 Mind Scan	
+KORG	N1	PrgC	081 Maxi Tines	
+KORG	N1	PrgC	082 Sfz Brass	
+KORG	N1	PrgC	083 UnderWater	
+KORG	N1	PrgC	084 Wah Clav	
+KORG	N1	PrgC	085 Velo Perc	
+KORG	N1	PrgC	086 Rez Bass	
+KORG	N1	PrgC	087 Velo Orch	
+KORG	N1	PrgC	088 Reso Waves	
+KORG	N1	PrgC	089 Wind Storm	
+KORG	N1	PrgC	090 Warm Glow	
+KORG	N1	PrgC	091 Warm Tines	
+KORG	N1	PrgC	092 Horn Ens	
+KORG	N1	PrgC	093 Power Play	
+KORG	N1	PrgC	094 Tamboura	
+KORG	N1	PrgC	095 Green Eyes	
+KORG	N1	PrgC	096 Stick Bass	
+KORG	N1	PrgC	097 WhisperVox	
+KORG	N1	PrgC	098 AnalogHorn	
+KORG	N1	PrgC	099 Lore	
+KORG	N1	GM-a	001 Piano 1	
+KORG	N1	GM-a	002 Piano 2	
+KORG	N1	GM-a	003 Piano 3	
+KORG	N1	GM-a	004 HonkeyTonk	
+KORG	N1	GM-a	005 E.Piano 1	
+KORG	N1	GM-a	006 E.Piano 2	
+KORG	N1	GM-a	007 Harpsicord	
+KORG	N1	GM-a	008 Clav.	
+KORG	N1	GM-a	009 Celesta	
+KORG	N1	GM-a	010 Glocken	
+KORG	N1	GM-a	011 Music Box	
+KORG	N1	GM-a	012 Vibraphone	
+KORG	N1	GM-a	013 Marimba	
+KORG	N1	GM-a	014 Xylophone	
+KORG	N1	GM-a	015 Tubular	
+KORG	N1	GM-a	016 Santur 1	
+KORG	N1	GM-a	017 Organ 1	
+KORG	N1	GM-a	018 Organ 2	
+KORG	N1	GM-a	019 Organ 3	
+KORG	N1	GM-a	020 ChurchOrg1	
+KORG	N1	GM-a	021 Reed Org.1	
+KORG	N1	GM-a	022 AccordionF	
+KORG	N1	GM-a	023 Harmonica1	
+KORG	N1	GM-a	024 Bandneon1	
+KORG	N1	GM-a	025 NylonGtr.1	
+KORG	N1	GM-a	026 SteelGtr.1	
+KORG	N1	GM-a	027 Jazz Gtr.	
+KORG	N1	GM-a	028 CleanGtr.1	
+KORG	N1	GM-a	029 Muted Gtr.	
+KORG	N1	GM-a	030 OverDriveGt	to-do: check name on hardware (over 10 characters)
+KORG	N1	GM-a	031 Dist.Gtr.1	
+KORG	N1	GM-a	032 GtHarmonx1	
+KORG	N1	GM-a	033 AcousticBs	
+KORG	N1	GM-a	034 FingerdBs1	
+KORG	N1	GM-a	035 PickedBass	
+KORG	N1	GM-a	036 Fretless 1	
+KORG	N1	GM-a	037 SlapBass 1	
+KORG	N1	GM-a	038 SlapBass 2	
+KORG	N1	GM-a	039 SynthBass1	
+KORG	N1	GM-a	040 SynthBass2	
+KORG	N1	GM-a	041 Violin	
+KORG	N1	GM-a	042 Viola	
+KORG	N1	GM-a	043 Cello	
+KORG	N1	GM-a	044 Contrabass	
+KORG	N1	GM-a	045 TremoloStr	
+KORG	N1	GM-a	046 Pizzicato	
+KORG	N1	GM-a	047 Harp	
+KORG	N1	GM-a	048 Timpani	
+KORG	N1	GM-a	049 Strings 1	
+KORG	N1	GM-a	050 Slow Str.1	
+KORG	N1	GM-a	051 SynthStr.1	
+KORG	N1	GM-a	052 SynthStr.2	
+KORG	N1	GM-a	053 ChoirAahs1	
+KORG	N1	GM-a	054 Voice Oohs	
+KORG	N1	GM-a	055 SynVox	
+KORG	N1	GM-a	056 Orch.Hit 1	
+KORG	N1	GM-a	057 Trumpet 1	
+KORG	N1	GM-a	058 Trombone 1	
+KORG	N1	GM-a	059 Tuba 1	
+KORG	N1	GM-a	060 Muted Tp.1	
+KORG	N1	GM-a	061 Fr.Horn 1	
+KORG	N1	GM-a	062 Brass 1	
+KORG	N1	GM-a	063 Syn.Brass1	
+KORG	N1	GM-a	064 Syn.Brass2	
+KORG	N1	GM-a	065 SopranoSax	
+KORG	N1	GM-a	066 Alto Sax	manual misspells this "Alot Sax"
+KORG	N1	GM-a	067 TenorSax 1	
+KORG	N1	GM-a	068 Bari.Sax	
+KORG	N1	GM-a	069 Oboe	
+KORG	N1	GM-a	070 EnglishHrn	
+KORG	N1	GM-a	071 Bassoon	
+KORG	N1	GM-a	072 Clarinet	
+KORG	N1	GM-a	073 Piccolo	
+KORG	N1	GM-a	074 Flute	
+KORG	N1	GM-a	075 Recorder	
+KORG	N1	GM-a	076 PanFlute 1	
+KORG	N1	GM-a	077 BottleBlow	
+KORG	N1	GM-a	078 Shakuhachi	
+KORG	N1	GM-a	079 Whistle	
+KORG	N1	GM-a	080 Ocarina	
+KORG	N1	GM-a	081 SquareWave	
+KORG	N1	GM-a	082 Saw Wave	
+KORG	N1	GM-a	083 SynCaliope	
+KORG	N1	GM-a	084 Chiffer Ld	
+KORG	N1	GM-a	085 Charang	
+KORG	N1	GM-a	086 Solo Vox	
+KORG	N1	GM-a	087 5th Saw	
+KORG	N1	GM-a	088 Bass&Lead	
+KORG	N1	GM-a	089 Fantasia 1	
+KORG	N1	GM-a	090 Warm Pad	
+KORG	N1	GM-a	091 PolySynth	
+KORG	N1	GM-a	092 SpaceVoice	
+KORG	N1	GM-a	093 Bowed Glass	probably BowedGlass instead (over 10 characters)
+KORG	N1	GM-a	094 Metal Pad	
+KORG	N1	GM-a	095 Halo Pad	
+KORG	N1	GM-a	096 Sweep Pad	
+KORG	N1	GM-a	097 Ice Rain	
+KORG	N1	GM-a	098 Soundtrack	
+KORG	N1	GM-a	099 Crystal	
+KORG	N1	GM-a	100 Atmosphere	
+KORG	N1	GM-a	101 Brightness	
+KORG	N1	GM-a	102 Goblin	
+KORG	N1	GM-a	103 Echo Drops	
+KORG	N1	GM-a	104 StarTheme1	
+KORG	N1	GM-a	105 Sitar 1	
+KORG	N1	GM-a	106 Banjo	
+KORG	N1	GM-a	107 Shamisen	
+KORG	N1	GM-a	108 Koto	
+KORG	N1	GM-a	109 Kalimba	
+KORG	N1	GM-a	110 Bagpipe	
+KORG	N1	GM-a	111 Fiddle	
+KORG	N1	GM-a	112 Shanai 1	
+KORG	N1	GM-a	113 TinkleBell	
+KORG	N1	GM-a	114 Agogo	
+KORG	N1	GM-a	115 SteelDrums	
+KORG	N1	GM-a	116 Woodblock	
+KORG	N1	GM-a	117 Taiko	
+KORG	N1	GM-a	118 Melo.Tom 1	
+KORG	N1	GM-a	119 Synth Drum	
+KORG	N1	GM-a	120 RevCymbal1	
+KORG	N1	GM-a	121 FretNoise	
+KORG	N1	GM-a	122 BreathNoiz	
+KORG	N1	GM-a	123 Seashore	
+KORG	N1	GM-a	124 Bird 1	
+KORG	N1	GM-a	125 Telephone1	
+KORG	N1	GM-a	126 Helicopter	
+KORG	N1	GM-a	127 Applause 1	
+KORG	N1	GM-a	128 Gun Shot	
+KORG	N1	r:01	003 ElGrPiano1	
+KORG	N1	r:01	012 Hard Vibe	
+KORG	N1	r:01	016 Santur 2	
+KORG	N1	r:01	017 Organ 101	
+KORG	N1	r:01	018 Organ 201	
+KORG	N1	r:01	023 Harmonica2	
+KORG	N1	r:01	027 Mellow Gtr	
+KORG	N1	r:01	029 MuteDstGtr	
+KORG	N1	r:01	031 Dist.Gtr.2	
+KORG	N1	r:01	034 FingerdBs2	
+KORG	N1	r:01	036 Fretless 2	
+KORG	N1	r:01	039 SynthBs101	
+KORG	N1	r:01	040 SynthBs201	
+KORG	N1	r:01	049 Strings 2	
+KORG	N1	r:01	050 Slow Str.2	
+KORG	N1	r:01	051 OB Strings	
+KORG	N1	r:01	057 Trumpet 2	
+KORG	N1	r:01	058 Trombone 2	
+KORG	N1	r:01	059 Tuba 2	
+KORG	N1	r:01	061 Fr.Horn 2	
+KORG	N1	r:01	063 Poly Brass	
+KORG	N1	r:01	064 Soft Brass	
+KORG	N1	r:01	081 Square	
+KORG	N1	r:01	082 Saw	
+KORG	N1	r:01	083 Vent Synth	
+KORG	N1	r:01	087 Big Fives	
+KORG	N1	r:01	088 Big & Raw	
+KORG	N1	r:01	089 Fantasia 2	
+KORG	N1	r:01	090 Thick Pad	
+KORG	N1	r:01	091 80sPolySyn	
+KORG	N1	r:01	092 Heaven	
+KORG	N1	r:01	094 Tine Pad	
+KORG	N1	r:01	096 Polar Pad	
+KORG	N1	r:01	097 Harmo Rain	
+KORG	N1	r:01	098 Ancestral	
+KORG	N1	r:01	099 Syn.Mallet	
+KORG	N1	r:01	100 Warm Atmos	
+KORG	N1	r:01	102 Goblinson	
+KORG	N1	r:01	103 Echo Bell	
+KORG	N1	r:01	104 StarTheme2	
+KORG	N1	r:01	105 Sitar 2	
+KORG	N1	r:01	106 MutedBonjo	typo in the manual, possibly MutedBanjo instead
+KORG	N1	r:01	107 Tsugaru	
+KORG	N1	r:01	112 Shanai 2	
+KORG	N1	r:01	118 Real Tom	
+KORG	N1	r:01	120 RevCymbal2	
+KORG	N1	r:01	121 CutNoise 1	
+KORG	N1	r:01	122 FlKeyClick	
+KORG	N1	r:01	123 Rain	
+KORG	N1	r:01	124 Dog	
+KORG	N1	r:01	125 Telephone2	
+KORG	N1	r:01	126 Car-Engine	
+KORG	N1	r:01	127 Laughing	
+KORG	N1	r:01	128 MachineGun	
+KORG	N1	r:02	003 ElGrPiano2	
+KORG	N1	r:02	031 Dazed Gtr.	
+KORG	N1	r:02	034 Jazz Bass	
+KORG	N1	r:02	036 Fretless 3	
+KORG	N1	r:02	040 Modular Bs	
+KORG	N1	r:02	081 HollowMini	
+KORG	N1	r:02	082 Pulse Saw	
+KORG	N1	r:02	083 PurePanLd.	
+KORG	N1	r:02	088 Fat&Perky	
+KORG	N1	r:02	090 Horn Pad	
+KORG	N1	r:02	094 Panner Pad	
+KORG	N1	r:02	097 AfricaWood	
+KORG	N1	r:02	098 Prologue	
+KORG	N1	r:02	099 SftCrystal	
+KORG	N1	r:02	100 Nylon Harp	
+KORG	N1	r:02	102 50s Sci-Fi	
+KORG	N1	r:02	103 Echo Pan 1	
+KORG	N1	r:02	105 Det.Sitar	
+KORG	N1	r:02	121 StringSlap	
+KORG	N1	r:02	123 Thunder	
+KORG	N1	r:02	124 Gallop	
+KORG	N1	r:02	125 Door-Creak	
+KORG	N1	r:02	126 Car-Stop	
+KORG	N1	r:02	127 Screaming	
+KORG	N1	r:02	128 Laser Gun	
+KORG	N1	r:03	036 Fretless 4	
+KORG	N1	r:03	040 Seq Bass	
+KORG	N1	r:03	081 Mellow FM	
+KORG	N1	r:03	082 Thick Saw	
+KORG	N1	r:03	090 Rotary Str	
+KORG	N1	r:03	099 RoundGlock	
+KORG	N1	r:03	100 Harpvox	
+KORG	N1	r:03	103 Echo Pan 2	
+KORG	N1	r:03	121 CutNoise 2	
+KORG	N1	r:03	123 Wind	
+KORG	N1	r:03	124 Bird 2	
+KORG	N1	r:03	125 Door-Slam	
+KORG	N1	r:03	126 Car-Pass	
+KORG	N1	r:03	127 Punch	
+KORG	N1	r:03	128 Explosion	
+KORG	N1	r:04	036 SynFretles	
+KORG	N1	r:04	081 Soft Solo	
+KORG	N1	r:04	082 Big Lead	
+KORG	N1	r:04	090 Soft Pad	
+KORG	N1	r:04	099 Loud Glock	
+KORG	N1	r:04	100 HollowRels	
+KORG	N1	r:04	103 Big Panner	
+KORG	N1	r:04	121 DstCutNoiz	
+KORG	N1	r:04	123 Stream	
+KORG	N1	r:04	124 Kitty	
+KORG	N1	r:04	125 Scratch 1	
+KORG	N1	r:04	126 Car-Crash	
+KORG	N1	r:04	127 Heart Beat	
+KORG	N1	r:05	036 Mr.Smooth	
+KORG	N1	r:05	081 Shmoog	
+KORG	N1	r:05	082 Velo Lead	
+KORG	N1	r:05	099 GlockChime	
+KORG	N1	r:05	100 Nylon+EP	
+KORG	N1	r:05	103 ResoPanner	
+KORG	N1	r:05	121 Bass Slide	
+KORG	N1	r:05	123 Bubble	
+KORG	N1	r:05	124 Growl	
+KORG	N1	r:05	125 WindChimes	
+KORG	N1	r:05	126 Siren	
+KORG	N1	r:05	127 Footsteps	
+KORG	N1	r:06	081 LM Square	
+KORG	N1	r:06	082 HeavySynth	
+KORG	N1	r:06	099 ClearBells	
+KORG	N1	r:06	100 AmbientPad	
+KORG	N1	r:06	103 WaterPiano	
+KORG	N1	r:06	121 PickScrape	
+KORG	N1	r:06	126 Train	
+KORG	N1	r:06	127 Applause 2	
+KORG	N1	r:07	082 LA Saw	
+KORG	N1	r:07	099 Xmas Bell	
+KORG	N1	r:07	125 Scratch 2	
+KORG	N1	r:07	126 Jetplane	
+KORG	N1	r:08	001 Piano 1w	
+KORG	N1	r:08	002 Piano 2w	
+KORG	N1	r:08	003 Piano 3w	
+KORG	N1	r:08	004 OldUpright	
+KORG	N1	r:08	005 Soft EP	
+KORG	N1	r:08	006 DetuneEP2	
+KORG	N1	r:08	007 CoupleHps.	
+KORG	N1	r:08	012 Vibe.w	
+KORG	N1	r:08	013 Marimba w	
+KORG	N1	r:08	015 ChurchBell	
+KORG	N1	r:08	016 Cimbalom	
+KORG	N1	r:08	017 DetuneOrg1	
+KORG	N1	r:08	018 DetuneOrg2	
+KORG	N1	r:08	019 RotaryOrg	
+KORG	N1	r:08	020 ChurchOrg2	
+KORG	N1	r:08	022 AccordionI	
+KORG	N1	r:08	025 Ukulele	
+KORG	N1	r:08	026 12-str.Gtr	
+KORG	N1	r:08	027 PedalSteel	
+KORG	N1	r:08	028 Chorus Gtr	
+KORG	N1	r:08	029 Funk Gtr.1	
+KORG	N1	r:08	031 FeedbackG1	
+KORG	N1	r:08	032 GtFeedback	
+KORG	N1	r:08	035 MutePickBs	
+KORG	N1	r:08	037 Reso Slap	
+KORG	N1	r:08	039 Acid Bass	
+KORG	N1	r:08	040 BeefFMBass	
+KORG	N1	r:08	041 SlowViolin	
+KORG	N1	r:08	045 SlowTrmStr	
+KORG	N1	r:08	049 Orchestra1	
+KORG	N1	r:08	050 Legato Str	
+KORG	N1	r:08	051 SynthStr.3	
+KORG	N1	r:08	053 St.Choir	
+KORG	N1	r:08	055 Syn.Voice	
+KORG	N1	r:08	056 Impact Hit	
+KORG	N1	r:08	057 FlugelHorn	
+KORG	N1	r:08	061 FrHornSolo	
+KORG	N1	r:08	062 Brass 2	
+KORG	N1	r:08	063 Syn.Brass3	
+KORG	N1	r:08	064 Syn.Brass4	
+KORG	N1	r:08	066 Hyper Alto	
+KORG	N1	r:08	067 BrethTenor	
+KORG	N1	r:08	072 BsClarinet	
+KORG	N1	r:08	076 Kawala	
+KORG	N1	r:08	081 Sine Wave	
+KORG	N1	r:08	082 DoctorSolo	
+KORG	N1	r:08	085 Dist.Lead	
+KORG	N1	r:08	096 Converge	
+KORG	N1	r:08	097 Clavi Pad	
+KORG	N1	r:08	098 Rave	
+KORG	N1	r:08	099 VibraBells	
+KORG	N1	r:08	105 Tambra	
+KORG	N1	r:08	106 Rabab	
+KORG	N1	r:08	108 TaishoKoto	
+KORG	N1	r:08	112 Pungi	
+KORG	N1	r:08	113 Bonang	
+KORG	N1	r:08	114 Atarigane	
+KORG	N1	r:08	116 Castanets	
+KORG	N1	r:08	117 Concert BD	
+KORG	N1	r:08	118 Melo.Tom 2	
+KORG	N1	r:08	119 Analog Tom	
+KORG	N1	r:08	120 Rev.Snare1	
+KORG	N1	r:08	126 Starship	
+KORG	N1	r:09	015 Carillon	
+KORG	N1	r:09	017 Organ 109	
+KORG	N1	r:09	026 Nylon+Stel	
+KORG	N1	r:09	031 FeedbackG2	
+KORG	N1	r:09	039 FastResoBs	
+KORG	N1	r:09	040 X WireBass	
+KORG	N1	r:09	045 SuspensStr	
+KORG	N1	r:09	049 Orchestra2	
+KORG	N1	r:09	050 Warm Str.	
+KORG	N1	r:09	053 MelloChoir	
+KORG	N1	r:09	056 Philly Hit	
+KORG	N1	r:09	063 QuackBrass	
+KORG	N1	r:09	096 Shwimmer	
+KORG	N1	r:09	099 Digi Bells	
+KORG	N1	r:09	113 Gender	
+KORG	N1	r:09	118 Rock Tom	
+KORG	N1	r:09	119 Elec Perc	
+KORG	N1	r:09	120 Rev.Snare2	
+KORG	N1	r:09	126 BurstNoise	
+KORG	N1	r:10	039 Tekno Bass	
+KORG	N1	r:10	049 TremOrch	
+KORG	N1	r:10	050 St.SlowStr	
+KORG	N1	r:10	056 Double Hit	
+KORG	N1	r:10	096 Celestial	
+KORG	N1	r:10	113 GamelaGong	
+KORG	N1	r:11	049 Choir Str.	
+KORG	N1	r:11	113 St.Gamelan	
+KORG	N1	r:16	001 Piano 1d	
+KORG	N1	r:16	005 FM+AI EP	
+KORG	N1	r:16	006 FM EP	
+KORG	N1	r:16	007 Harpsi.w	
+KORG	N1	r:16	013 Balaphone1	
+KORG	N1	r:16	017 60's Org.1	
+KORG	N1	r:16	019 RotaryOrgS	
+KORG	N1	r:16	020 ChurchOrg3	
+KORG	N1	r:16	025 NylonGtr.3	
+KORG	N1	r:16	026 Mandolin	
+KORG	N1	r:16	029 Funk Gtr.2	
+KORG	N1	r:16	031 PowerGtr.1	
+KORG	N1	r:16	032 AcGtHarmnx	
+KORG	N1	r:16	039 SlowResoBs	
+KORG	N1	r:16	040 RubberBass	
+KORG	N1	r:16	049 St.Strings	
+KORG	N1	r:16	056 Lo Fi Rave	
+KORG	N1	r:16	061 Horn Orch	
+KORG	N1	r:16	062 Brass Fall	
+KORG	N1	r:16	063 Octave Brs	
+KORG	N1	r:16	064 VeloBrass1	
+KORG	N1	r:16	082 WaspySynth	
+KORG	N1	r:16	099 ChoralBell	
+KORG	N1	r:16	105 Tamboura	
+KORG	N1	r:16	106 Gopichant	
+KORG	N1	r:16	108 Kanoon	
+KORG	N1	r:16	112 Hichiriki	
+KORG	N1	r:16	113 RamaCymbal	
+KORG	N1	r:16	120 Rev.Kick 1	
+KORG	N1	r:17	013 Balaphone2	
+KORG	N1	r:17	017 60's Org.2	
+KORG	N1	r:17	031 PowerGtr.2	
+KORG	N1	r:17	040 AnaSynBs.1	
+KORG	N1	r:17	064 VeloBrass2	
+KORG	N1	r:17	099 Air Bells	
+KORG	N1	r:17	120 Rev.ConBD	
+KORG	N1	r:18	017 60's Org.3	
+KORG	N1	r:18	031 5th Dist.	
+KORG	N1	r:18	040 AnaSynBs.2	
+KORG	N1	r:18	099 Bell Harp	
+KORG	N1	r:19	040 SmoothBass	
+KORG	N1	r:19	099 Gamelimba	
+KORG	N1	r:24	005 60's EP	
+KORG	N1	r:24	006 Hard FM EP	
+KORG	N1	r:24	007 Harpsi.o	
+KORG	N1	r:24	013 Log Drum	
+KORG	N1	r:24	017 Cheese Org	
+KORG	N1	r:24	019 RotaryOrgF	
+KORG	N1	r:24	020 OrganFlute	
+KORG	N1	r:24	025 VelHarmnix	
+KORG	N1	r:24	031 RockRythm2	
+KORG	N1	r:24	049 VeloString	
+KORG	N1	r:24	057 Bright Tp.	
+KORG	N1	r:24	106 Oud	
+KORG	N1	r:24	120 Rev.Tom 1	
+KORG	N1	r:25	005 Hard EP	
+KORG	N1	r:25	031 RockRythm1	
+KORG	N1	r:25	057 Warm Tp.	
+KORG	N1	r:25	120 Rev.Tom 2	
+KORG	N1	r:26	005 Mellow EP	
+KORG	N1	r:32	017 Organ 4	
+KORG	N1	r:32	018 Organ 5	
+KORG	N1	r:32	020 Trem.Flute	
+KORG	N1	r:32	025 NylonGtr.2	
+KORG	N1	r:32	026 SteelGtr.2	
+KORG	N1	r:32	053 ChoirAahs2	
+KORG	N1	r:33	017 EvnenBar	typo in the manual, possibly EvenBar instead
+KORG	N1	r:40	017 Organ Bass	
+KORG	N1	r:40	025 LequintGtr	
+KORG	N1	r:CM	001 Piano 1	
+KORG	N1	r:CM	002 AcouPiano1	
+KORG	N1	r:CM	003 AcouPiano2	
+KORG	N1	r:CM	004 DigiPiano	
+KORG	N1	r:CM	005 Elec.Piano	
+KORG	N1	r:CM	006 FunkyRoads	
+KORG	N1	r:CM	007 Whiry	typo in the manual, possibly Whirly instead
+KORG	N1	r:CM	008 HonkyTonk	
+KORG	N1	r:CM	009 Elec Org 1	
+KORG	N1	r:CM	010 Elec Org 2	
+KORG	N1	r:CM	011 Elec Org 3	
+KORG	N1	r:CM	012 Elec Org 4	
+KORG	N1	r:CM	013 Pipe Org 1	
+KORG	N1	r:CM	014 Pipe Org 2	
+KORG	N1	r:CM	015 Pipe Org 3	
+KORG	N1	r:CM	016 AccordionF	
+KORG	N1	r:CM	017 Harpsi 1	
+KORG	N1	r:CM	018 Harpsi 2	
+KORG	N1	r:CM	019 Harpsi 3	
+KORG	N1	r:CM	020 Clav.1	
+KORG	N1	r:CM	021 Clav.2	
+KORG	N1	r:CM	022 Clav.3	
+KORG	N1	r:CM	023 Celesta	
+KORG	N1	r:CM	024 Celesta 2	
+KORG	N1	r:CM	025 Syn.Brass5	
+KORG	N1	r:CM	026 Syn.Brass6	
+KORG	N1	r:CM	027 Syn.Brass7	
+KORG	N1	r:CM	028 Syn.Brass8	
+KORG	N1	r:CM	029 SynthBass4	
+KORG	N1	r:CM	030 SynthBass5	
+KORG	N1	r:CM	031 SynthBass6	
+KORG	N1	r:CM	032 SynthBass7	
+KORG	N1	r:CM	033 Fantasy	
+KORG	N1	r:CM	034 Harmo Pan	
+KORG	N1	r:CM	035 Chorale	
+KORG	N1	r:CM	036 Glasses	
+KORG	N1	r:CM	037 Soundtrack	
+KORG	N1	r:CM	038 Atmosphere	
+KORG	N1	r:CM	039 Warm Bell	
+KORG	N1	r:CM	040 Funny Vox	
+KORG	N1	r:CM	041 Echo Bell	
+KORG	N1	r:CM	042 Ice Rain	
+KORG	N1	r:CM	043 Syn.Oboe	
+KORG	N1	r:CM	044 Echo Pan	
+KORG	N1	r:CM	045 DoctorSolo	
+KORG	N1	r:CM	046 SchoolDaze	
+KORG	N1	r:CM	047 Bellsinger	
+KORG	N1	r:CM	048 SquareWave	
+KORG	N1	r:CM	049 Str Sect 1	
+KORG	N1	r:CM	050 Str Sect 2	
+KORG	N1	r:CM	051 Str Sect 3	
+KORG	N1	r:CM	052 Pizzicato	
+KORG	N1	r:CM	053 Violin 1	
+KORG	N1	r:CM	054 Violin 2	
+KORG	N1	r:CM	055 Cello 1	
+KORG	N1	r:CM	056 Cello 2	
+KORG	N1	r:CM	057 ContraBs.2	
+KORG	N1	r:CM	058 Harp 2	
+KORG	N1	r:CM	059 Harp	
+KORG	N1	r:CM	060 Guitar 1	
+KORG	N1	r:CM	061 Guitar 2	
+KORG	N1	r:CM	062 Nyln+Steel	
+KORG	N1	r:CM	063 Elec Gtr	
+KORG	N1	r:CM	064 Sitar 3	
+KORG	N1	r:CM	065 AcouBass 1	
+KORG	N1	r:CM	066 AcouBass 2	
+KORG	N1	r:CM	067 ElecBass 1	
+KORG	N1	r:CM	068 ElecBass 2	
+KORG	N1	r:CM	069 SlapBass 3	
+KORG	N1	r:CM	070 SlapBass 4	
+KORG	N1	r:CM	071 Fretless 1	
+KORG	N1	r:CM	072 Fretless 1	typo in the manual, possibly Fretless 2 instead
+KORG	N1	r:CM	073 Flute 1	
+KORG	N1	r:CM	074 Flute 2	
+KORG	N1	r:CM	075 Piccolo 1	
+KORG	N1	r:CM	076 Piccolo 2	
+KORG	N1	r:CM	077 Recorder	
+KORG	N1	r:CM	078 PanFlute 1	
+KORG	N1	r:CM	079 Tenor Sax	
+KORG	N1	r:CM	080 Bari.Sax	
+KORG	N1	r:CM	081 Bari.Sax	
+KORG	N1	r:CM	082 SopranoSax	
+KORG	N1	r:CM	083 Clarinet 1	
+KORG	N1	r:CM	084 Clarinet 2	
+KORG	N1	r:CM	085 Oboe	
+KORG	N1	r:CM	086 EnglishHrn	
+KORG	N1	r:CM	087 Bassoon	
+KORG	N1	r:CM	088 Harmonica	
+KORG	N1	r:CM	089 Trumpet 3	
+KORG	N1	r:CM	090 Trumpet 4	
+KORG	N1	r:CM	091 Trombone 3	
+KORG	N1	r:CM	092 Trombone 4	
+KORG	N1	r:CM	093 Fr.Horn 3	
+KORG	N1	r:CM	094 Fr.Horn 4	
+KORG	N1	r:CM	095 Tuba 1	
+KORG	N1	r:CM	096 Brs Sect 1	
+KORG	N1	r:CM	097 Brs Sect 2	
+KORG	N1	r:CM	098 Vibe 1	
+KORG	N1	r:CM	099 Vibe 2	
+KORG	N1	r:CM	100 SynMallet2	
+KORG	N1	r:CM	101 Wind Bell	
+KORG	N1	r:CM	102 Glocken	
+KORG	N1	r:CM	103 Tubular	
+KORG	N1	r:CM	104 Xylophone	
+KORG	N1	r:CM	105 Marimba	
+KORG	N1	r:CM	106 Koto	
+KORG	N1	r:CM	107 Sho	
+KORG	N1	r:CM	108 Shakuhachi	
+KORG	N1	r:CM	109 Whistle	
+KORG	N1	r:CM	110 Whistle	
+KORG	N1	r:CM	111 BottleBlow	
+KORG	N1	r:CM	112 Arabesque	
+KORG	N1	r:CM	113 Timpani	
+KORG	N1	r:CM	114 Melo.Tom 1	
+KORG	N1	r:CM	115 Deep Snare	
+KORG	N1	r:CM	116 GiantDrums	
+KORG	N1	r:CM	117 Synth Drum	
+KORG	N1	r:CM	118 Taiko	
+KORG	N1	r:CM	119 Taiko Rim	
+KORG	N1	r:CM	120 Cymbal	
+KORG	N1	r:CM	121 Castanets	
+KORG	N1	r:CM	122 Triangle	
+KORG	N1	r:CM	123 Orch.Hit 1	
+KORG	N1	r:CM	124 Telephone1	
+KORG	N1	r:CM	125 Brid Tweet	typo in the manual, possibly Bird Tweet instead
+KORG	N1	r:CM	126 MalletLoop	
+KORG	N1	r:CM	127 FlyingToys	
+KORG	N1	r:CM	128 Festival!	
+KORG	N1	y:01	001 Piano 1w	
+KORG	N1	y:01	002 Piano 2w	
+KORG	N1	y:01	003 Piano 3w	
+KORG	N1	y:01	004 OldUpright	
+KORG	N1	y:01	005 E.Piano 1w	
+KORG	N1	y:01	006 E.Piano 2w	
+KORG	N1	y:01	007 Harpsi.w	
+KORG	N1	y:01	008 Clav. w	
+KORG	N1	y:01	012 Vibe.w	
+KORG	N1	y:01	013 Marimba w	
+KORG	N1	y:03	049 St.Strings	
+KORG	N1	y:03	050 St.SlowStr	
+KORG	N1	y:03	053 St.Choir	
+KORG	N1	y:06	040 MelloSynBs	
+KORG	N1	y:06	061 FrHornSolo	
+KORG	N1	y:06	081 Square	
+KORG	N1	y:06	082 Saw	
+KORG	N1	y:08	041 SlowViolin	
+KORG	N1	y:08	045 SlowTrmStr	
+KORG	N1	y:08	049 Strings 2	
+KORG	N1	y:08	050 Legato Str	
+KORG	N1	y:08	081 LM Square	
+KORG	N1	y:08	082 Thick Saw	
+KORG	N1	y:08	103 Echo Pan 2	
+KORG	N1	y:12	031 DstRthmGtr	
+KORG	N1	y:12	040 Seq Bass	
+KORG	N1	y:12	063 QuackBrass	
+KORG	N1	y:12	099 SynDrComp	
+KORG	N1	y:14	062 SfrzndBrs	
+KORG	N1	y:14	099 Popcorn	
+KORG	N1	y:14	103 Echo Pan 1	
+KORG	N1	y:16	025 NylonGtr.2	
+KORG	N1	y:16	026 SteelGtr.2	
+KORG	N1	y:16	053 ChoirAahs2	
+KORG	N1	y:16	057 Trumpet 2	
+KORG	N1	y:16	059 Tuba 2	
+KORG	N1	y:16	088 Big & Raw	
+KORG	N1	y:16	090 Thick Pad	
+KORG	N1	y:17	057 Bright Tp.	
+KORG	N1	y:17	090 Soft Pad	
+KORG	N1	y:18	001 Piano 1d	
+KORG	N1	y:18	005 Mellow EP	
+KORG	N1	y:18	027 Mellow Gtr	
+KORG	N1	y:18	034 FingerDark	
+KORG	N1	y:18	039 SynthBs101	
+KORG	N1	y:18	040 SynthBs201	
+KORG	N1	y:18	058 Trombone 2	
+KORG	N1	y:18	064 Soft Brass	
+KORG	N1	y:18	081 HollowMini	
+KORG	N1	y:18	082 LA Saw	
+KORG	N1	y:18	090 Sine Pad	
+KORG	N1	y:18	099 Tiny Bell	
+KORG	N1	y:18	100 Warm Atmos	
+KORG	N1	y:19	040 AnaSynBs.1	
+KORG	N1	y:19	081 Shmoog	
+KORG	N1	y:19	082 Digi.Saw	
+KORG	N1	y:19	100 HollowRels	
+KORG	N1	y:20	039 FastResoBs	
+KORG	N1	y:20	063 RezoSynBrs	
+KORG	N1	y:20	082 Big Lead	
+KORG	N1	y:20	096 Shwimmer	
+KORG	N1	y:24	018 Organ 201	
+KORG	N1	y:24	031 Dist.Gtr.2	
+KORG	N1	y:24	039 Acid Bass	
+KORG	N1	y:24	049 ArcoStr	
+KORG	N1	y:24	063 Poly Brass	
+KORG	N1	y:24	082 HeavySynth	
+KORG	N1	y:24	086 Synth.Aahs	
+KORG	N1	y:25	007 Harpsi.o	
+KORG	N1	y:25	025 NylonGtr.3	
+KORG	N1	y:25	082 WaspySynth	
+KORG	N1	y:27	008 Clav.Wah	
+KORG	N1	y:27	034 Flanger Bs	
+KORG	N1	y:27	037 Reso Slap	
+KORG	N1	y:27	051 Reso Str.	
+KORG	N1	y:27	063 Syn.Brass3	
+KORG	N1	y:27	096 Converge	
+KORG	N1	y:27	098 Prologue	
+KORG	N1	y:28	035 MutePickBs	
+KORG	N1	y:28	106 MutedBonjo	typo in the manual, possibly MutedBanjo instead
+KORG	N1	y:32	003 DetElGrPno	
+KORG	N1	y:32	005 Soft EP	
+KORG	N1	y:32	006 Detune EP2	
+KORG	N1	y:32	017 DetuneOrg1	
+KORG	N1	y:32	018 DetuneOrg2	
+KORG	N1	y:32	020 ChurchOrg3	
+KORG	N1	y:32	022 AccordionI	
+KORG	N1	y:32	023 Harmonica2	
+KORG	N1	y:32	027 JazzAmp	
+KORG	N1	y:32	028 Chorus Gtr	
+KORG	N1	y:32	036 Fretless 2	
+KORG	N1	y:32	037 PunchThum	
+KORG	N1	y:32	040 SmoothBass	
+KORG	N1	y:32	053 MelloChoir	
+KORG	N1	y:32	057 Warm Tp.	
+KORG	N1	y:32	061 Fr.Horn 2	
+KORG	N1	y:32	063 Jump Brass	
+KORG	N1	y:32	105 Det.Sitar	
+KORG	N1	y:33	006 Hard FM EP	
+KORG	N1	y:33	017 60's Org.1	
+KORG	N1	y:33	018 Lite Organ	
+KORG	N1	y:33	036 Fretless 3	
+KORG	N1	y:34	006 FM Legend	
+KORG	N1	y:34	017 60's Org.2	
+KORG	N1	y:34	036 Fretless 4	
+KORG	N1	y:35	007 CoupleHps.	
+KORG	N1	y:35	016 Santur 2	
+KORG	N1	y:35	017 Organ 101	
+KORG	N1	y:35	020 ChurchOrg2	
+KORG	N1	y:35	026 12-str.Gtr	
+KORG	N1	y:35	031 Dazed Gtr.	
+KORG	N1	y:35	039 Clav Bass	
+KORG	N1	y:35	049 60sStrings	
+KORG	N1	y:35	051 SynthStr.3	
+KORG	N1	y:35	056 Orch.Hit 2	
+KORG	N1	y:35	062 Tp&Tb Sec.	
+KORG	N1	y:35	087 Big Fives	
+KORG	N1	y:35	099 RoundGlock	
+KORG	N1	y:35	105 Sitar 2	
+KORG	N1	y:36	017 Organ 4	
+KORG	N1	y:36	031 PowerGtr.2	
+KORG	N1	y:37	017 60's Org.3	
+KORG	N1	y:37	018 Organ 5	
+KORG	N1	y:37	031 PowerGtr.1	
+KORG	N1	y:37	061 Horn Orch	
+KORG	N1	y:38	017 EvnenBar	typo in the manual, possibly EvenBar instead
+KORG	N1	y:38	031 5th Dist.	
+KORG	N1	y:39	062 Brass Fall	
+KORG	N1	y:40	001 Piano Str.	
+KORG	N1	y:40	003 ElGrPiano1	
+KORG	N1	y:40	005 Hard EP	
+KORG	N1	y:40	006 FM Phase	
+KORG	N1	y:40	017 Organ 6	
+KORG	N1	y:40	020 NotreDam	
+KORG	N1	y:40	021 Puff Org.	
+KORG	N1	y:40	026 Nylon+Stel	
+KORG	N1	y:40	029 Funk Gtr.1	
+KORG	N1	y:40	031 FeedbackG1	
+KORG	N1	y:40	033 JazzRhythm	
+KORG	N1	y:40	034 Bs&DstEGtr	
+KORG	N1	y:40	039 Tekno Bass	
+KORG	N1	y:40	040 Modular Bs	
+KORG	N1	y:40	045 SuspensStr	
+KORG	N1	y:40	047 YangChin	
+KORG	N1	y:40	049 Orchestra1	
+KORG	N1	y:40	050 Warm Str.	
+KORG	N1	y:40	053 Choir Str.	
+KORG	N1	y:40	055 Syn.Voice	
+KORG	N1	y:40	062 Brass 2	
+KORG	N1	y:40	064 Syn.Brass4	
+KORG	N1	y:40	066 Sax Sect.	
+KORG	N1	y:40	067 BrethTenor	
+KORG	N1	y:40	082 Pulse Saw	
+KORG	N1	y:40	099 GlockChime	
+KORG	N1	y:40	100 Nylon+EP	
+KORG	N1	y:41	001 Dream	
+KORG	N1	y:41	003 ElGrPiano2	
+KORG	N1	y:41	006 FM+Analog	
+KORG	N1	y:41	026 Steel&Body	
+KORG	N1	y:41	029 MuteStlGtr	
+KORG	N1	y:41	031 FeedbackG2	
+KORG	N1	y:41	040 BeefFMBass	
+KORG	N1	y:41	049 Orchestra2	
+KORG	N1	y:41	050 Kingdom	
+KORG	N1	y:41	055 Choral	
+KORG	N1	y:41	062 HiBrass	
+KORG	N1	y:41	064 ChoirBrass	
+KORG	N1	y:41	067 Soft Tenor	
+KORG	N1	y:41	082 DoctorSolo	
+KORG	N1	y:41	099 ClearBells	
+KORG	N1	y:42	006 FM Koto EP	
+KORG	N1	y:42	049 TremOrch	
+KORG	N1	y:42	062 Mellow Brs	
+KORG	N1	y:42	099 ChoralBell	
+KORG	N1	y:43	025 VelHarmnix	
+KORG	N1	y:43	029 Funk Gtr.2	
+KORG	N1	y:43	030 Gtr.Pinch	
+KORG	N1	y:43	031 RockRythm1	
+KORG	N1	y:43	034 FingerSlap	
+KORG	N1	y:43	038 Velo Slap	
+KORG	N1	y:43	066 Hyper Alto	
+KORG	N1	y:45	005 FM+AI EP	
+KORG	N1	y:45	006 FM EP	
+KORG	N1	y:45	012 Hard Vibe	
+KORG	N1	y:45	029 Jazz Man	
+KORG	N1	y:45	031 RockRythm2	
+KORG	N1	y:45	033 Uprght Bs.	
+KORG	N1	y:45	034 FingerdBs2	
+KORG	N1	y:45	049 VeloString	
+KORG	N1	y:45	063 AnaVeloBrs	
+KORG	N1	y:45	064 VeloBrass2	
+KORG	N1	y:45	082 Velo Lead	
+KORG	N1	y:45	097 Clavi Pad	
+KORG	N1	y:64	005 60's EP	
+KORG	N1	y:64	008 Pulse Clav	
+KORG	N1	y:64	011 Orgel	
+KORG	N1	y:64	013 SineMarimb	
+KORG	N1	y:64	017 Organ Bass	
+KORG	N1	y:64	019 RotaryOrg	
+KORG	N1	y:64	020 OrganFlute	
+KORG	N1	y:64	024 Bandneon2	
+KORG	N1	y:64	028 CleanGtr.2	
+KORG	N1	y:64	032 AcGtHarmnx	
+KORG	N1	y:64	034 Jazz Bass	
+KORG	N1	y:64	039 Oscar	
+KORG	N1	y:64	040 X WireBass	
+KORG	N1	y:64	050 Slow Str.2	
+KORG	N1	y:64	051 OB Strings	
+KORG	N1	y:64	053 StringAahs	
+KORG	N1	y:64	054 Vocie Doo	
+KORG	N1	y:64	055 AnaVoice	
+KORG	N1	y:64	056 Impact Hit	
+KORG	N1	y:64	060 Muted Tp.2	
+KORG	N1	y:64	063 Analog Brs	
+KORG	N1	y:64	064 VeloBrass1	
+KORG	N1	y:64	067 TenorSax 2	
+KORG	N1	y:64	076 PanFlute 2	
+KORG	N1	y:64	081 Mellow FM	
+KORG	N1	y:64	083 Vent Synth	
+KORG	N1	y:64	084 Rubby	
+KORG	N1	y:64	085 Dist.Lead	
+KORG	N1	y:64	086 Vox Lead	
+KORG	N1	y:64	088 Fat&Perky	
+KORG	N1	y:64	089 Fantasia 2	
+KORG	N1	y:64	090 Horn Pad	
+KORG	N1	y:64	091 80sPolySyn	
+KORG	N1	y:64	092 Heaven	
+KORG	N1	y:64	093 Glacier	
+KORG	N1	y:64	094 Tine Pad	
+KORG	N1	y:64	096 Polar Pad	
+KORG	N1	y:64	097 Harmo Rain	
+KORG	N1	y:64	098 Ancestral	
+KORG	N1	y:64	099 Syn.Mallet	
+KORG	N1	y:64	100 Nylon Harp	
+KORG	N1	y:64	101 Fanta Bell	
+KORG	N1	y:64	102 Goblinson	
+KORG	N1	y:64	103 Echo Bell	
+KORG	N1	y:64	104 StarTheme2	
+KORG	N1	y:64	109 BigKalimba	
+KORG	N1	y:64	112 Shanai 2	
+KORG	N1	y:64	118 Melo.Tom 2	
+KORG	N1	y:64	119 Analog Tom	
+KORG	N1	y:64	120 RevCymbal2	
+KORG	N1	y:65	008 PierceClav	
+KORG	N1	y:65	017 Organ 109	
+KORG	N1	y:65	019 RotaryOrgS	
+KORG	N1	y:65	020 Trem.Flute	
+KORG	N1	y:65	032 GtFeedback	
+KORG	N1	y:65	034 ModAlem	
+KORG	N1	y:65	039 SqrBass	
+KORG	N1	y:65	050 Slow Str.3	
+KORG	N1	y:65	051 SS Str.	
+KORG	N1	y:65	053 Male Aahs	
+KORG	N1	y:65	056 Philly Hit	
+KORG	N1	y:65	081 Soft Solo	
+KORG	N1	y:65	083 PurePanLd.	
+KORG	N1	y:65	085 Wire Lead	
+KORG	N1	y:65	088 SoftWurl	
+KORG	N1	y:65	090 Rotary Str	
+KORG	N1	y:65	091 Click Pad	
+KORG	N1	y:65	092 Lite Pad	
+KORG	N1	y:65	093 Glass Pad	
+KORG	N1	y:65	094 Panner Pad	
+KORG	N1	y:65	096 Sweepy	
+KORG	N1	y:65	097 AfricaWood	
+KORG	N1	y:65	098 Rave	
+KORG	N1	y:65	099 SftCrystal	
+KORG	N1	y:65	100 Harpvox	
+KORG	N1	y:65	102 50s Sci-Fi	
+KORG	N1	y:65	103 Big Panner	
+KORG	N1	y:65	104 Odyssey	
+KORG	N1	y:65	118 Real Tom	
+KORG	N1	y:65	119 Elec Perc	
+KORG	N1	y:66	017 Cheese Org	
+KORG	N1	y:66	019 RotaryOrgF	
+KORG	N1	y:66	032 GtHarmonx2	
+KORG	N1	y:66	039 RubberBass	
+KORG	N1	y:66	056 Double Hit	
+KORG	N1	y:66	081 Sine Wave	
+KORG	N1	y:66	091 Analog Pad	
+KORG	N1	y:66	092 Itopia	
+KORG	N1	y:66	096 Celestial	
+KORG	N1	y:66	097 Caribean	
+KORG	N1	y:66	099 Loud Glock	
+KORG	N1	y:66	100 AmbientPad	
+KORG	N1	y:66	102 Ring Pad	
+KORG	N1	y:66	103 WaterPiano	
+KORG	N1	y:66	118 Rock Tom	
+KORG	N1	y:67	017 Organ 7	
+KORG	N1	y:67	056 BrassStab	
+KORG	N1	y:67	091 Square Pad	
+KORG	N1	y:67	092 Cycle Pad	
+KORG	N1	y:67	099 Xmas Bell	
+KORG	N1	y:67	100 Planet	
+KORG	N1	y:67	102 Ritual	
+KORG	N1	y:67	103 Creation	
+KORG	N1	y:68	099 VibraBells	
+KORG	N1	y:68	102 ToHeaven	
+KORG	N1	y:68	103 Stardust	
+KORG	N1	y:69	099 Digi Bells	
+KORG	N1	y:69	102 Milky Way	
+KORG	N1	y:69	103 ResoPanner	
+KORG	N1	y:70	099 Air Bells	
+KORG	N1	y:70	102 Night	
+KORG	N1	y:71	099 Bell Harp	
+KORG	N1	y:71	102 Glisten	
+KORG	N1	y:72	099 Gamelimba	
+KORG	N1	y:72	102 Puffy	
+KORG	N1	y:96	013 Balaphone1	
+KORG	N1	y:96	015 ChurchBell	
+KORG	N1	y:96	016 Cimbalom	
+KORG	N1	y:96	025 Ukulele	
+KORG	N1	y:96	026 Mandolin	
+KORG	N1	y:96	027 PedalSteel	
+KORG	N1	y:96	029 MuteDstGtr	
+KORG	N1	y:96	036 SynFretles	
+KORG	N1	y:96	039 Hammer	
+KORG	N1	y:96	054 Voice Hmn	
+KORG	N1	y:96	057 FlugelHorn	
+KORG	N1	y:96	072 BsClarinet	
+KORG	N1	y:96	076 Kawala	
+KORG	N1	y:96	082 Seq.Analog	
+KORG	N1	y:96	101 Smokey	
+KORG	N1	y:96	102 Bell Choir	
+KORG	N1	y:96	105 Tambra	
+KORG	N1	y:96	106 Gopichant	
+KORG	N1	y:96	106 Rabab	
+KORG	N1	y:96	107 Tsugaru	
+KORG	N1	y:96	108 TaishoKoto	
+KORG	N1	y:96	112 Pungi	
+KORG	N1	y:96	113 Bonang	
+KORG	N1	y:96	114 Atarigane	
+KORG	N1	y:96	115 Tablas	
+KORG	N1	y:96	116 Castanets	
+KORG	N1	y:96	117 Concert BD	
+KORG	N1	y:96	120 Rev.Snare1	
+KORG	N1	y:97	013 Balaphone2	
+KORG	N1	y:97	015 Carillon	
+KORG	N1	y:97	016 Santur 3	
+KORG	N1	y:97	036 Mr.Smooth	
+KORG	N1	y:97	105 Tamboura	
+KORG	N1	y:97	108 Kanoon	
+KORG	N1	y:97	112 Hichiriki	
+KORG	N1	y:97	113 Gender	
+KORG	N1	y:97	115 Glass Perc	
+KORG	N1	y:97	120 Rev.Snare2	
+KORG	N1	y:98	013 Log Drum	
+KORG	N1	y:98	106 Oud	
+KORG	N1	y:98	113 GamelaGong	
+KORG	N1	y:98	115 Thai Bell	
+KORG	N1	y:98	120 Rev.Kick 1	
+KORG	N1	y:99	113 St.Gamelan	
+KORG	N1	y:99	120 Rev.ConBD	
+KORG	N1	y:100	113 RamaCymbal	
+KORG	N1	y:100	120 Rev.Tom 1	
+KORG	N1	y:101	113 Asian Bell	
+KORG	N1	y:101	120 Rev.Tom 2	
+KORG	N1	ySFX	001 CutNoise 1	
+KORG	N1	ySFX	002 CutNoise 2	
+KORG	N1	ySFX	003 DstCutNoiz	
+KORG	N1	ySFX	004 StringSlap	
+KORG	N1	ySFX	005 Bass Slide	
+KORG	N1	ySFX	006 PickScrape	
+KORG	N1	ySFX	017 FlKeyClick	
+KORG	N1	ySFX	033 Rain	
+KORG	N1	ySFX	034 Thunder	
+KORG	N1	ySFX	035 Wind	
+KORG	N1	ySFX	036 Stream	
+KORG	N1	ySFX	037 Bubble	
+KORG	N1	ySFX	038 Feed	
+KORG	N1	ySFX	049 Dog	
+KORG	N1	ySFX	050 Gallop	
+KORG	N1	ySFX	051 Bird 2	
+KORG	N1	ySFX	052 Kitty	
+KORG	N1	ySFX	053 Growl	
+KORG	N1	ySFX	054 Haunted	
+KORG	N1	ySFX	055 Ghost	
+KORG	N1	ySFX	056 Maou	
+KORG	N1	ySFX	065 Telephone1	
+KORG	N1	ySFX	066 Door-Creak	
+KORG	N1	ySFX	067 Door-Slam	
+KORG	N1	ySFX	068 Scratch 1	
+KORG	N1	ySFX	069 Scratch 2	
+KORG	N1	ySFX	070 WindChimes	
+KORG	N1	ySFX	071 Telephone2	
+KORG	N1	ySFX	081 Car-Engine	
+KORG	N1	ySFX	082 Car-Stop	
+KORG	N1	ySFX	083 Car-Pass	
+KORG	N1	ySFX	084 Car-Crash	
+KORG	N1	ySFX	085 Siren	
+KORG	N1	ySFX	086 Train	
+KORG	N1	ySFX	087 Jetplane	
+KORG	N1	ySFX	088 Starship	
+KORG	N1	ySFX	089 BurstNoise	
+KORG	N1	ySFX	090 Coaster	
+KORG	N1	ySFX	091 Submarine	
+KORG	N1	ySFX	097 Laughing	
+KORG	N1	ySFX	098 Screaming	
+KORG	N1	ySFX	099 Punch	
+KORG	N1	ySFX	100 Heart Beat	
+KORG	N1	ySFX	101 FootSteps	
+KORG	N1	ySFX	102 Applause 2	
+KORG	N1	ySFX	113 MachineGun	
+KORG	N1	ySFX	114 Lasergun	
+KORG	N1	ySFX	115 Explosion	
+KORG	N1	ySFX	116 Firework	
+KORG	N1	GM-b	001 Piano	
+KORG	N1	GM-b	002 BritePiano	
+KORG	N1	GM-b	003 HammerPno	
+KORG	N1	GM-b	004 HonkeyTonk	
+KORG	N1	GM-b	005 NewTines	
+KORG	N1	GM-b	006 Digi Piano	
+KORG	N1	GM-b	007 Harpsicord	
+KORG	N1	GM-b	008 Clav	
+KORG	N1	GM-b	009 Celesta	
+KORG	N1	GM-b	010 Glocken	
+KORG	N1	GM-b	011 Music Box	
+KORG	N1	GM-b	012 Vibes	
+KORG	N1	GM-b	013 Marimba	
+KORG	N1	GM-b	014 Xylophon	
+KORG	N1	GM-b	015 Tubular	
+KORG	N1	GM-b	016 Santur	
+KORG	N1	GM-b	017 Full Organ	
+KORG	N1	GM-b	018 Perc Organ	
+KORG	N1	GM-b	019 BX-3 Organ	
+KORG	N1	GM-b	020 ChurchPipe	
+KORG	N1	GM-b	021 Positive	
+KORG	N1	GM-b	022 Musette	
+KORG	N1	GM-b	023 Harmonica	
+KORG	N1	GM-b	024 Tango	
+KORG	N1	GM-b	025 ClassicGtr	
+KORG	N1	GM-b	026 A.Guitar	
+KORG	N1	GM-b	027 JazzGuitar	
+KORG	N1	GM-b	028 CleanGtr	
+KORG	N1	GM-b	029 MuteGuitar	
+KORG	N1	GM-b	030 Over Drive	
+KORG	N1	GM-b	031 DistGuitar	
+KORG	N1	GM-b	032 RockMonics	
+KORG	N1	GM-b	033 Jazz Bass	
+KORG	N1	GM-b	034 Deep Bass	
+KORG	N1	GM-b	035 Pick Bass	
+KORG	N1	GM-b	036 Fretless	
+KORG	N1	GM-b	037 SlapBass1	
+KORG	N1	GM-b	038 SlapBass2	
+KORG	N1	GM-b	039 SynthBass1	
+KORG	N1	GM-b	040 SynthBass2	
+KORG	N1	GM-b	041 Violin	
+KORG	N1	GM-b	042 Viola	
+KORG	N1	GM-b	043 Cello	
+KORG	N1	GM-b	044 ContraBass	
+KORG	N1	GM-b	045 TremoloStr	
+KORG	N1	GM-b	046 Pizzicato	
+KORG	N1	GM-b	047 Harp	
+KORG	N1	GM-b	048 Timpani	
+KORG	N1	GM-b	049 Marcato	
+KORG	N1	GM-b	050 SlowString	
+KORG	N1	GM-b	051 Analog Pad	
+KORG	N1	GM-b	052 String Pad	
+KORG	N1	GM-b	053 Choir	
+KORG	N1	GM-b	054 Doo Voice	
+KORG	N1	GM-b	055 Voices	
+KORG	N1	GM-b	056 Orch Hit	
+KORG	N1	GM-b	057 Trumpet	
+KORG	N1	GM-b	058 Trombone	
+KORG	N1	GM-b	059 Tuba	
+KORG	N1	GM-b	060 Muted Trpt	
+KORG	N1	GM-b	061 FrenchHorn	
+KORG	N1	GM-b	062 Brass	
+KORG	N1	GM-b	063 SynBrass1	
+KORG	N1	GM-b	064 SynBrass2	
+KORG	N1	GM-b	065 Soprano Sax	
+KORG	N1	GM-b	066 Alto Sax	
+KORG	N1	GM-b	067 Tenor Sax	
+KORG	N1	GM-b	068 Bari Sax	
+KORG	N1	GM-b	069 Sweet Oboe	
+KORG	N1	GM-b	070 EnglishHrn	
+KORG	N1	GM-b	071 BasoonOboe	
+KORG	N1	GM-b	072 Clarinet	
+KORG	N1	GM-b	073 Piccolo	
+KORG	N1	GM-b	074 Flute	
+KORG	N1	GM-b	075 Recorder	
+KORG	N1	GM-b	076 Pan Flute	
+KORG	N1	GM-b	077 Bottle	
+KORG	N1	GM-b	078 Shakuhachi	
+KORG	N1	GM-b	079 Whistle	
+KORG	N1	GM-b	080 Ocarina	
+KORG	N1	GM-b	081 SquareWave	
+KORG	N1	GM-b	082 Saw Wave	
+KORG	N1	GM-b	083 SynCaliope	
+KORG	N1	GM-b	084 Syn Chiff	
+KORG	N1	GM-b	085 Charang	
+KORG	N1	GM-b	086 AirChorus	
+KORG	N1	GM-b	087 Rezzo4ths	
+KORG	N1	GM-b	088 Bass&Lead	
+KORG	N1	GM-b	089 Fantasia	
+KORG	N1	GM-b	090 Warm Pad	
+KORG	N1	GM-b	091 Poly Pad	
+KORG	N1	GM-b	092 Ghost Pad	
+KORG	N1	GM-b	093 BowedGlass	
+KORG	N1	GM-b	094 Metal Pad	
+KORG	N1	GM-b	095 Halo Pad	
+KORG	N1	GM-b	096 Sweep	
+KORG	N1	GM-b	097 Ice Rain	
+KORG	N1	GM-b	098 SoundTrack	
+KORG	N1	GM-b	099 Crystal	
+KORG	N1	GM-b	100 Atmosphere	
+KORG	N1	GM-b	101 Brightness	
+KORG	N1	GM-b	102 Goblin	
+KORG	N1	GM-b	103 Echo Drop	
+KORG	N1	GM-b	104 Star Theme	
+KORG	N1	GM-b	105 Sitar	
+KORG	N1	GM-b	106 Banjo	
+KORG	N1	GM-b	107 Shamisen	
+KORG	N1	GM-b	108 Koto	
+KORG	N1	GM-b	109 Kalimba	
+KORG	N1	GM-b	110 Scotland	
+KORG	N1	GM-b	111 Fiddle	
+KORG	N1	GM-b	112 Shanai	
+KORG	N1	GM-b	113 Metal Bell	
+KORG	N1	GM-b	114 Agogo	
+KORG	N1	GM-b	115 SteelDrums	
+KORG	N1	GM-b	116 Woodblock	
+KORG	N1	GM-b	117 Taiko	
+KORG	N1	GM-b	118 Tom	
+KORG	N1	GM-b	119 Synth Tom	
+KORG	N1	GM-b	120 RevCymbal	
+KORG	N1	GM-b	121 Fret Noise	
+KORG	N1	GM-b	122 NoiseChiff	
+KORG	N1	GM-b	123 Seashore	
+KORG	N1	GM-b	124 Birds	
+KORG	N1	GM-b	125 Telephone	
+KORG	N1	GM-b	126 Helicopter	
+KORG	N1	GM-b	127 Stadium!!	
+KORG	N1	GM-b	128 GunShot	
+KORG	N1	rDrm	001 STANDARD	
+KORG	N1	rDrm	002 STANDARD	
+KORG	N1	rDrm	009 ROOM	
+KORG	N1	rDrm	017 POWER	
+KORG	N1	rDrm	025 ELECTRONIC	
+KORG	N1	rDrm	026 ANALOG	
+KORG	N1	rDrm	027 DANCE	
+KORG	N1	rDrm	033 JAZZ	
+KORG	N1	rDrm	041 BRUSH	
+KORG	N1	rDrm	049 ORCHESTRA	
+KORG	N1	rDrm	050 ETHNIC	
+KORG	N1	rDrm	051 KICK&SNARE	
+KORG	N1	rDrm	057 SFX	
+KORG	N1	rDrm	128 C/M	
+KORG	N1	yDr1	001 SFX 1	
+KORG	N1	yDr1	002 SFX 2	
+KORG	N1	yDr2	001 Standard	
+KORG	N1	yDr2	002 Standard	
+KORG	N1	yDr2	009 Room	
+KORG	N1	yDr2	017 Rock	
+KORG	N1	yDr2	025 Electro	
+KORG	N1	yDr2	026 Analog	
+KORG	N1	yDr2	033 Jazz	
+KORG	N1	yDr2	041 Brush	
+KORG	N1	yDr2	049 Classic	
+KORG	N1	kDrm	001 K-GM Kit	
+KORG	N1	kDrm	002 K-GM Kit	
+KORG	N1	kDrm	003 K-GM Kit	
+KORG	N1	kDrm	004 K-GM Kit	
+KORG	N1	kDrm	005 K-GM Kit	
+KORG	N1	kDrm	006 K-GM Kit	
+KORG	N1	kDrm	007 K-GM Kit	
+KORG	N1	kDrm	008 K-GM Kit	
+KORG	N1	kDrm	009 K-GM Kit	
+KORG	N1	kDrm	010 K-GM Kit	
+KORG	N1	kDrm	011 K-GM Kit	
+KORG	N1	kDrm	012 K-GM Kit	
+KORG	N1	kDrm	013 K-GM Kit	
+KORG	N1	kDrm	014 K-GM Kit	
+KORG	N1	kDrm	015 K-GM Kit	
+KORG	N1	kDrm	016 K-GM Kit	
+KORG	N1	kDrm	017 Power Kit	
+KORG	N1	kDrm	018 Power Kit	
+KORG	N1	kDrm	019 Power Kit	
+KORG	N1	kDrm	020 Power Kit	
+KORG	N1	kDrm	021 Power Kit	
+KORG	N1	kDrm	022 Power Kit	
+KORG	N1	kDrm	023 Power Kit	
+KORG	N1	kDrm	024 Power Kit	
+KORG	N1	kDrm	025 Dance Kit	
+KORG	N1	kDrm	026 Analog Kit	
+KORG	N1	kDrm	027 Dance Kit	
+KORG	N1	kDrm	028 Dance Kit	
+KORG	N1	kDrm	029 Dance Kit	
+KORG	N1	kDrm	030 Dance Kit	
+KORG	N1	kDrm	031 Dance Kit	
+KORG	N1	kDrm	032 Dance Kit	
+KORG	N1	kDrm	033 Jazz Kit	
+KORG	N1	kDrm	034 Jazz Kit	
+KORG	N1	kDrm	035 Jazz Kit	
+KORG	N1	kDrm	036 Jazz Kit	
+KORG	N1	kDrm	037 Jazz Kit	
+KORG	N1	kDrm	038 Jazz Kit	
+KORG	N1	kDrm	039 Jazz Kit	
+KORG	N1	kDrm	040 Jazz Kit	
+KORG	N1	kDrm	041 Brush Kit	
+KORG	N1	kDrm	042 Brush Kit	
+KORG	N1	kDrm	043 Brush Kit	
+KORG	N1	kDrm	044 Brush Kit	
+KORG	N1	kDrm	045 Brush Kit	
+KORG	N1	kDrm	046 Brush Kit	
+KORG	N1	kDrm	047 Brush Kit	
+KORG	N1	kDrm	048 Brush Kit	
+KORG	N1	kDrm	049 Orch Kit	
+KORG	N1	kDrm	050 Orch Kit	
+KORG	N1	kDrm	051 Orch Kit	
+KORG	N1	kDrm	052 Orch Kit	
+KORG	N1	kDrm	053 Orch Kit	
+KORG	N1	kDrm	054 Orch Kit	
+KORG	N1	kDrm	055 Orch Kit	
+KORG	N1	kDrm	056 Orch Kit	
+KORG	N1	kDrm	057 K-GM Kit	
+KORG	N1	kDrm	058 K-GM Kit	
+KORG	N1	kDrm	059 K-GM Kit	
+KORG	N1	kDrm	060 K-GM Kit	
+KORG	N1	kDrm	061 K-GM Kit	
+KORG	N1	kDrm	062 K-GM Kit	
+KORG	N1	kDrm	063 K-GM Kit	
+KORG	N1	kDrm	064 K-GM Kit	
+KORG	N1	kDrm	065 Perc Kit	
+KORG	N1	kDrm	066 Perc Kit	
+KORG	N1	kDrm	067 Perc Kit	
+KORG	N1	kDrm	068 Perc Kit	
+KORG	N1	kDrm	069 Perc Kit	
+KORG	N1	kDrm	070 Perc Kit	
+KORG	N1	kDrm	071 Perc Kit	
+KORG	N1	kDrm	072 Perc Kit	
+KORG	N1	kDrm	075 K-GM Kit	
+KORG	N1	kDrm	076 K-GM Kit	
+KORG	N1	kDrm	077 K-GM Kit	
+KORG	N1	kDrm	078 K-GM Kit	
+KORG	N1	kDrm	079 K-GM Kit	
+KORG	N1	kDrm	080 K-GM Kit	
+KORG	N1	kDrm	081 K-GM Kit	
+KORG	N1	kDrm	082 K-GM Kit	
+KORG	N1	kDrm	083 K-GM Kit	
+KORG	N1	kDrm	084 K-GM Kit	
+KORG	N1	kDrm	085 K-GM Kit	
+KORG	N1	kDrm	086 K-GM Kit	
+KORG	N1	kDrm	087 K-GM Kit	
+KORG	N1	kDrm	088 K-GM Kit	
+KORG	N1	kDrm	089 K-GM Kit	
+KORG	N1	kDrm	090 K-GM Kit	
+KORG	N1	kDrm	091 K-GM Kit	
+KORG	N1	kDrm	092 K-GM Kit	
+KORG	N1	kDrm	093 K-GM Kit	
+KORG	N1	kDrm	094 K-GM Kit	
+KORG	N1	kDrm	095 K-GM Kit	
+KORG	N1	kDrm	096 K-GM Kit	
+KORG	N1	kDrm	097 K-GM Kit	
+KORG	N1	kDrm	098 K-GM Kit	
+KORG	N1	kDrm	099 K-GM Kit	
+KORG	N1	kDrm	100 K-GM Kit	
+KORG	N1	kDrm	101 K-GM Kit	
+KORG	N1	kDrm	102 K-GM Kit	
+KORG	N1	kDrm	103 K-GM Kit	
+KORG	N1	kDrm	104 K-GM Kit	
+KORG	N1	kDrm	105 K-GM Kit	
+KORG	N1	kDrm	106 K-GM Kit	
+KORG	N1	kDrm	107 K-GM Kit	
+KORG	N1	kDrm	108 K-GM Kit	
+KORG	N1	kDrm	109 K-GM Kit	
+KORG	N1	kDrm	110 K-GM Kit	
+KORG	N1	kDrm	111 K-GM Kit	
+KORG	N1	kDrm	112 K-GM Kit	
+KORG	N1	kDrm	113 K-GM Kit	
+KORG	N1	kDrm	114 K-GM Kit	
+KORG	N1	kDrm	115 K-GM Kit	
+KORG	N1	kDrm	116 K-GM Kit	
+KORG	N1	kDrm	117 K-GM Kit	
+KORG	N1	kDrm	118 K-GM Kit	
+KORG	N1	kDrm	119 K-GM Kit	
+KORG	N1	kDrm	120 K-GM Kit	
+KORG	N1	kDrm	121 K-GM Kit	
+KORG	N1	kDrm	122 K-GM Kit	
+KORG	N1	kDrm	123 K-GM Kit	
+KORG	N1	kDrm	124 K-GM Kit	
+KORG	N1	kDrm	125 K-GM Kit	
+KORG	N1	kDrm	126 K-GM Kit	
+KORG	N1	kDrm	127 K-GM Kit	
+KORG	N1	kDrm	128 K-GM Kit	
+KORG	N1	Drumkit	000 STANDARD	
+KORG	N1	Drumkit	001 ROOM	
+KORG	N1	Drumkit	002 POWER	
+KORG	N1	Drumkit	003 ELECTRONIC	
+KORG	N1	Drumkit	004 ANALOG	
+KORG	N1	Drumkit	005 DANCE	
+KORG	N1	Drumkit	006 JAZZ	
+KORG	N1	Drumkit	007 BRUSH	
+KORG	N1	Drumkit	008 ORCHESTRA	
+KORG	N1	Drumkit	009 ETHNIC	
+KORG	N1	Drumkit	010 KICK&SNARE	
+KORG	N1	Drumkit	011 SFX	
+KORG	N1	Drumkit	012 C/M	
+KORG	N1	Drumkit	013 Standard	
+KORG	N1	Drumkit	014 Room	
+KORG	N1	Drumkit	015 Rock	
+KORG	N1	Drumkit	016 Electro	
+KORG	N1	Drumkit	017 Analog	
+KORG	N1	Drumkit	018 Jazz	
+KORG	N1	Drumkit	019 Brush	
+KORG	N1	Drumkit	020 Classic	
+KORG	N1	Drumkit	021 SFX 1	
+KORG	N1	Drumkit	022 SFX 2	
+KORG	N1	Drumkit	023 K-GM Kit	
+KORG	N1	Drumkit	024 Power Kit	
+KORG	N1	Drumkit	025 Dance Kit	
+KORG	N1	Drumkit	026 Analog Kit	
+KORG	N1	Drumkit	027 Jazz Kit	
+KORG	N1	Drumkit	028 Brush Kit	
+KORG	N1	Drumkit	029 Orch Kit	
+KORG	N1	Drumkit	030 Perc Kit	
+KORG	N1	Drumkit	031 Total Kit	
+KORG	N1	Drumkit	032 ProducrKit	
+KORG	N1	Drumkit	033 Krazy Kit	
+KORG	N1	Drumkit	034 Combo Kit	
+KORG	N1	Drumkit	035 Zulu Kit	
+KORG	N1	Drumkit	036 Modern Kit	
+KORG	N1	Drumkit	037 User Kit 1	
+KORG	N1	Drumkit	038 User Kit 2	
+KORG	N1	Multisample	000 A.Piano1	
+KORG	N1	Multisample	001 A.Piano1w	
+KORG	N1	Multisample	002 A.Piano1LP	
+KORG	N1	Multisample	003 A.Piano2	
+KORG	N1	Multisample	004 A.Piano2w	
+KORG	N1	Multisample	005 M1Piano	
+KORG	N1	Multisample	006 M1Pianow	
+KORG	N1	Multisample	007 GrandEP	
+KORG	N1	Multisample	008 E.Piano1	
+KORG	N1	Multisample	009 E.Piano1w	
+KORG	N1	Multisample	010 E.Piano1LP	
+KORG	N1	Multisample	011 E.Piano2	
+KORG	N1	Multisample	012 E.Piano2w	
+KORG	N1	Multisample	013 E.Piano2LP	
+KORG	N1	Multisample	014 SoftEP	
+KORG	N1	Multisample	015 SoftEPLP	
+KORG	N1	Multisample	016 HardEP	
+KORG	N1	Multisample	017 HardEPw	
+KORG	N1	Multisample	018 HardEPLP	
+KORG	N1	Multisample	019 StageEP	
+KORG	N1	Multisample	020 StageEPw	
+KORG	N1	Multisample	021 PianoPad1	
+KORG	N1	Multisample	022 PianoPad2	
+KORG	N1	Multisample	023 Clav	
+KORG	N1	Multisample	024 Clavw	
+KORG	N1	Multisample	025 ClavLP	
+KORG	N1	Multisample	026 Harpsicord	
+KORG	N1	Multisample	027 Harpsicdw	
+KORG	N1	Multisample	028 HarpsicdLP	
+KORG	N1	Multisample	029 PercOrgan1	
+KORG	N1	Multisample	030 PercOrg1LP	
+KORG	N1	Multisample	031 PercOrgan2	
+KORG	N1	Multisample	032 PercOrg2LP	
+KORG	N1	Multisample	033 Organ1	
+KORG	N1	Multisample	034 Organ1LP	
+KORG	N1	Multisample	035 Organ2	
+KORG	N1	Multisample	036 Organ2LP	
+KORG	N1	Multisample	037 Organ3	
+KORG	N1	Multisample	038 Organ4	
+KORG	N1	Multisample	039 Organ5	
+KORG	N1	Multisample	040 Organ6	
+KORG	N1	Multisample	041 Organ6LP	
+KORG	N1	Multisample	042 VoxOrgan1	
+KORG	N1	Multisample	043 VoxOrgan2	
+KORG	N1	Multisample	044 VoxOrgan3	
+KORG	N1	Multisample	045 RotaryOrg1	
+KORG	N1	Multisample	046 Rotary1lP	
+KORG	N1	Multisample	047 RotaryOrg2	
+KORG	N1	Multisample	048 SuperBX-3	
+KORG	N1	Multisample	049 SuperBX3LP	
+KORG	N1	Multisample	050 Dist.Organ	
+KORG	N1	Multisample	051 Dist.OrgLP	
+KORG	N1	Multisample	052 PipeOrgan1	
+KORG	N1	Multisample	053 PipeOrg1LP	
+KORG	N1	Multisample	054 PipeOrgan2	
+KORG	N1	Multisample	055 PipeOrg2LP	
+KORG	N1	Multisample	056 PipeOrgan3	
+KORG	N1	Multisample	057 PipeOrg3LP	
+KORG	N1	Multisample	058 CheeseOrg	
+KORG	N1	Multisample	059 Musette	
+KORG	N1	Multisample	060 MusetteV	
+KORG	N1	Multisample	061 Bandneon	
+KORG	N1	Multisample	062 BandneonLP	
+KORG	N1	Multisample	063 Accordion	
+KORG	N1	Multisample	064 AcordionLP	
+KORG	N1	Multisample	065 Harmonica	
+KORG	N1	Multisample	066 G.Guitar	
+KORG	N1	Multisample	067 G.GuitarLP	
+KORG	N1	Multisample	068 F.Guitar1	
+KORG	N1	Multisample	069 F.Gtr1LP	
+KORG	N1	Multisample	070 F.Guitar1V	
+KORG	N1	Multisample	071 F.Guitar2	
+KORG	N1	Multisample	072 A.GtrHarm	
+KORG	N1	Multisample	073 E.Guitar1	
+KORG	N1	Multisample	074 E.Guitr1V	
+KORG	N1	Multisample	075 E.Guitar2	
+KORG	N1	Multisample	076 E.Guitar3	
+KORG	N1	Multisample	077 MuteGuitar	
+KORG	N1	Multisample	078 FunkyGtr	
+KORG	N1	Multisample	079 FunkyGtrV	
+KORG	N1	Multisample	080 E.GtrHarm	
+KORG	N1	Multisample	081 E.GtrHramV	typo in the manual, possibly E.GtrHarmV instead
+KORG	N1	Multisample	082 DistGuitar	
+KORG	N1	Multisample	083 DistGtrLP	
+KORG	N1	Multisample	084 DistGuitrV	
+KORG	N1	Multisample	085 OverDrive	
+KORG	N1	Multisample	086 OverDrvLP	
+KORG	N1	Multisample	087 OverDrvF4	
+KORG	N1	Multisample	088 MuteDstGtr	
+KORG	N1	Multisample	089 MtDstGtrV	
+KORG	N1	Multisample	090 DstGtrHarm	
+KORG	N1	Multisample	091 PowerChord	
+KORG	N1	Multisample	092 PowerChdV	
+KORG	N1	Multisample	093 OverDvChrd	
+KORG	N1	Multisample	094 PowerGtr	
+KORG	N1	Multisample	095 PowerGtrV	
+KORG	N1	Multisample	096 GtScratch	
+KORG	N1	Multisample	097 GtrSlide	
+KORG	N1	Multisample	098 GtCutNois1	
+KORG	N1	Multisample	099 GtCutNois2	
+KORG	N1	Multisample	100 Chic1	
+KORG	N1	Multisample	101 Chic2	
+KORG	N1	Multisample	102 Stick	
+KORG	N1	Multisample	103 Sitar1	
+KORG	N1	Multisample	104 Sitar2	
+KORG	N1	Multisample	105 Sitar2LP	
+KORG	N1	Multisample	106 Tambura	
+KORG	N1	Multisample	107 TamburaLP	
+KORG	N1	Multisample	108 Santur	
+KORG	N1	Multisample	109 Bouzouki	
+KORG	N1	Multisample	110 BouzoukiLP	
+KORG	N1	Multisample	111 Mandolin	
+KORG	N1	Multisample	112 Banjo	
+KORG	N1	Multisample	113 Shamisen	
+KORG	N1	Multisample	114 Koto	
+KORG	N1	Multisample	115 Uood	
+KORG	N1	Multisample	116 Harp	
+KORG	N1	Multisample	117 Ukulele	
+KORG	N1	Multisample	118 MandlinTrm	
+KORG	N1	Multisample	119 A.Bass1	
+KORG	N1	Multisample	120 A.Bass1LP	
+KORG	N1	Multisample	121 A.Bass2	
+KORG	N1	Multisample	122 A.Bass2LP	
+KORG	N1	Multisample	123 E.Bass1	
+KORG	N1	Multisample	124 E.Bass1LP	
+KORG	N1	Multisample	125 E.Bass2	
+KORG	N1	Multisample	126 E.Bass2LP	
+KORG	N1	Multisample	127 PickBass1	
+KORG	N1	Multisample	128 PicBass1LP	
+KORG	N1	Multisample	129 PickBass2	
+KORG	N1	Multisample	130 PickBass3	
+KORG	N1	Multisample	131 Fretless	
+KORG	N1	Multisample	132 FretlessLP	
+KORG	N1	Multisample	133 SlapBass1	
+KORG	N1	Multisample	134 SlapBass2	
+KORG	N1	Multisample	135 SlpBass2LP	
+KORG	N1	Multisample	136 SlapBass3	
+KORG	N1	Multisample	137 SynthBass1	
+KORG	N1	Multisample	138 SynBass1LP	
+KORG	N1	Multisample	139 SynthBass2	
+KORG	N1	Multisample	140 SynBass2LP	
+KORG	N1	Multisample	141 SynthBass3	
+KORG	N1	Multisample	142 RezBass1	
+KORG	N1	Multisample	143 RezBass2	
+KORG	N1	Multisample	144 RezBass3	
+KORG	N1	Multisample	145 RezBass3LP	
+KORG	N1	Multisample	146 MiniBass	
+KORG	N1	Multisample	147 HouseBass	
+KORG	N1	Multisample	148 FMBass	
+KORG	N1	Multisample	149 FMBassLP	
+KORG	N1	Multisample	150 BassSlide	
+KORG	N1	Multisample	151 StringSlap	
+KORG	N1	Multisample	152 Kalimba	
+KORG	N1	Multisample	153 MusicBox	
+KORG	N1	Multisample	154 MusicBoxLP	
+KORG	N1	Multisample	155 LogDrum	
+KORG	N1	Multisample	156 Marimba	
+KORG	N1	Multisample	157 Marimbaw	
+KORG	N1	Multisample	158 Xylophone	
+KORG	N1	Multisample	159 SynMallet	
+KORG	N1	Multisample	160 Vibe	
+KORG	N1	Multisample	161 Vibew	
+KORG	N1	Multisample	162 Celesta	
+KORG	N1	Multisample	163 Glocken1	
+KORG	N1	Multisample	164 Glocken2	
+KORG	N1	Multisample	165 BrightBell	
+KORG	N1	Multisample	166 B.BellLP	
+KORG	N1	Multisample	167 MetalBell	
+KORG	N1	Multisample	168 M.BellLP	
+KORG	N1	Multisample	169 Gamelan	
+KORG	N1	Multisample	170 Pole	
+KORG	N1	Multisample	171 PoleLP	
+KORG	N1	Multisample	172 Tubular	
+KORG	N1	Multisample	173 ChurchBell	
+KORG	N1	Multisample	174 FingCymbal	
+KORG	N1	Multisample	175 FingCymbNT	
+KORG	N1	Multisample	176 Gong	
+KORG	N1	Multisample	177 GongLP	
+KORG	N1	Multisample	178 SplitDrum	
+KORG	N1	Multisample	179 SplitBell	
+KORG	N1	Multisample	180 Flute	
+KORG	N1	Multisample	181 TinFlute	
+KORG	N1	Multisample	182 TinFluteLP	
+KORG	N1	Multisample	183 PanFlute	
+KORG	N1	Multisample	184 PanFluteLP	
+KORG	N1	Multisample	185 Shakuhachi	
+KORG	N1	Multisample	186 ShakhachiV	
+KORG	N1	Multisample	187 ShakhachLP	
+KORG	N1	Multisample	188 Bottle	
+KORG	N1	Multisample	189 Recorder	
+KORG	N1	Multisample	190 Ocarina	
+KORG	N1	Multisample	191 Oboe	
+KORG	N1	Multisample	192 EnglishHrn	
+KORG	N1	Multisample	193 Eng.HornLP	
+KORG	N1	Multisample	194 BasoonOboe	
+KORG	N1	Multisample	195 BsonOboeLP	
+KORG	N1	Multisample	196 Clarinet	
+KORG	N1	Multisample	197 ClarinetLP	
+KORG	N1	Multisample	198 Bari.Sax	
+KORG	N1	Multisample	199 Bari.SaxLP	
+KORG	N1	Multisample	200 TenorSax	
+KORG	N1	Multisample	201 T.SaxLP	
+KORG	N1	Multisample	202 AltoSax	
+KORG	N1	Multisample	203 A.SaxLP	
+KORG	N1	Multisample	204 SopranoSax	
+KORG	N1	Multisample	205 S.SaxLP	
+KORG	N1	Multisample	206 BagPipe	
+KORG	N1	Multisample	207 Tuba	
+KORG	N1	Multisample	208 TubaLP	
+KORG	N1	Multisample	209 Horn	
+KORG	N1	Multisample	210 BrightHorn	
+KORG	N1	Multisample	211 FlugelHorn	
+KORG	N1	Multisample	212 Trombone1	
+KORG	N1	Multisample	213 Trombone2	
+KORG	N1	Multisample	214 Trumpet	
+KORG	N1	Multisample	215 TrumpetLP	
+KORG	N1	Multisample	216 MuteTP	
+KORG	N1	Multisample	217 MuteTPLP	
+KORG	N1	Multisample	218 Brass1	
+KORG	N1	Multisample	219 Brass1LP	
+KORG	N1	Multisample	220 Brass2	
+KORG	N1	Multisample	221 Brass2LP	
+KORG	N1	Multisample	222 BrassFall	
+KORG	N1	Multisample	223 StringEns.	
+KORG	N1	Multisample	224 StrEns.V1	
+KORG	N1	Multisample	225 StrEns.V2	
+KORG	N1	Multisample	226 StrEns.V3	
+KORG	N1	Multisample	227 AnaStrings	
+KORG	N1	Multisample	228 AnaStr.V1	
+KORG	N1	Multisample	229 AnaStr.V2	
+KORG	N1	Multisample	230 AnaStr.V3	
+KORG	N1	Multisample	231 PWM	
+KORG	N1	Multisample	232 Violin	
+KORG	N1	Multisample	233 Viola	
+KORG	N1	Multisample	234 Cello	
+KORG	N1	Multisample	235 CelloLP	
+KORG	N1	Multisample	236 CBs.&Cello	
+KORG	N1	Multisample	237 Pizzicato	
+KORG	N1	Multisample	238 Voice	
+KORG	N1	Multisample	239 Choir	
+KORG	N1	Multisample	240 SoftChoir	
+KORG	N1	Multisample	241 AirVox	
+KORG	N1	Multisample	242 DooVoice	
+KORG	N1	Multisample	243 DooVoiceLP	
+KORG	N1	Multisample	244 SynVox	
+KORG	N1	Multisample	245 SynVoxLP	
+KORG	N1	Multisample	246 GlassVox	
+KORG	N1	Multisample	247 WhitePad	
+KORG	N1	Multisample	248 EtherBell	
+KORG	N1	Multisample	249 E.BellLP	
+KORG	N1	Multisample	250 Ghostly	
+KORG	N1	Multisample	251 MegaPad	
+KORG	N1	Multisample	252 SynthPad	
+KORG	N1	Multisample	253 SynthPadA	
+KORG	N1	Multisample	254 Spectrum1	
+KORG	N1	Multisample	255 Spectrum2	
+KORG	N1	Multisample	256 WaveSweep	
+KORG	N1	Multisample	257 WaveSweepA	
+KORG	N1	Multisample	258 WaveSweepB	
+KORG	N1	Multisample	259 MouthHarp1	
+KORG	N1	Multisample	260 MouthHrp1A	
+KORG	N1	Multisample	261 MouthHarp2	
+KORG	N1	Multisample	262 MouthHrp2A	
+KORG	N1	Multisample	263 MouthHarps	
+KORG	N1	Multisample	264 ChromRes	
+KORG	N1	Multisample	265 WahFuzz	
+KORG	N1	Multisample	266 Applause	
+KORG	N1	Multisample	267 Stadium	
+KORG	N1	Multisample	268 BrushNoise	
+KORG	N1	Multisample	269 BruNoiseNT	
+KORG	N1	Multisample	270 WhiteNoise	
+KORG	N1	Multisample	271 WhiteNoiNT	
+KORG	N1	Multisample	272 Jetstar	
+KORG	N1	Multisample	273 JetstarLP	
+KORG	N1	Multisample	274 JetstrLPNT	
+KORG	N1	Multisample	275 BrushSwirl	
+KORG	N1	Multisample	276 Thing	
+KORG	N1	Multisample	277 ThingNT	
+KORG	N1	Multisample	278 MarcTree1	
+KORG	N1	Multisample	279 MrcTree1NT	
+KORG	N1	Multisample	280 MarcTree1V	
+KORG	N1	Multisample	281 MrcTre1VNT	
+KORG	N1	Multisample	282 MarcTree2	
+KORG	N1	Multisample	283 MrcTree2NT	
+KORG	N1	Multisample	284 MarcTree2V	
+KORG	N1	Multisample	285 MrcTre2VNT	
+KORG	N1	Multisample	286 TriRoll	
+KORG	N1	Multisample	287 TriRollNT	
+KORG	N1	Multisample	288 TriRollV	
+KORG	N1	Multisample	289 TriRollVNT	
+KORG	N1	Multisample	290 Clicker	
+KORG	N1	Multisample	291 ClickerNT	
+KORG	N1	Multisample	292 CastRoll	
+KORG	N1	Multisample	293 CastRollNT	
+KORG	N1	Multisample	294 Lore	
+KORG	N1	Multisample	295 LoreNT	
+KORG	N1	Multisample	296 Waterphone	
+KORG	N1	Multisample	297 Crickets1	
+KORG	N1	Multisample	298 Crickts1NT	
+KORG	N1	Multisample	299 Crickets2	
+KORG	N1	Multisample	300 Crickts2NT	
+KORG	N1	Multisample	301 MagicBell	
+KORG	N1	Multisample	302 TronUp	
+KORG	N1	Multisample	303 TronUpLP	
+KORG	N1	Multisample	304 TronUpNT	
+KORG	N1	Multisample	305 FluteFX	
+KORG	N1	Multisample	306 FluteFXLP	
+KORG	N1	Multisample	307 Flutter	
+KORG	N1	Multisample	308 FlutterLP	
+KORG	N1	Multisample	309 HarpUp	
+KORG	N1	Multisample	310 HarpUpLP	
+KORG	N1	Multisample	311 JungGliss	
+KORG	N1	Multisample	312 JungGlisLP	
+KORG	N1	Multisample	313 MalletLoop	
+KORG	N1	Multisample	314 MalletLpNT	
+KORG	N1	Multisample	315 Boogeta	
+KORG	N1	Multisample	316 Sporing	
+KORG	N1	Multisample	317 Rattle	
+KORG	N1	Multisample	318 Kava	
+KORG	N1	Multisample	319 Fever1	
+KORG	N1	Multisample	320 Fever2	
+KORG	N1	Multisample	321 Scratchar	
+KORG	N1	Multisample	322 Zappers1	
+KORG	N1	Multisample	323 Zappers2	
+KORG	N1	Multisample	324 Bugs	
+KORG	N1	Multisample	325 Surfy	
+KORG	N1	Multisample	326 SleighBell	
+KORG	N1	Multisample	327 Sagatty	
+KORG	N1	Multisample	328 SagattyNT	
+KORG	N1	Multisample	329 ElecBeat	
+KORG	N1	Multisample	330 Idling	
+KORG	N1	Multisample	331 EthnicBeat	
+KORG	N1	Multisample	332 Tap-A	
+KORG	N1	Multisample	333 Tap-B	
+KORG	N1	Multisample	334 Tap-C	
+KORG	N1	Multisample	335 Mini1a	
+KORG	N1	Multisample	336 Digital1	
+KORG	N1	Multisample	337 VS102	
+KORG	N1	Multisample	338 VS48	
+KORG	N1	Multisample	339 VS52	
+KORG	N1	Multisample	340 VS58	
+KORG	N1	Multisample	341 VS71	
+KORG	N1	Multisample	342 VS72	
+KORG	N1	Multisample	343 VS88	
+KORG	N1	Multisample	344 VS89	
+KORG	N1	Multisample	345 13-35	
+KORG	N1	Multisample	346 DWGSOrgan1	
+KORG	N1	Multisample	347 DWGSOrgan2	
+KORG	N1	Multisample	348 DWGSE.P.	
+KORG	N1	Multisample	349 Saw	
+KORG	N1	Multisample	350 Square	
+KORG	N1	Multisample	351 Ramp	
+KORG	N1	Multisample	352 Pulse25%	
+KORG	N1	Multisample	353 Pulse8%	
+KORG	N1	Multisample	354 Pulse4%	
+KORG	N1	Multisample	355 SynSine	
+KORG	N1	Multisample	356 Sine	
+KORG	N1	Multisample	357 OrchHit	
+KORG	N1	Multisample	358 ImpactHitL	
+KORG	N1	Multisample	359 ImpactHitR	
+KORG	N1	Multisample	360 RaveHitL	
+KORG	N1	Multisample	361 RaveHitR	
+KORG	N1	Multisample	362 PhillyHit	
+KORG	N1	Multisample	363 PowerSnare	
+KORG	N1	Multisample	364 SynSnare	
+KORG	N1	Multisample	365 SnareRl/Ht	
+KORG	N1	Multisample	366 Fist	
+KORG	N1	Multisample	367 StickHit	
+KORG	N1	Multisample	368 SideStick	
+KORG	N1	Multisample	369 SideStikNT	
+KORG	N1	Multisample	370 TimbleSide	
+KORG	N1	Multisample	371 TimblSidNT	
+KORG	N1	Multisample	372 Indust	
+KORG	N1	Multisample	373 TaikoHit	
+KORG	N1	Multisample	374 SynRim	
+KORG	N1	Multisample	375 SynRimNT	
+KORG	N1	Multisample	376 Click	
+KORG	N1	Multisample	377 CrashCym	
+KORG	N1	Multisample	378 CrashCymLP	
+KORG	N1	Multisample	379 CrashLPNT	
+KORG	N1	Multisample	380 ChinaCym	
+KORG	N1	Multisample	381 ChinaCymLP	
+KORG	N1	Multisample	382 SplashCym	
+KORG	N1	Multisample	383 OrchCrash	
+KORG	N1	Multisample	384 TiteHH	
+KORG	N1	Multisample	385 TiteHHNT	
+KORG	N1	Multisample	386 OpenHH	
+KORG	N1	Multisample	387 CloseSynHH	
+KORG	N1	Multisample	388 OpenSynHH	
+KORG	N1	Multisample	389 BellRide	
+KORG	N1	Multisample	390 PingRide	
+KORG	N1	Multisample	391 OrchB.Drm	
+KORG	N1	Multisample	392 Tom1	
+KORG	N1	Multisample	393 Tom2Hi	
+KORG	N1	Multisample	394 Tom2Lo	
+KORG	N1	Multisample	395 ProccesTom	typo in the manual, possibly ProcessTom instead
+KORG	N1	Multisample	396 OilDrum	
+KORG	N1	Multisample	397 SynTom1	
+KORG	N1	Multisample	398 SynTom2	
+KORG	N1	Multisample	399 VocalSnare	
+KORG	N1	Multisample	400 SolidHit	
+KORG	N1	Multisample	401 SteelDrum	
+KORG	N1	Multisample	402 SteelDrmLP	
+KORG	N1	Multisample	403 Timapni	typo in the manual, possibly Timpani instead
+KORG	N1	Multisample	404 TimpaniLP	
+KORG	N1	Multisample	405 Taiko	
+KORG	N1	Multisample	406 Tsuzumi	
+KORG	N1	Multisample	407 LowBongo	
+KORG	N1	Multisample	408 SlapBongo	
+KORG	N1	Multisample	409 OpenConga	
+KORG	N1	Multisample	410 SlapConga	
+KORG	N1	Multisample	411 PalmConga	
+KORG	N1	Multisample	412 MuteConga	
+KORG	N1	Multisample	413 Baya	
+KORG	N1	Multisample	414 Tabla1	
+KORG	N1	Multisample	415 Tabla2	
+KORG	N1	Multisample	416 Djembe	
+KORG	N1	Multisample	417 Maracas	
+KORG	N1	Multisample	418 SynMaracas	
+KORG	N1	Multisample	419 SynMarcsNT	
+KORG	N1	Multisample	420 Cabasa	
+KORG	N1	Multisample	421 CabasaNT	
+KORG	N1	Multisample	422 Sagat	
+KORG	N1	Multisample	423 SagatNT	
+KORG	N1	Multisample	424 Tambourine	
+KORG	N1	Multisample	425 JingleBell	
+KORG	N1	Multisample	426 MuteTriang	
+KORG	N1	Multisample	427 OpenTriang	
+KORG	N1	Multisample	428 Agogo	
+KORG	N1	Multisample	429 CowBell	
+KORG	N1	Multisample	430 Timbale	
+KORG	N1	Multisample	431 WoodBlock1	
+KORG	N1	Multisample	432 WoodBlock2	
+KORG	N1	Multisample	433 WoodBlock3	
+KORG	N1	Multisample	434 Claves	
+KORG	N1	Multisample	435 SynClaves	
+KORG	N1	Multisample	436 Castanet	
+KORG	N1	Multisample	437 CastanetNT	
+KORG	N1	Multisample	438 CastanetV	
+KORG	N1	Multisample	439 FingerSnap	
+KORG	N1	Multisample	440 FingSnapNT	
+KORG	N1	Multisample	441 Snap	
+KORG	N1	Multisample	442 SnapNT	
+KORG	N1	Multisample	443 Drop	
+KORG	N1	Multisample	444 CorkPop	
+KORG	N1	Multisample	445 Vibraslap	
+KORG	N1	Multisample	446 Guiro	
+KORG	N1	Multisample	447 GuiroLP	
+KORG	N1	Multisample	448 HandClap	
+KORG	N1	Multisample	449 HandClapNT	
+KORG	N1	Multisample	450 GunShot1	
+KORG	N1	Multisample	451 GlassBreak	
+KORG	N1	Multisample	452 MetalHit	
+KORG	N1	Multisample	453 Pull1	
+KORG	N1	Multisample	454 Pull1NT	
+KORG	N1	Multisample	455 Pull2	
+KORG	N1	Multisample	456 Pull2NT	
+KORG	N1	Multisample	457 HandDrill	
+KORG	N1	Multisample	458 HandDrilNT	
+KORG	N1	Multisample	459 Zap1	
+KORG	N1	Multisample	460 Zap2	
+KORG	N1	Multisample	461 FretZap1	
+KORG	N1	Multisample	462 FretZap2	
+KORG	N1	Multisample	463 ScratchHi	
+KORG	N1	Multisample	464 ScratcHiNT	
+KORG	N1	Multisample	465 ScratchLo	
+KORG	N1	Multisample	466 ScratcLoNT	
+KORG	N1	Multisample	467 ScratchDbl	
+KORG	N1	Multisample	468 ScratDblNT	
+KORG	N1	Multisample	469 Scratcha	
+KORG	N1	Multisample	470 Rev.Kick	
+KORG	N1	Multisample	471 Rev.ConBD	
+KORG	N1	Multisample	472 RevSnare1	possibly Rev.Snare1 instead
+KORG	N1	Multisample	473 Rev.Snare2	
+KORG	N1	Multisample	474 Rev.Snare3	
+KORG	N1	Multisample	475 Rev.Cymbal	
+KORG	N1	Multisample	476 Rev.Tom1	
+KORG	N1	Multisample	477 Rev.Tom2	
+KORG	N1	Multisample	478 Samurai!	
+KORG	N1	Multisample	479 Growl1	
+KORG	N1	Multisample	480 Growl1NT	
+KORG	N1	Multisample	481 Monkey1	
+KORG	N1	Multisample	482 Monkey2	
+KORG	N1	Multisample	483 Rain	
+KORG	N1	Multisample	484 Thunder	
+KORG	N1	Multisample	485 Wind	
+KORG	N1	Multisample	486 Seashore	
+KORG	N1	Multisample	487 SeashoreV	
+KORG	N1	Multisample	488 Stream	
+KORG	N1	Multisample	489 Bubble	
+KORG	N1	Multisample	490 Bird1	
+KORG	N1	Multisample	491 Bird2	
+KORG	N1	Multisample	492 Kitty	
+KORG	N1	Multisample	493 Dog	
+KORG	N1	Multisample	494 Growl2	
+KORG	N1	Multisample	495 Gallop	
+KORG	N1	Multisample	496 Laughing	
+KORG	N1	Multisample	497 LaughingV	
+KORG	N1	Multisample	498 Scream	
+KORG	N1	Multisample	499 Punch	
+KORG	N1	Multisample	500 HartBeat	
+KORG	N1	Multisample	501 Footstep1	
+KORG	N1	Multisample	502 Footstep2	
+KORG	N1	Multisample	503 Telephone1	
+KORG	N1	Multisample	504 Telephone2	
+KORG	N1	Multisample	505 DoorCreak	
+KORG	N1	Multisample	506 DoorSlam	
+KORG	N1	Multisample	507 CarEngine	
+KORG	N1	Multisample	508 CarEnginLP	
+KORG	N1	Multisample	509 CarStop	
+KORG	N1	Multisample	510 CarPass	
+KORG	N1	Multisample	511 CarCrash	
+KORG	N1	Multisample	512 Siren	
+KORG	N1	Multisample	513 Train	
+KORG	N1	Multisample	514 Helicopter	
+KORG	N1	Multisample	515 GunShot2	
+KORG	N1	Multisample	516 MachineGun	
+KORG	N1	Multisample	517 LaserGun	
+KORG	N1	Multisample	518 Explosion	
+KORG	N1	Multisample	519 DJKit1	
+KORG	N1	Multisample	520 DJKit2	
+KORG	N1	Multisample	521 Scratches	
+KORG	N1	Multisample	522 OrchPerc	
+KORG	N1	Multisample	523 Loopey	
+KORG	N1	Multisample	524 ClockWorks	
+KORG	N1	Multisample	525 MusicaLoop	
+KORG	N1	Multisample	526 Manimals	
+KORG	N1	Multisample	527 DownLo	
 KORG	N1	Multisample	528 St.Piano L	
 KORG	N1	Multisample	529 St.Piano R	
 KORG	N1	Multisample	530 A.Piano 3	
@@ -37,3 +2631,289 @@ KORG	N1	Multisample	559 DWGS EP 3
 KORG	N1	Multisample	560 DWGS EP 4	
 KORG	N1	Multisample	561 DWGS EP 5	
 KORG	N1	Multisample	562 DWGS EP 6	
+KORG	N1	Drumsample	000 FatKick	
+KORG	N1	Drumsample	001 RockKick	
+KORG	N1	Drumsample	002 Ambi.Kick	
+KORG	N1	Drumsample	003 CrispKick	
+KORG	N1	Drumsample	004 PunchKick	
+KORG	N1	Drumsample	005 DryKick	
+KORG	N1	Drumsample	006 RealKick	
+KORG	N1	Drumsample	007 GatedKick	
+KORG	N1	Drumsample	008 ProcesKick	
+KORG	N1	Drumsample	009 MetalKick	
+KORG	N1	Drumsample	010 DanceKick	
+KORG	N1	Drumsample	011 SynKick1	
+KORG	N1	Drumsample	012 SynKick2	
+KORG	N1	Drumsample	013 SynKick3	
+KORG	N1	Drumsample	014 SynKick4	
+KORG	N1	Drumsample	015 OrchB.Drm	
+KORG	N1	Drumsample	016 Snare1	
+KORG	N1	Drumsample	017 Snare2	
+KORG	N1	Drumsample	018 Snare3	
+KORG	N1	Drumsample	019 Snare4	
+KORG	N1	Drumsample	020 PicloSnare	
+KORG	N1	Drumsample	021 SoftSnare	
+KORG	N1	Drumsample	022 LightSnare	
+KORG	N1	Drumsample	023 DrySnare	
+KORG	N1	Drumsample	024 TightSnare	
+KORG	N1	Drumsample	025 Ambi.Snare	
+KORG	N1	Drumsample	026 RockSnare	
+KORG	N1	Drumsample	027 GatedSnare	
+KORG	N1	Drumsample	028 PowerSnare	
+KORG	N1	Drumsample	029 RollSnare1	
+KORG	N1	Drumsample	030 RollSnare2	
+KORG	N1	Drumsample	031 SynSnare1	
+KORG	N1	Drumsample	032 SynSnare2	
+KORG	N1	Drumsample	033 VocalSnr1	
+KORG	N1	Drumsample	034 VocalSnr2	
+KORG	N1	Drumsample	035 Fist	
+KORG	N1	Drumsample	036 BrushSlap	
+KORG	N1	Drumsample	037 BrushTap	
+KORG	N1	Drumsample	038 BrushSwish	
+KORG	N1	Drumsample	039 BrushSwirl	
+KORG	N1	Drumsample	040 StickHit	
+KORG	N1	Drumsample	041 SideStick	
+KORG	N1	Drumsample	042 SynRim	
+KORG	N1	Drumsample	043 CrashCym	
+KORG	N1	Drumsample	044 CrashLP	
+KORG	N1	Drumsample	045 ChinaCym	
+KORG	N1	Drumsample	046 ChinaLP	
+KORG	N1	Drumsample	047 SplashCym	
+KORG	N1	Drumsample	048 SplashLP	
+KORG	N1	Drumsample	049 OrchCym	
+KORG	N1	Drumsample	050 OrchCymLP	
+KORG	N1	Drumsample	051 TiteHH	
+KORG	N1	Drumsample	052 CloseHH	
+KORG	N1	Drumsample	053 OpenHH	
+KORG	N1	Drumsample	054 PedalHH	
+KORG	N1	Drumsample	055 CloseSynHH	
+KORG	N1	Drumsample	056 OpenSynHH	
+KORG	N1	Drumsample	057 RideEdge	
+KORG	N1	Drumsample	058 RideCup	
+KORG	N1	Drumsample	059 RideCym1	
+KORG	N1	Drumsample	060 RideCym2	
+KORG	N1	Drumsample	061 Tom1Hi	
+KORG	N1	Drumsample	062 Tom1Lo	
+KORG	N1	Drumsample	063 Tom2Hi	
+KORG	N1	Drumsample	064 Tom2HiV	
+KORG	N1	Drumsample	065 Tom2Lo	
+KORG	N1	Drumsample	066 Tom2LoV	
+KORG	N1	Drumsample	067 ProcessTom	
+KORG	N1	Drumsample	068 OilDrum	
+KORG	N1	Drumsample	069 SynTom1	
+KORG	N1	Drumsample	070 SynTom2Hi	
+KORG	N1	Drumsample	071 SynTom2Lo	
+KORG	N1	Drumsample	072 SolidHit	
+KORG	N1	Drumsample	073 BrushTom	
+KORG	N1	Drumsample	074 BrushTomV	
+KORG	N1	Drumsample	075 Timpani	
+KORG	N1	Drumsample	076 TaikoHi	
+KORG	N1	Drumsample	077 TaikoLo	
+KORG	N1	Drumsample	078 LoBongo	
+KORG	N1	Drumsample	079 HiBongo	
+KORG	N1	Drumsample	080 SlapBongo	
+KORG	N1	Drumsample	081 Tsuzumi	
+KORG	N1	Drumsample	082 OpenConga	
+KORG	N1	Drumsample	083 SlapConga	
+KORG	N1	Drumsample	084 PalmConga	
+KORG	N1	Drumsample	085 MuteConga	
+KORG	N1	Drumsample	086 Baya1	
+KORG	N1	Drumsample	087 Baya2	
+KORG	N1	Drumsample	088 Tabla1	
+KORG	N1	Drumsample	089 Tabla2	
+KORG	N1	Drumsample	090 Tabla3	
+KORG	N1	Drumsample	091 Udu	
+KORG	N1	Drumsample	092 Djembe	
+KORG	N1	Drumsample	093 CorkPop	
+KORG	N1	Drumsample	094 MuteCuica	
+KORG	N1	Drumsample	095 OpenCuica	
+KORG	N1	Drumsample	096 Maracas	
+KORG	N1	Drumsample	097 Cabasa	
+KORG	N1	Drumsample	098 SynMaracas	
+KORG	N1	Drumsample	099 Sagat	
+KORG	N1	Drumsample	100 Tambourine	
+KORG	N1	Drumsample	101 JingleBell	
+KORG	N1	Drumsample	102 MarcTree1	
+KORG	N1	Drumsample	103 MarcTree2	
+KORG	N1	Drumsample	104 MuteTriang	
+KORG	N1	Drumsample	105 OpenTriang	
+KORG	N1	Drumsample	106 Flexatone	
+KORG	N1	Drumsample	107 Agogo	
+KORG	N1	Drumsample	108 Cowbell	
+KORG	N1	Drumsample	109 SynCowbell	
+KORG	N1	Drumsample	110 R-Timbal	
+KORG	N1	Drumsample	111 HiTimbal	
+KORG	N1	Drumsample	112 LoTimbal	
+KORG	N1	Drumsample	113 Timbales	
+KORG	N1	Drumsample	114 WoodBlockH	
+KORG	N1	Drumsample	115 WoodBlockM	
+KORG	N1	Drumsample	116 WoodBlockL	
+KORG	N1	Drumsample	117 Claves	
+KORG	N1	Drumsample	118 SynClaves	
+KORG	N1	Drumsample	119 Castanet	
+KORG	N1	Drumsample	120 CastanetV	
+KORG	N1	Drumsample	121 FingerSnap	
+KORG	N1	Drumsample	122 Snap	
+KORG	N1	Drumsample	123 Viblaslap	
+KORG	N1	Drumsample	124 GuiroS	
+KORG	N1	Drumsample	125 GuiroL	
+KORG	N1	Drumsample	126 Pull1	
+KORG	N1	Drumsample	127 Pull2	
+KORG	N1	Drumsample	128 WhistleS	
+KORG	N1	Drumsample	129 WhistleL	
+KORG	N1	Drumsample	130 HandClaps	
+KORG	N1	Drumsample	131 SynClaps	
+KORG	N1	Drumsample	132 MetalHitHi	
+KORG	N1	Drumsample	133 MetalHitLo	
+KORG	N1	Drumsample	134 GtScratch	
+KORG	N1	Drumsample	135 GtrSlide	
+KORG	N1	Drumsample	136 GtCutNois1	
+KORG	N1	Drumsample	137 GtCutNois2	
+KORG	N1	Drumsample	138 Chic1	
+KORG	N1	Drumsample	139 Chic2	
+KORG	N1	Drumsample	140 BassSlide	
+KORG	N1	Drumsample	141 StringSlap	
+KORG	N1	Drumsample	142 OrchHit	
+KORG	N1	Drumsample	143 ImpactHitL	
+KORG	N1	Drumsample	144 ImpactHitR	
+KORG	N1	Drumsample	145 RaveHitL	
+KORG	N1	Drumsample	146 RaveHitR	
+KORG	N1	Drumsample	147 PhillyHit	
+KORG	N1	Drumsample	148 BrassFall1	
+KORG	N1	Drumsample	149 BrassFall2	
+KORG	N1	Drumsample	150 BrassFall3	
+KORG	N1	Drumsample	151 BrassFall4	
+KORG	N1	Drumsample	152 Zap1	
+KORG	N1	Drumsample	153 Zap2	
+KORG	N1	Drumsample	154 ScratchHi	
+KORG	N1	Drumsample	155 ScratchLo	
+KORG	N1	Drumsample	156 ScratchDbl	
+KORG	N1	Drumsample	157 Scratcha	
+KORG	N1	Drumsample	158 Scratchb	
+KORG	N1	Drumsample	159 Scratchc	
+KORG	N1	Drumsample	160 Sword	
+KORG	N1	Drumsample	161 Drop	
+KORG	N1	Drumsample	162 BISS	
+KORG	N1	Drumsample	163 BOOFN	
+KORG	N1	Drumsample	164 BOOGETA	
+KORG	N1	Drumsample	165 CHLACK	
+KORG	N1	Drumsample	166 COOSH	
+KORG	N1	Drumsample	167 COUGH	
+KORG	N1	Drumsample	168 ISSH	
+KORG	N1	Drumsample	169 POOM	
+KORG	N1	Drumsample	170 Uhhh!	
+KORG	N1	Drumsample	171 Samurai!	
+KORG	N1	Drumsample	172 Growl1???	
+KORG	N1	Drumsample	173 Monkey1	
+KORG	N1	Drumsample	174 Monkey2	
+KORG	N1	Drumsample	175 Rev.Kick	
+KORG	N1	Drumsample	176 Rev.ConBD	
+KORG	N1	Drumsample	177 Rev.Snare1	
+KORG	N1	Drumsample	178 Rev.Snare2	
+KORG	N1	Drumsample	179 Rev.Snare3	
+KORG	N1	Drumsample	180 Rev.Cymbal	
+KORG	N1	Drumsample	181 Rev.Tom1	
+KORG	N1	Drumsample	182 Rev.Tom2	
+KORG	N1	Drumsample	183 Kalimba1	
+KORG	N1	Drumsample	184 Kalimba2	
+KORG	N1	Drumsample	185 MusicBox1	
+KORG	N1	Drumsample	186 MusicBox2	
+KORG	N1	Drumsample	187 LogDrum1	
+KORG	N1	Drumsample	188 LogDrum2	
+KORG	N1	Drumsample	189 LogDrum3	
+KORG	N1	Drumsample	190 LogDrum4	
+KORG	N1	Drumsample	191 LogDrum5	
+KORG	N1	Drumsample	192 Marimba1	
+KORG	N1	Drumsample	193 Marimba2	
+KORG	N1	Drumsample	194 Marimba3	
+KORG	N1	Drumsample	195 Marimba4	
+KORG	N1	Drumsample	196 Xylofon1	
+KORG	N1	Drumsample	197 Xylofon2	
+KORG	N1	Drumsample	198 Xylofon3	
+KORG	N1	Drumsample	199 Vibe1	
+KORG	N1	Drumsample	200 Vibe2	
+KORG	N1	Drumsample	201 Vibe3	
+KORG	N1	Drumsample	202 Vibe4	
+KORG	N1	Drumsample	203 Celeste	
+KORG	N1	Drumsample	204 Glocken1	
+KORG	N1	Drumsample	205 Glocken2	
+KORG	N1	Drumsample	206 Glocken3	
+KORG	N1	Drumsample	207 BrightBell	
+KORG	N1	Drumsample	208 MetalBell	
+KORG	N1	Drumsample	209 Gamelan1	
+KORG	N1	Drumsample	210 Gamelan2	
+KORG	N1	Drumsample	211 Pole	
+KORG	N1	Drumsample	212 FingCymbal	
+KORG	N1	Drumsample	213 Tubular1	
+KORG	N1	Drumsample	214 Tubular2	
+KORG	N1	Drumsample	215 Tubular3	
+KORG	N1	Drumsample	216 ChurchBell	
+KORG	N1	Drumsample	217 GongHi	
+KORG	N1	Drumsample	218 GongLo	
+KORG	N1	Drumsample	219 MouthHarp1	
+KORG	N1	Drumsample	220 MouthHrp1A	
+KORG	N1	Drumsample	221 MouthHarp2	
+KORG	N1	Drumsample	222 MouthHrp2A	
+KORG	N1	Drumsample	223 Spectrum1	
+KORG	N1	Drumsample	224 Spectrum2	
+KORG	N1	Drumsample	225 Stadium	
+KORG	N1	Drumsample	226 BrushNoise	
+KORG	N1	Drumsample	227 WhiteNoise	
+KORG	N1	Drumsample	228 Jetstar	
+KORG	N1	Drumsample	229 Thing	
+KORG	N1	Drumsample	230 TriRoll	
+KORG	N1	Drumsample	231 Clicker1	
+KORG	N1	Drumsample	232 Clicker2	
+KORG	N1	Drumsample	233 Clicker3	
+KORG	N1	Drumsample	234 CastRoll	
+KORG	N1	Drumsample	235 Lore	
+KORG	N1	Drumsample	236 Waterphone	
+KORG	N1	Drumsample	237 Crickets	
+KORG	N1	Drumsample	238 TronUp	
+KORG	N1	Drumsample	239 FluteFX	
+KORG	N1	Drumsample	240 Flutter	
+KORG	N1	Drumsample	241 HarpUp	
+KORG	N1	Drumsample	242 JungGliss	
+KORG	N1	Drumsample	243 MalletLoop	
+KORG	N1	Drumsample	244 Rain	
+KORG	N1	Drumsample	245 Thunder	
+KORG	N1	Drumsample	246 Wind	
+KORG	N1	Drumsample	247 Seashore	
+KORG	N1	Drumsample	248 SeashoreV	
+KORG	N1	Drumsample	249 Stream	
+KORG	N1	Drumsample	250 Bubble	
+KORG	N1	Drumsample	251 Bird1	
+KORG	N1	Drumsample	252 Bird2	
+KORG	N1	Drumsample	253 Kitty	
+KORG	N1	Drumsample	254 Dog	
+KORG	N1	Drumsample	255 Growl2	
+KORG	N1	Drumsample	256 Gallop	
+KORG	N1	Drumsample	257 Laughing	
+KORG	N1	Drumsample	258 LaughingV	
+KORG	N1	Drumsample	259 Scream	
+KORG	N1	Drumsample	260 Punch	
+KORG	N1	Drumsample	261 HartBeat	
+KORG	N1	Drumsample	262 Footstep1	
+KORG	N1	Drumsample	263 Footstep2	
+KORG	N1	Drumsample	264 Applause1	
+KORG	N1	Drumsample	265 Applause2	
+KORG	N1	Drumsample	266 Telephone1	
+KORG	N1	Drumsample	267 Telephone2	
+KORG	N1	Drumsample	268 DoorCreak	
+KORG	N1	Drumsample	269 DoorSlam	
+KORG	N1	Drumsample	270 CarEngine	
+KORG	N1	Drumsample	271 CarStop	
+KORG	N1	Drumsample	272 CarPass	
+KORG	N1	Drumsample	273 CarCrash	
+KORG	N1	Drumsample	274 GlassBreak	
+KORG	N1	Drumsample	275 Siren	
+KORG	N1	Drumsample	276 Train	
+KORG	N1	Drumsample	277 Helicopter	
+KORG	N1	Drumsample	278 GunShot1	
+KORG	N1	Drumsample	279 GunShot2	
+KORG	N1	Drumsample	280 MachineGun	
+KORG	N1	Drumsample	281 LaserGun	
+KORG	N1	Drumsample	282 Explosion	
+KORG	N1	Drumsample	283 HandDrill	
+KORG	N1	Drumsample	284 Metronome1	
+KORG	N1	Drumsample	285 Metronome2	

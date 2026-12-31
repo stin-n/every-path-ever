@@ -894,6 +894,593 @@ KORG	TR 61	Programs -> Bank D	D124 Spanish Guitar
 KORG	TR 61	Programs -> Bank D	D125 Motion Ocean !	
 KORG	TR 61	Programs -> Bank D	D126 AltoSax1 Growl-Y	
 KORG	TR 61	Programs -> Bank D	D127 Init.Program	
+KORG	TR 61	Programs -> Bank G	G001 Acoustic Piano	
+KORG	TR 61	Programs -> Bank G	G002 Bright Piano	
+KORG	TR 61	Programs -> Bank G	G003 El.Grand Piano	
+KORG	TR 61	Programs -> Bank G	G004 Honkey-Tonk	
+KORG	TR 61	Programs -> Bank G	G005 Electric Piano 1	
+KORG	TR 61	Programs -> Bank G	G006 Electric Piano 2	
+KORG	TR 61	Programs -> Bank G	G007 Harpsichord	
+KORG	TR 61	Programs -> Bank G	G008 Clavi.	
+KORG	TR 61	Programs -> Bank G	G009 Celesta	
+KORG	TR 61	Programs -> Bank G	G010 Glockenspiel	
+KORG	TR 61	Programs -> Bank G	G011 Music Box	
+KORG	TR 61	Programs -> Bank G	G012 Vibraphone	
+KORG	TR 61	Programs -> Bank G	G013 Marimba	
+KORG	TR 61	Programs -> Bank G	G014 Xylophone	
+KORG	TR 61	Programs -> Bank G	G015 Tubular Bells	
+KORG	TR 61	Programs -> Bank G	G016 Santur	
+KORG	TR 61	Programs -> Bank G	G017 Drawbar Organ 1	
+KORG	TR 61	Programs -> Bank G	G018 PercussiveOrgan1	
+KORG	TR 61	Programs -> Bank G	G019 Rock Organ	
+KORG	TR 61	Programs -> Bank G	G020 Church Organ	
+KORG	TR 61	Programs -> Bank G	G021 Reed Organ	
+KORG	TR 61	Programs -> Bank G	G022 Accordion 1	
+KORG	TR 61	Programs -> Bank G	G023 Harmonica	
+KORG	TR 61	Programs -> Bank G	G024 Bandoneon	
+KORG	TR 61	Programs -> Bank G	G025 Nylon Guitar 1	
+KORG	TR 61	Programs -> Bank G	G026 Steel Guitar	
+KORG	TR 61	Programs -> Bank G	G027 Jazz Guitar	
+KORG	TR 61	Programs -> Bank G	G028 Clean Guitar	
+KORG	TR 61	Programs -> Bank G	G029 Muted Guitar	
+KORG	TR 61	Programs -> Bank G	G030 Overdrive Guitar	
+KORG	TR 61	Programs -> Bank G	G031 DistortionGuitar	
+KORG	TR 61	Programs -> Bank G	G032 Guitar Harmonics	
+KORG	TR 61	Programs -> Bank G	G033 Acoustic Bass	
+KORG	TR 61	Programs -> Bank G	G034 Fingered Bass	
+KORG	TR 61	Programs -> Bank G	G035 Picked Bass	
+KORG	TR 61	Programs -> Bank G	G036 Fretless Bass	
+KORG	TR 61	Programs -> Bank G	G037 Slap Bass 1	
+KORG	TR 61	Programs -> Bank G	G038 Slap Bass 2	
+KORG	TR 61	Programs -> Bank G	G039 Synth Bass 1	
+KORG	TR 61	Programs -> Bank G	G040 Synth Bass 2	
+KORG	TR 61	Programs -> Bank G	G041 Violin	
+KORG	TR 61	Programs -> Bank G	G042 Viola	
+KORG	TR 61	Programs -> Bank G	G043 Cello	
+KORG	TR 61	Programs -> Bank G	G044 Contrabass	
+KORG	TR 61	Programs -> Bank G	G045 Tremolo Strings	
+KORG	TR 61	Programs -> Bank G	G046 Pizzicato Str.	
+KORG	TR 61	Programs -> Bank G	G047 Orchestral Harp	
+KORG	TR 61	Programs -> Bank G	G048 Timpani	
+KORG	TR 61	Programs -> Bank G	G049 Strings	
+KORG	TR 61	Programs -> Bank G	G050 Slow Strings	
+KORG	TR 61	Programs -> Bank G	G051 Synth Strings 1	
+KORG	TR 61	Programs -> Bank G	G052 Synth Strings 2	
+KORG	TR 61	Programs -> Bank G	G053 Choir Aahs 1	
+KORG	TR 61	Programs -> Bank G	G054 Voice Oohs	
+KORG	TR 61	Programs -> Bank G	G055 Synth Vox	
+KORG	TR 61	Programs -> Bank G	G056 Orchestra Hit	
+KORG	TR 61	Programs -> Bank G	G057 Trumpet	
+KORG	TR 61	Programs -> Bank G	G058 Trombone 1	
+KORG	TR 61	Programs -> Bank G	G059 Tuba	
+KORG	TR 61	Programs -> Bank G	G060 Muted Trumpet 1	
+KORG	TR 61	Programs -> Bank G	G061 French Horn	
+KORG	TR 61	Programs -> Bank G	G062 Brass Section 1	
+KORG	TR 61	Programs -> Bank G	G063 Synth Brass 1	
+KORG	TR 61	Programs -> Bank G	G064 Synth Brass 2	
+KORG	TR 61	Programs -> Bank G	G065 Soprano Sax	
+KORG	TR 61	Programs -> Bank G	G066 Alto Sax	
+KORG	TR 61	Programs -> Bank G	G067 Tenor Sax	
+KORG	TR 61	Programs -> Bank G	G068 Baritone Sax	
+KORG	TR 61	Programs -> Bank G	G069 Oboe	
+KORG	TR 61	Programs -> Bank G	G070 English Horn	
+KORG	TR 61	Programs -> Bank G	G071 Bassoon	
+KORG	TR 61	Programs -> Bank G	G072 Clarinet	
+KORG	TR 61	Programs -> Bank G	G073 Piccolo	
+KORG	TR 61	Programs -> Bank G	G074 Flute	
+KORG	TR 61	Programs -> Bank G	G075 Recorder	
+KORG	TR 61	Programs -> Bank G	G076 Pan Flute	
+KORG	TR 61	Programs -> Bank G	G077 Blown Bottle	
+KORG	TR 61	Programs -> Bank G	G078 Shakuhachi	
+KORG	TR 61	Programs -> Bank G	G079 Whistle	
+KORG	TR 61	Programs -> Bank G	G080 Ocarina	
+KORG	TR 61	Programs -> Bank G	G081 Detuned Square	
+KORG	TR 61	Programs -> Bank G	G082 Detuned Sawtooth	
+KORG	TR 61	Programs -> Bank G	G083 Synth Calliope	
+KORG	TR 61	Programs -> Bank G	G084 Chiff Lead	
+KORG	TR 61	Programs -> Bank G	G085 Charang	
+KORG	TR 61	Programs -> Bank G	G086 Air Voice	
+KORG	TR 61	Programs -> Bank G	G087 5th Sawtooth	
+KORG	TR 61	Programs -> Bank G	G088 Bass & Lead	
+KORG	TR 61	Programs -> Bank G	G089 Fantasia	
+KORG	TR 61	Programs -> Bank G	G090 Warm Pad	
+KORG	TR 61	Programs -> Bank G	G091 Polyphonic Synth	
+KORG	TR 61	Programs -> Bank G	G092 Space Voice	
+KORG	TR 61	Programs -> Bank G	G093 Bowed Glass	
+KORG	TR 61	Programs -> Bank G	G094 Metallic Pad	
+KORG	TR 61	Programs -> Bank G	G095 Halo Pad	
+KORG	TR 61	Programs -> Bank G	G096 Sweep Pad	
+KORG	TR 61	Programs -> Bank G	G097 Ice Rain	
+KORG	TR 61	Programs -> Bank G	G098 Sound Track	
+KORG	TR 61	Programs -> Bank G	G099 Crystal	
+KORG	TR 61	Programs -> Bank G	G100 Atmosphere	
+KORG	TR 61	Programs -> Bank G	G101 Brightness	
+KORG	TR 61	Programs -> Bank G	G102 Goblins	
+KORG	TR 61	Programs -> Bank G	G103 Echo Drops	
+KORG	TR 61	Programs -> Bank G	G104 Star Theme	
+KORG	TR 61	Programs -> Bank G	G105 Sitar 1	
+KORG	TR 61	Programs -> Bank G	G106 Banjo	
+KORG	TR 61	Programs -> Bank G	G107 Shamisen	
+KORG	TR 61	Programs -> Bank G	G108 Koto	
+KORG	TR 61	Programs -> Bank G	G109 Kalimba	
+KORG	TR 61	Programs -> Bank G	G110 Bagpipe	
+KORG	TR 61	Programs -> Bank G	G111 Fiddle	
+KORG	TR 61	Programs -> Bank G	G112 Shanai	
+KORG	TR 61	Programs -> Bank G	G113 Tinkle Bell	
+KORG	TR 61	Programs -> Bank G	G114 Agogo	
+KORG	TR 61	Programs -> Bank G	G115 Steel Drums	
+KORG	TR 61	Programs -> Bank G	G116 Woodblock	
+KORG	TR 61	Programs -> Bank G	G117 Taiko	
+KORG	TR 61	Programs -> Bank G	G118 Melodic Tom 1	
+KORG	TR 61	Programs -> Bank G	G119 Synth Drum	
+KORG	TR 61	Programs -> Bank G	G120 Reverse Cymbal	
+KORG	TR 61	Programs -> Bank G	G121 Gtr.Fret Noise	
+KORG	TR 61	Programs -> Bank G	G122 Breath Noise	
+KORG	TR 61	Programs -> Bank G	G123 Seashore	
+KORG	TR 61	Programs -> Bank G	G124 Bird Tweet 1	
+KORG	TR 61	Programs -> Bank G	G125 Telephone Ring 1	
+KORG	TR 61	Programs -> Bank G	G126 Helicopter	
+KORG	TR 61	Programs -> Bank G	G127 Applause	
+KORG	TR 61	Programs -> Bank G	G128 Gun Shot	
+KORG	TR 61	Programs -> Bank g(d)	g(d)001 STANDARD Kit	
+KORG	TR 61	Programs -> Bank g(d)	g(d)009 ROOM Kit	
+KORG	TR 61	Programs -> Bank g(d)	g(d)017 POWER Kit	
+KORG	TR 61	Programs -> Bank g(d)	g(d)025 ELECTRONIC Kit	
+KORG	TR 61	Programs -> Bank g(d)	g(d)026 ANALOG Kit	
+KORG	TR 61	Programs -> Bank g(d)	g(d)033 JAZZ Kit	
+KORG	TR 61	Programs -> Bank g(d)	g(d)041 BRUSH Kit	
+KORG	TR 61	Programs -> Bank g(d)	g(d)049 ORCHESTRA Kit	
+KORG	TR 61	Programs -> Bank g(d)	g(d)057 SFX Kit	
+KORG	TR 61	Drum Kits	00(INT) Standard Kit 1	
+KORG	TR 61	Drum Kits	01(INT) Standard Kit 2	
+KORG	TR 61	Drum Kits	02(INT) Processed Kit	
+KORG	TR 61	Drum Kits	03(INT) Jazz/Brush Kit	
+KORG	TR 61	Drum Kits	04(INT) House Kit	
+KORG	TR 61	Drum Kits	05(INT) Tricky Kit	
+KORG	TR 61	Drum Kits	06(INT) Drum'n'Bass Kit	
+KORG	TR 61	Drum Kits	07(INT) Hip Hop Kit	
+KORG	TR 61	Drum Kits	08(INT) Psycho Kit	
+KORG	TR 61	Drum Kits	09(INT) Percussion Kit	
+KORG	TR 61	Drum Kits	10(INT) Orchestra&Ethnic	
+KORG	TR 61	Drum Kits	11(INT) Cymbals Catalog	
+KORG	TR 61	Drum Kits	12(INT) BD&SD Catalog 1	
+KORG	TR 61	Drum Kits	13(INT) BD&SD Catalog 2	
+KORG	TR 61	Drum Kits	14(INT) 01/W Total Kit	
+KORG	TR 61	Drum Kits	15(INT) Trance/GarageKit	
+KORG	TR 61	Drum Kits	24(GM) STANDARD	
+KORG	TR 61	Drum Kits	25(GM) ROOM	
+KORG	TR 61	Drum Kits	26(GM) POWER	
+KORG	TR 61	Drum Kits	27(GM) ELECTRONIC	
+KORG	TR 61	Drum Kits	28(GM) ANALOG	
+KORG	TR 61	Drum Kits	29(GM) JAZZ	
+KORG	TR 61	Drum Kits	30(GM) BRUSH	
+KORG	TR 61	Drum Kits	31(GM) ORCHESTRA	
+KORG	TR 61	Drum Kits	32(GM) SFX	
+KORG	TR 61	Multisamples -> ROM	000 A.Piano	
+KORG	TR 61	Multisamples -> ROM	001 A.Piano-M1	
+KORG	TR 61	Multisamples -> ROM	002 E.Grand Piano	
+KORG	TR 61	Multisamples -> ROM	003 E.P.-FM 1	
+KORG	TR 61	Multisamples -> ROM	004 E.P.-FM 1 LP	
+KORG	TR 61	Multisamples -> ROM	005 E.P.-FM 2	
+KORG	TR 61	Multisamples -> ROM	006 E.P.-FM 3	
+KORG	TR 61	Multisamples -> ROM	007 E.P.-FM 3 LP	
+KORG	TR 61	Multisamples -> ROM	008 E.P.-Dyno Soft	
+KORG	TR 61	Multisamples -> ROM	009 E.P.-Dyno Sft LP	
+KORG	TR 61	Multisamples -> ROM	010 E.P.-Dyno Medium	
+KORG	TR 61	Multisamples -> ROM	011 E.P.-Dyno Med LP	
+KORG	TR 61	Multisamples -> ROM	012 E.P.-Stage Soft	
+KORG	TR 61	Multisamples -> ROM	013 E.P.-Sta Soft LP	
+KORG	TR 61	Multisamples -> ROM	014 E.P.-Stage Hard	
+KORG	TR 61	Multisamples -> ROM	015 E.P.-Sta Hard LP	
+KORG	TR 61	Multisamples -> ROM	016 E.P.-Wurly	
+KORG	TR 61	Multisamples -> ROM	017 E.P.-Wurly LP	
+KORG	TR 61	Multisamples -> ROM	018 E.P. Pad 1	
+KORG	TR 61	Multisamples -> ROM	019 E.P. Pad 1 LP	
+KORG	TR 61	Multisamples -> ROM	020 E.P. Pad 2	
+KORG	TR 61	Multisamples -> ROM	021 E.P. Pad 3	
+KORG	TR 61	Multisamples -> ROM	022 E.P. Pad 3 LP	
+KORG	TR 61	Multisamples -> ROM	023 Clav 1	
+KORG	TR 61	Multisamples -> ROM	024 Harpsichord-Sngl	
+KORG	TR 61	Multisamples -> ROM	025 E.Organ-Perc 1	
+KORG	TR 61	Multisamples -> ROM	026 E.Organ-Perc 2	
+KORG	TR 61	Multisamples -> ROM	027 E.Organ-Perc 3	
+KORG	TR 61	Multisamples -> ROM	028 E.Organ-2' Perc	
+KORG	TR 61	Multisamples -> ROM	029 E.Organ-M1 1	
+KORG	TR 61	Multisamples -> ROM	030 E.Organ-M1 2	
+KORG	TR 61	Multisamples -> ROM	031 E.Organ-N1 5	
+KORG	TR 61	Multisamples -> ROM	032 E.Organ-N1 3	
+KORG	TR 61	Multisamples -> ROM	033 E.Organ-N1 3 LP	
+KORG	TR 61	Multisamples -> ROM	034 E.Organ-Jazz 1TR	
+KORG	TR 61	Multisamples -> ROM	035 E.Organ-Jazz 3TR	
+KORG	TR 61	Multisamples -> ROM	036 E.Organ-Perc 3rd	
+KORG	TR 61	Multisamples -> ROM	037 E.Organ-Vox	
+KORG	TR 61	Multisamples -> ROM	038 E.Organ-Vox 1TR	
+KORG	TR 61	Multisamples -> ROM	039 E.Organ-Vox 2TR	
+KORG	TR 61	Multisamples -> ROM	040 E.Organ-Vox 3TR	
+KORG	TR 61	Multisamples -> ROM	041 E.Organ-Soft	
+KORG	TR 61	Multisamples -> ROM	042 E.Organ-Full	
+KORG	TR 61	Multisamples -> ROM	043 E.Organ-Dist	
+KORG	TR 61	Multisamples -> ROM	044 Positive 1	
+KORG	TR 61	Multisamples -> ROM	045 Positive 2	
+KORG	TR 61	Multisamples -> ROM	046 Pipe-Mixture 1	
+KORG	TR 61	Multisamples -> ROM	047 Pipe-Mixture 2	
+KORG	TR 61	Multisamples -> ROM	048 Pipe-Reed	
+KORG	TR 61	Multisamples -> ROM	049 Pipe-Full	
+KORG	TR 61	Multisamples -> ROM	050 Kalimba	
+KORG	TR 61	Multisamples -> ROM	051 Kalimba-Mute	
+KORG	TR 61	Multisamples -> ROM	052 Kalimba N1	
+KORG	TR 61	Multisamples -> ROM	053 Music Box 1	
+KORG	TR 61	Multisamples -> ROM	054 Music Box 1 LP	
+KORG	TR 61	Multisamples -> ROM	055 Music Box 2	
+KORG	TR 61	Multisamples -> ROM	056 Music Box 2 LP	
+KORG	TR 61	Multisamples -> ROM	057 Marimba	
+KORG	TR 61	Multisamples -> ROM	058 Marimba LP	
+KORG	TR 61	Multisamples -> ROM	059 Xylophone	
+KORG	TR 61	Multisamples -> ROM	060 Vibraphone	
+KORG	TR 61	Multisamples -> ROM	061 Vibraphone LP	
+KORG	TR 61	Multisamples -> ROM	062 Celesta	
+KORG	TR 61	Multisamples -> ROM	063 Celesta LP	
+KORG	TR 61	Multisamples -> ROM	064 Glockenspiel	
+KORG	TR 61	Multisamples -> ROM	065 Glockenspiel LP	
+KORG	TR 61	Multisamples -> ROM	066 Tubular Bell	
+KORG	TR 61	Multisamples -> ROM	067 Log Drum	
+KORG	TR 61	Multisamples -> ROM	068 Steel Drum	
+KORG	TR 61	Multisamples -> ROM	069 Steel Drum LP	
+KORG	TR 61	Multisamples -> ROM	070 Gamelan	
+KORG	TR 61	Multisamples -> ROM	071 Metal FM Bell	
+KORG	TR 61	Multisamples -> ROM	072 FM Bell	
+KORG	TR 61	Multisamples -> ROM	073 FM Glass Bell	
+KORG	TR 61	Multisamples -> ROM	074 Ensemble Bell	
+KORG	TR 61	Multisamples -> ROM	075 Flute	
+KORG	TR 61	Multisamples -> ROM	076 Piccolo	
+KORG	TR 61	Multisamples -> ROM	077 Pan Flute	
+KORG	TR 61	Multisamples -> ROM	078 Shakuhachi	
+KORG	TR 61	Multisamples -> ROM	079 Shakuhachi-Atk	
+KORG	TR 61	Multisamples -> ROM	080 Bottle	
+KORG	TR 61	Multisamples -> ROM	081 Recorder	
+KORG	TR 61	Multisamples -> ROM	082 Ocarina	
+KORG	TR 61	Multisamples -> ROM	083 Clarinet	
+KORG	TR 61	Multisamples -> ROM	084 DoubleReed	
+KORG	TR 61	Multisamples -> ROM	085 Oboe	
+KORG	TR 61	Multisamples -> ROM	086 English Horn	
+KORG	TR 61	Multisamples -> ROM	087 Bassoon	
+KORG	TR 61	Multisamples -> ROM	088 Baritone Sax-T1	
+KORG	TR 61	Multisamples -> ROM	089 Baritone Sax	
+KORG	TR 61	Multisamples -> ROM	090 Tenor Sax-M1	
+KORG	TR 61	Multisamples -> ROM	091 TenorSax-Medium	
+KORG	TR 61	Multisamples -> ROM	092 Alto Sax-01/W	
+KORG	TR 61	Multisamples -> ROM	093 Alto Sax-Soft	
+KORG	TR 61	Multisamples -> ROM	094 SopranoSax-Soft	
+KORG	TR 61	Multisamples -> ROM	095 Musette	
+KORG	TR 61	Multisamples -> ROM	096 Musette LP	
+KORG	TR 61	Multisamples -> ROM	097 Accordion	
+KORG	TR 61	Multisamples -> ROM	098 Harmonica	
+KORG	TR 61	Multisamples -> ROM	099 Bagpipe	
+KORG	TR 61	Multisamples -> ROM	100 F.Horn-T1	
+KORG	TR 61	Multisamples -> ROM	101 French HornEns.	
+KORG	TR 61	Multisamples -> ROM	102 Flugel Horn	
+KORG	TR 61	Multisamples -> ROM	103 Tuba	
+KORG	TR 61	Multisamples -> ROM	104 Trombone-Soft	
+KORG	TR 61	Multisamples -> ROM	105 Trombone-Bright	
+KORG	TR 61	Multisamples -> ROM	106 Trumpet-Medium	
+KORG	TR 61	Multisamples -> ROM	107 Trumpet-Muted	
+KORG	TR 61	Multisamples -> ROM	108 Brass Ens-Sharp	
+KORG	TR 61	Multisamples -> ROM	109 Brass Ens-1	
+KORG	TR 61	Multisamples -> ROM	110 Brass Ens-1 LP	
+KORG	TR 61	Multisamples -> ROM	111 Brass Ens-2	
+KORG	TR 61	Multisamples -> ROM	112 Brass Ens-2 LP	
+KORG	TR 61	Multisamples -> ROM	113 Voice-Choir	
+KORG	TR 61	Multisamples -> ROM	114 Voice-Choir REV	
+KORG	TR 61	Multisamples -> ROM	115 Voice-Pop Ooh	
+KORG	TR 61	Multisamples -> ROM	116 Voice-PopOoh REV	
+KORG	TR 61	Multisamples -> ROM	117 Voice-Pop Ah	
+KORG	TR 61	Multisamples -> ROM	118 Voice-Pop Ah REV	
+KORG	TR 61	Multisamples -> ROM	119 Voice-Doo	
+KORG	TR 61	Multisamples -> ROM	120 Voice-Doo LP	
+KORG	TR 61	Multisamples -> ROM	121 Voice Wave 1	
+KORG	TR 61	Multisamples -> ROM	122 Voice Wave 2	
+KORG	TR 61	Multisamples -> ROM	123 String Ens.	
+KORG	TR 61	Multisamples -> ROM	124 String Ens. REV	
+KORG	TR 61	Multisamples -> ROM	125 Pizzicato Ens.	
+KORG	TR 61	Multisamples -> ROM	126 Violin	
+KORG	TR 61	Multisamples -> ROM	127 Viola	
+KORG	TR 61	Multisamples -> ROM	128 Cello&Contrabass	
+KORG	TR 61	Multisamples -> ROM	129 String Quartet 1	
+KORG	TR 61	Multisamples -> ROM	130 String Quartet 2	
+KORG	TR 61	Multisamples -> ROM	131 String Qurt2 REV	
+KORG	TR 61	Multisamples -> ROM	132 Pizzicato	
+KORG	TR 61	Multisamples -> ROM	133 A.Guitar-Nylon	
+KORG	TR 61	Multisamples -> ROM	134 A.Guitar-Finger	
+KORG	TR 61	Multisamples -> ROM	135 A.Guitar-Pick	
+KORG	TR 61	Multisamples -> ROM	136 A.Gtr-Harmonics	
+KORG	TR 61	Multisamples -> ROM	137 Clean Gtr 1-Stra	
+KORG	TR 61	Multisamples -> ROM	138 Clean Gtr 2-Stra	
+KORG	TR 61	Multisamples -> ROM	139 Clean Gtr 3-Tele	
+KORG	TR 61	Multisamples -> ROM	140 Clean Gtr-Mute 1	
+KORG	TR 61	Multisamples -> ROM	141 Clean Gtr-Mute 2	
+KORG	TR 61	Multisamples -> ROM	142 Funky Gtr 1-Stra	
+KORG	TR 61	Multisamples -> ROM	143 Funky Gtr 2-Stra	
+KORG	TR 61	Multisamples -> ROM	144 Jazz Guitar	
+KORG	TR 61	Multisamples -> ROM	145 Pedal Steel Gtr.	
+KORG	TR 61	Multisamples -> ROM	146 E.Gtr-Harmonics	
+KORG	TR 61	Multisamples -> ROM	147 OverDrive Guitar	
+KORG	TR 61	Multisamples -> ROM	148 Dist. Guitar 1	
+KORG	TR 61	Multisamples -> ROM	149 Dist. Guitar 2	
+KORG	TR 61	Multisamples -> ROM	150 Dist.Gtr-Harmo	
+KORG	TR 61	Multisamples -> ROM	151 Dist.Gtr-Mute	
+KORG	TR 61	Multisamples -> ROM	152 Power Chord	
+KORG	TR 61	Multisamples -> ROM	153 Fret Noise	
+KORG	TR 61	Multisamples -> ROM	154 A.Bass 1	
+KORG	TR 61	Multisamples -> ROM	155 A.Bass 2	
+KORG	TR 61	Multisamples -> ROM	156 A.Bass 2 LP	
+KORG	TR 61	Multisamples -> ROM	157 FingerBass-Clear	
+KORG	TR 61	Multisamples -> ROM	158 Finger Bass 1	
+KORG	TR 61	Multisamples -> ROM	159 Finger Bass 1 LP	
+KORG	TR 61	Multisamples -> ROM	160 Finger Bass 2	
+KORG	TR 61	Multisamples -> ROM	161 Finger Bass 2 LP	
+KORG	TR 61	Multisamples -> ROM	162 Pick Bass-M1	
+KORG	TR 61	Multisamples -> ROM	163 Pick Bass-Hard	
+KORG	TR 61	Multisamples -> ROM	164 Pick Bass	
+KORG	TR 61	Multisamples -> ROM	165 Pick Bass LP	
+KORG	TR 61	Multisamples -> ROM	166 SlapBass-ThumbJB	
+KORG	TR 61	Multisamples -> ROM	167 SlapBass-Thumb 1	
+KORG	TR 61	Multisamples -> ROM	168 SlapBass-Thum1LP	
+KORG	TR 61	Multisamples -> ROM	169 SlapBass-Thumb 2	
+KORG	TR 61	Multisamples -> ROM	170 SlapBass-Thum2LP	
+KORG	TR 61	Multisamples -> ROM	171 SlapBass-Pull JB	
+KORG	TR 61	Multisamples -> ROM	172 SlapBass-Pull	
+KORG	TR 61	Multisamples -> ROM	173 SlapBass-Mute	
+KORG	TR 61	Multisamples -> ROM	174 SlapBass-Mute LP	
+KORG	TR 61	Multisamples -> ROM	175 SlapBass-M1	
+KORG	TR 61	Multisamples -> ROM	176 Fretless Bass	
+KORG	TR 61	Multisamples -> ROM	177 Fretless Bass-M1	
+KORG	TR 61	Multisamples -> ROM	178 Bass Harmonics	
+KORG	TR 61	Multisamples -> ROM	179 Bass Harmo LP	
+KORG	TR 61	Multisamples -> ROM	180 Sitar	
+KORG	TR 61	Multisamples -> ROM	181 Sitar&Tambura	
+KORG	TR 61	Multisamples -> ROM	182 Sitar&Tambura LP	
+KORG	TR 61	Multisamples -> ROM	183 Santur	
+KORG	TR 61	Multisamples -> ROM	184 Santur LP	
+KORG	TR 61	Multisamples -> ROM	185 Mandolin	
+KORG	TR 61	Multisamples -> ROM	186 Mandolin LP	
+KORG	TR 61	Multisamples -> ROM	187 Banjo	
+KORG	TR 61	Multisamples -> ROM	188 Banjo LP	
+KORG	TR 61	Multisamples -> ROM	189 Shamisen	
+KORG	TR 61	Multisamples -> ROM	190 Koto	
+KORG	TR 61	Multisamples -> ROM	191 Harp	
+KORG	TR 61	Multisamples -> ROM	192 Harp LP	
+KORG	TR 61	Multisamples -> ROM	193 Harp-Glissando	
+KORG	TR 61	Multisamples -> ROM	194 Harp-Gliss REV	
+KORG	TR 61	Multisamples -> ROM	195 Sine Pop Bass	
+KORG	TR 61	Multisamples -> ROM	196 Syn Bass-Reso 1	
+KORG	TR 61	Multisamples -> ROM	197 Syn Bass-Reso 2	
+KORG	TR 61	Multisamples -> ROM	198 Syn Bass-Dirty	
+KORG	TR 61	Multisamples -> ROM	199 Syn Bass-FM 1	
+KORG	TR 61	Multisamples -> ROM	200 Syn Bass-FM 1 LP	
+KORG	TR 61	Multisamples -> ROM	201 Syn Bass-FM 2	
+KORG	TR 61	Multisamples -> ROM	202 Syn Bass-FM 2 LP	
+KORG	TR 61	Multisamples -> ROM	203 Syn Bass-TB	
+KORG	TR 61	Multisamples -> ROM	204 Syn Bass-RBSaw	
+KORG	TR 61	Multisamples -> ROM	205 Syn Bass-RBSqr	
+KORG	TR 61	Multisamples -> ROM	206 Sync	
+KORG	TR 61	Multisamples -> ROM	207 ChromRes	
+KORG	TR 61	Multisamples -> ROM	208 Syn-Pop	
+KORG	TR 61	Multisamples -> ROM	209 Detuned-Super	
+KORG	TR 61	Multisamples -> ROM	210 Detuned-SuperREV	
+KORG	TR 61	Multisamples -> ROM	211 Detuned-Super 2	
+KORG	TR 61	Multisamples -> ROM	212 Detun-Super2 REV	
+KORG	TR 61	Multisamples -> ROM	213 Detuned-PWM	
+KORG	TR 61	Multisamples -> ROM	214 Detuned-PWM REV	
+KORG	TR 61	Multisamples -> ROM	215 Analog Strings 1	
+KORG	TR 61	Multisamples -> ROM	216 AnaStrings 1 REV	
+KORG	TR 61	Multisamples -> ROM	217 Analog Strings 2	
+KORG	TR 61	Multisamples -> ROM	218 AnaStrings 2 REV	
+KORG	TR 61	Multisamples -> ROM	219 White Pad	
+KORG	TR 61	Multisamples -> ROM	220 White Pad REV	
+KORG	TR 61	Multisamples -> ROM	221 Glass Vox	
+KORG	TR 61	Multisamples -> ROM	222 Glass Vox REV	
+KORG	TR 61	Multisamples -> ROM	223 Syn-Air Vox	
+KORG	TR 61	Multisamples -> ROM	224 Syn-Air Vox REV	
+KORG	TR 61	Multisamples -> ROM	225 Syn-Ghostly	
+KORG	TR 61	Multisamples -> ROM	226 Syn-Ghostly REV	
+KORG	TR 61	Multisamples -> ROM	227 Syn-Air Pad	
+KORG	TR 61	Multisamples -> ROM	228 Syn-Air Pad REV	
+KORG	TR 61	Multisamples -> ROM	229 Syn-Flute Pad	
+KORG	TR 61	Multisamples -> ROM	230 Syn-FlutePad REV	
+KORG	TR 61	Multisamples -> ROM	231 Syn-DreamStrings	
+KORG	TR 61	Multisamples -> ROM	232 Syn-DreamStr REV	
+KORG	TR 61	Multisamples -> ROM	233 Syn-Golithan	
+KORG	TR 61	Multisamples -> ROM	234 Syn-Golithan REV	
+KORG	TR 61	Multisamples -> ROM	235 Syn-Air Vortex	
+KORG	TR 61	Multisamples -> ROM	236 Syn-AirVortexREV	
+KORG	TR 61	Multisamples -> ROM	237 Syn-FX01Z	
+KORG	TR 61	Multisamples -> ROM	238 Syn-FX01Z REV	
+KORG	TR 61	Multisamples -> ROM	239 Syn-Palawan	
+KORG	TR 61	Multisamples -> ROM	240 Syn-Palawan REV	
+KORG	TR 61	Multisamples -> ROM	241 WaveSweep	
+KORG	TR 61	Multisamples -> ROM	242 WaveSweepA	
+KORG	TR 61	Multisamples -> ROM	243 WaveSweepA REV	
+KORG	TR 61	Multisamples -> ROM	244 WaveSweepB	
+KORG	TR 61	Multisamples -> ROM	245 Syn-Clicker	
+KORG	TR 61	Multisamples -> ROM	246 Syn-Clicker REV	
+KORG	TR 61	Multisamples -> ROM	247 Xylo-Spectrum	
+KORG	TR 61	Multisamples -> ROM	248 Cricket Spectrum	
+KORG	TR 61	Multisamples -> ROM	249 Syn-FX07Z	
+KORG	TR 61	Multisamples -> ROM	250 Swish Terra	
+KORG	TR 61	Multisamples -> ROM	251 Noise	
+KORG	TR 61	Multisamples -> ROM	252 Noise Spectrum 1	
+KORG	TR 61	Multisamples -> ROM	253 Noise Spectrum 2	
+KORG	TR 61	Multisamples -> ROM	254 Space Lore	
+KORG	TR 61	Multisamples -> ROM	255 Space Lore REV	
+KORG	TR 61	Multisamples -> ROM	256 Telephone Ring	
+KORG	TR 61	Multisamples -> ROM	257 Tele Ring REV	
+KORG	TR 61	Multisamples -> ROM	258 Syn-FX02Z	
+KORG	TR 61	Multisamples -> ROM	259 Syn-FX02Z REV	
+KORG	TR 61	Multisamples -> ROM	260 Pole	
+KORG	TR 61	Multisamples -> ROM	261 Pole LP	
+KORG	TR 61	Multisamples -> ROM	262 Gamelan Wave	
+KORG	TR 61	Multisamples -> ROM	263 Saw	
+KORG	TR 61	Multisamples -> ROM	264 Saw-MG3	
+KORG	TR 61	Multisamples -> ROM	265 Saw-Chroma	
+KORG	TR 61	Multisamples -> ROM	266 Pulse-02%	
+KORG	TR 61	Multisamples -> ROM	267 Pulse-05%	
+KORG	TR 61	Multisamples -> ROM	268 Pulse-08%	
+KORG	TR 61	Multisamples -> ROM	269 Pulse-16%	
+KORG	TR 61	Multisamples -> ROM	270 Pulse-33%	
+KORG	TR 61	Multisamples -> ROM	271 Pulse-40%	
+KORG	TR 61	Multisamples -> ROM	272 Square	
+KORG	TR 61	Multisamples -> ROM	273 Sqr-mMG	
+KORG	TR 61	Multisamples -> ROM	274 Square-JP	
+KORG	TR 61	Multisamples -> ROM	275 Triangle-MG3	
+KORG	TR 61	Multisamples -> ROM	276 Ramp	
+KORG	TR 61	Multisamples -> ROM	277 Ramp-mMG	
+KORG	TR 61	Multisamples -> ROM	278 Sine	
+KORG	TR 61	Multisamples -> ROM	279 Sine-JP	
+KORG	TR 61	Multisamples -> ROM	280 DWGS-Syn Sine 1	
+KORG	TR 61	Multisamples -> ROM	281 DWGS-Syn Sine 2	
+KORG	TR 61	Multisamples -> ROM	282 DWGS-E.P.1	
+KORG	TR 61	Multisamples -> ROM	283 DWGS-E.P.2	
+KORG	TR 61	Multisamples -> ROM	284 DWGS-E.P.3	
+KORG	TR 61	Multisamples -> ROM	285 DWGS-E.P.4	
+KORG	TR 61	Multisamples -> ROM	286 DWGS-E.P.5	
+KORG	TR 61	Multisamples -> ROM	287 DWGS-Organ 1	
+KORG	TR 61	Multisamples -> ROM	288 DWGS-Organ 2	
+KORG	TR 61	Multisamples -> ROM	289 DWGS-Organ 3	
+KORG	TR 61	Multisamples -> ROM	290 DWGS-Organ 4	
+KORG	TR 61	Multisamples -> ROM	291 DWGS-Organ 5	
+KORG	TR 61	Multisamples -> ROM	292 DWGS-Accordion	
+KORG	TR 61	Multisamples -> ROM	293 DWGS Guitar 1	
+KORG	TR 61	Multisamples -> ROM	294 DWGS-Guitar 2	
+KORG	TR 61	Multisamples -> ROM	295 DWGS-Bell 1	
+KORG	TR 61	Multisamples -> ROM	296 DWGS-Bell 2	
+KORG	TR 61	Multisamples -> ROM	297 DWGS-Bell 3	
+KORG	TR 61	Multisamples -> ROM	298 DWGS-Bell 4	
+KORG	TR 61	Multisamples -> ROM	299 DWGS-Clav 1	
+KORG	TR 61	Multisamples -> ROM	300 DWGS-Clav 2	
+KORG	TR 61	Multisamples -> ROM	301 DWGS-Clav 3	
+KORG	TR 61	Multisamples -> ROM	302 DWGS-Digi 1	
+KORG	TR 61	Multisamples -> ROM	303 DWGS-Digi 2	
+KORG	TR 61	Multisamples -> ROM	304 DWGS-Digi 3	
+KORG	TR 61	Multisamples -> ROM	305 DWGS-Wire 1	
+KORG	TR 61	Multisamples -> ROM	306 DWGS-Wire 2	
+KORG	TR 61	Multisamples -> ROM	307 DWGS-Sync 1	
+KORG	TR 61	Multisamples -> ROM	308 DWGS-Sync 2	
+KORG	TR 61	Multisamples -> ROM	309 DWGS-Sync 3	
+KORG	TR 61	Multisamples -> ROM	310 Orchestra Hit	
+KORG	TR 61	Multisamples -> ROM	311 Pizz Hit	
+KORG	TR 61	Multisamples -> ROM	312 Band Hit	
+KORG	TR 61	Multisamples -> ROM	313 Impact Hit L	
+KORG	TR 61	Multisamples -> ROM	314 Impact Hit R	
+KORG	TR 61	Multisamples -> ROM	315 Philly Hit	
+KORG	TR 61	Multisamples -> ROM	316 Brass Fall	
+KORG	TR 61	Multisamples -> ROM	317 Organ Hit	
+KORG	TR 61	Multisamples -> ROM	318 FunkyGuitarHit	
+KORG	TR 61	Multisamples -> ROM	319 Pop Guitar Hit	
+KORG	TR 61	Multisamples -> ROM	320 ReggaeGuitar Hit	
+KORG	TR 61	Multisamples -> ROM	321 Vox-Wah Gtr	
+KORG	TR 61	Multisamples -> ROM	322 GtCutNois 1	
+KORG	TR 61	Multisamples -> ROM	323 GtCutNois 2	
+KORG	TR 61	Multisamples -> ROM	324 String Slap	
+KORG	TR 61	Multisamples -> ROM	325 Voice Set	
+KORG	TR 61	Multisamples -> ROM	326 Voice *Do it*	
+KORG	TR 61	Multisamples -> ROM	327 Voice *Do it* LP	
+KORG	TR 61	Multisamples -> ROM	328 VibeChord 1	
+KORG	TR 61	Multisamples -> ROM	329 VibeChord 2	
+KORG	TR 61	Multisamples -> ROM	330 VibeChord 1&2	
+KORG	TR 61	Multisamples -> ROM	331 Cyber Drum	
+KORG	TR 61	Multisamples -> ROM	332 Cyber Drum RPT	
+KORG	TR 61	Multisamples -> ROM	333 Industry	
+KORG	TR 61	Multisamples -> ROM	334 Industry RPT	
+KORG	TR 61	Multisamples -> ROM	335 SD-Metal Striker	
+KORG	TR 61	Multisamples -> ROM	336 SD-M.Striker RPT	
+KORG	TR 61	Multisamples -> ROM	337 SD-Air Explosion	
+KORG	TR 61	Multisamples -> ROM	338 Metal Hit 4	
+KORG	TR 61	Multisamples -> ROM	339 Metal Hit 4 RPT	
+KORG	TR 61	Multisamples -> ROM	340 Industry-66	
+KORG	TR 61	Multisamples -> ROM	341 Industry-66 RPT	
+KORG	TR 61	Multisamples -> ROM	342 Industry-21	
+KORG	TR 61	Multisamples -> ROM	343 BD-Cannon	
+KORG	TR 61	Multisamples -> ROM	344 Zap 1	
+KORG	TR 61	Multisamples -> ROM	345 Zap 2	
+KORG	TR 61	Multisamples -> ROM	346 Scratch Hi	
+KORG	TR 61	Multisamples -> ROM	347 DJ-Old Record	
+KORG	TR 61	Multisamples -> ROM	348 Stadium	
+KORG	TR 61	Multisamples -> ROM	349 Applause	
+KORG	TR 61	Multisamples -> ROM	350 Birds 1	
+KORG	TR 61	Multisamples -> ROM	351 Birds 1 REV	
+KORG	TR 61	Multisamples -> ROM	352 Bird 2	
+KORG	TR 61	Multisamples -> ROM	353 Crickets 1	
+KORG	TR 61	Multisamples -> ROM	354 Crickets 1 REV	
+KORG	TR 61	Multisamples -> ROM	355 Crickets 2	
+KORG	TR 61	Multisamples -> ROM	356 ChurchBell	
+KORG	TR 61	Multisamples -> ROM	357 ChurchBell REV	
+KORG	TR 61	Multisamples -> ROM	358 Thunder	
+KORG	TR 61	Multisamples -> ROM	359 Stream	
+KORG	TR 61	Multisamples -> ROM	360 Bubble	
+KORG	TR 61	Multisamples -> ROM	361 Bubble REV	
+KORG	TR 61	Multisamples -> ROM	362 Dog	
+KORG	TR 61	Multisamples -> ROM	363 Gallop	
+KORG	TR 61	Multisamples -> ROM	364 Gallop REV	
+KORG	TR 61	Multisamples -> ROM	365 Laughing	
+KORG	TR 61	Multisamples -> ROM	366 Scream	
+KORG	TR 61	Multisamples -> ROM	367 Punch	
+KORG	TR 61	Multisamples -> ROM	368 Heart Beat	
+KORG	TR 61	Multisamples -> ROM	369 Footstep 1	
+KORG	TR 61	Multisamples -> ROM	370 Footstep 2	
+KORG	TR 61	Multisamples -> ROM	371 Door Creak	
+KORG	TR 61	Multisamples -> ROM	372 Door Slam	
+KORG	TR 61	Multisamples -> ROM	373 Car Engine	
+KORG	TR 61	Multisamples -> ROM	374 Car Engine LP	
+KORG	TR 61	Multisamples -> ROM	375 Car Stop	
+KORG	TR 61	Multisamples -> ROM	376 Car Pass	
+KORG	TR 61	Multisamples -> ROM	377 Car Crash	
+KORG	TR 61	Multisamples -> ROM	378 Train	
+KORG	TR 61	Multisamples -> ROM	379 Train REV	
+KORG	TR 61	Multisamples -> ROM	380 Helicopter	
+KORG	TR 61	Multisamples -> ROM	381 Helicopter REV	
+KORG	TR 61	Multisamples -> ROM	382 Gun Shot 2	
+KORG	TR 61	Multisamples -> ROM	383 Machine Gun	
+KORG	TR 61	Multisamples -> ROM	384 Machine Gun REV	
+KORG	TR 61	Multisamples -> ROM	385 Laser Gun	
+KORG	TR 61	Multisamples -> ROM	386 Explosion	
+KORG	TR 61	Multisamples -> ROM	387 Wind	
+KORG	TR 61	Multisamples -> ROM	388 Timpani	
+KORG	TR 61	Multisamples -> ROM	389 Crash 1	
+KORG	TR 61	Multisamples -> ROM	390 Crash 2	
+KORG	TR 61	Multisamples -> ROM	391 Cymbal Reverse	
+KORG	TR 61	Multisamples -> ROM	392 Orch. Cymbal	
+KORG	TR 61	Multisamples -> ROM	393 Ride-Jazz	
+KORG	TR 61	Multisamples -> ROM	394 Ride-Edge 1	
+KORG	TR 61	Multisamples -> ROM	395 Ride-Edge 2	
+KORG	TR 61	Multisamples -> ROM	396 H.Hat-Closed	
+KORG	TR 61	Multisamples -> ROM	397 88-HHat Open	
+KORG	TR 61	Multisamples -> ROM	398 88-Cowbell	
+KORG	TR 61	Multisamples -> ROM	399 88-Tom	
+KORG	TR 61	Multisamples -> ROM	400 88-Conga	
+KORG	TR 61	Multisamples -> ROM	401 88-Crash	
+KORG	TR 61	Multisamples -> ROM	402 Tom	
+KORG	TR 61	Multisamples -> ROM	403 Tom-Brush	
+KORG	TR 61	Multisamples -> ROM	404 Tom-Processed	
+KORG	TR 61	Multisamples -> ROM	405 Real E.Tom	
+KORG	TR 61	Multisamples -> ROM	406 Flexatone	
+KORG	TR 61	Multisamples -> ROM	407 Tambourine	
+KORG	TR 61	Multisamples -> ROM	408 Tambourine-RPT	
+KORG	TR 61	Multisamples -> ROM	409 Agogo Bell	
+KORG	TR 61	Multisamples -> ROM	410 Cowbell	
+KORG	TR 61	Multisamples -> ROM	411 Marc Tree	
+KORG	TR 61	Multisamples -> ROM	412 Marc Tree LP	
+KORG	TR 61	Multisamples -> ROM	413 Bell Tree	
+KORG	TR 61	Multisamples -> ROM	414 Bell Tree LP	
+KORG	TR 61	Multisamples -> ROM	415 Rainstick	
+KORG	TR 61	Multisamples -> ROM	416 TempleBlocks	
+KORG	TR 61	Multisamples -> ROM	417 WoodBlock	
+KORG	TR 61	Multisamples -> ROM	418 Click	
+KORG	TR 61	Multisamples -> ROM	419 Castanet	
+KORG	TR 61	Multisamples -> ROM	420 Taiko	
+KORG	TR 61	Multisamples -> ROM	421 Orch BD	
+KORG	TR 61	Multisamples -> ROM	422 Djembe-Open	
+KORG	TR 61	Multisamples -> ROM	423 Djembe-Mute	
+KORG	TR 61	Multisamples -> ROM	424 Chinese Gong	
 KORG	TR 61	Multisamples -> EX	000 St.Piano mf -L	
 KORG	TR 61	Multisamples -> EX	001 St.Piano mf -R	
 KORG	TR 61	Multisamples -> EX	002 St.Piano  f -L	
@@ -939,6 +1526,419 @@ KORG	TR 61	Multisamples -> EX	041 WD-Native Drum
 KORG	TR 61	Multisamples -> EX	042 WD-Ethno SD	
 KORG	TR 61	Multisamples -> EX	043 Dance Perc a	
 KORG	TR 61	Multisamples -> EX	044 Dance Perc b	
+KORG	TR 61	Drumsamples -> ROM	000 BD-Dry 1	
+KORG	TR 61	Drumsamples -> ROM	001 BD-Dry 2	
+KORG	TR 61	Drumsamples -> ROM	002 BD-Dry 3	
+KORG	TR 61	Drumsamples -> ROM	003 BD-Dry 4	
+KORG	TR 61	Drumsamples -> ROM	004 BD-Dry 5	
+KORG	TR 61	Drumsamples -> ROM	005 BD-Dry 6	
+KORG	TR 61	Drumsamples -> ROM	006 BD-Soft	
+KORG	TR 61	Drumsamples -> ROM	007 BD-Soft Room	
+KORG	TR 61	Drumsamples -> ROM	008 BD-Jazz 1	
+KORG	TR 61	Drumsamples -> ROM	009 BD-Jazz 2	
+KORG	TR 61	Drumsamples -> ROM	010 BD-Pillow	
+KORG	TR 61	Drumsamples -> ROM	011 BD-Woofer	
+KORG	TR 61	Drumsamples -> ROM	012 BD-Mondo Kill	
+KORG	TR 61	Drumsamples -> ROM	013 BD-Terminator	
+KORG	TR 61	Drumsamples -> ROM	014 BD-Tubby	
+KORG	TR 61	Drumsamples -> ROM	015 BD-Gated	
+KORG	TR 61	Drumsamples -> ROM	016 BD-Tight	
+KORG	TR 61	Drumsamples -> ROM	017 BD-Squash	
+KORG	TR 61	Drumsamples -> ROM	018 BD-Dance 1	
+KORG	TR 61	Drumsamples -> ROM	019 BD-Dance 2	
+KORG	TR 61	Drumsamples -> ROM	020 BD-Dance 3	
+KORG	TR 61	Drumsamples -> ROM	021 BD-Dance 4	
+KORG	TR 61	Drumsamples -> ROM	022 BD-Hip 1	
+KORG	TR 61	Drumsamples -> ROM	023 BD-Hip 2	
+KORG	TR 61	Drumsamples -> ROM	024 BD-Hip 3	
+KORG	TR 61	Drumsamples -> ROM	025 BD-Hip 4	
+KORG	TR 61	Drumsamples -> ROM	026 BD-Dark	
+KORG	TR 61	Drumsamples -> ROM	027 BD-Pop	
+KORG	TR 61	Drumsamples -> ROM	028 BD-Ringy	
+KORG	TR 61	Drumsamples -> ROM	029 BD-Short88	
+KORG	TR 61	Drumsamples -> ROM	030 BD-Dance99	
+KORG	TR 61	Drumsamples -> ROM	031 BD-Ambi	
+KORG	TR 61	Drumsamples -> ROM	032 BD-Ambi Crackle	
+KORG	TR 61	Drumsamples -> ROM	033 BD-Ambi Soft	
+KORG	TR 61	Drumsamples -> ROM	034 BD-Dance Soft	
+KORG	TR 61	Drumsamples -> ROM	035 BD-AmbiRocker	
+KORG	TR 61	Drumsamples -> ROM	036 BD-Chili	
+KORG	TR 61	Drumsamples -> ROM	037 BD-PhatJaz	
+KORG	TR 61	Drumsamples -> ROM	038 BD-Cannon	
+KORG	TR 61	Drumsamples -> ROM	039 BD-Klanger	
+KORG	TR 61	Drumsamples -> ROM	040 SD-Dry 1	
+KORG	TR 61	Drumsamples -> ROM	041 SD-Dry 2	
+KORG	TR 61	Drumsamples -> ROM	042 SD-Dry 3	
+KORG	TR 61	Drumsamples -> ROM	043 SD-Normal	
+KORG	TR 61	Drumsamples -> ROM	044 SD-GhostSet roll	
+KORG	TR 61	Drumsamples -> ROM	045 SD-GhostSet f	
+KORG	TR 61	Drumsamples -> ROM	046 SD-GhostSet p1	
+KORG	TR 61	Drumsamples -> ROM	047 SD-GhostSet p2	
+KORG	TR 61	Drumsamples -> ROM	048 SD-Full Room	
+KORG	TR 61	Drumsamples -> ROM	049 SD-Off Center	
+KORG	TR 61	Drumsamples -> ROM	050 SD-Jazz Ring	
+KORG	TR 61	Drumsamples -> ROM	051 SD-Amb.Piccolo 1	
+KORG	TR 61	Drumsamples -> ROM	052 SD-Amb.Piccolo 2	
+KORG	TR 61	Drumsamples -> ROM	053 SD-Paper	
+KORG	TR 61	Drumsamples -> ROM	054 SD-Classic Room	
+KORG	TR 61	Drumsamples -> ROM	055 SD-Brush Hit	
+KORG	TR 61	Drumsamples -> ROM	056 SD-Brush Tap 1	
+KORG	TR 61	Drumsamples -> ROM	057 SD-Brush Tap 2	
+KORG	TR 61	Drumsamples -> ROM	058 SD-Brush Swirl	
+KORG	TR 61	Drumsamples -> ROM	059 SD-Atomic	
+KORG	TR 61	Drumsamples -> ROM	060 SD-Big Rock	
+KORG	TR 61	Drumsamples -> ROM	061 SD-Yowie	
+KORG	TR 61	Drumsamples -> ROM	062 SD-Processed 1	
+KORG	TR 61	Drumsamples -> ROM	063 SD-Processed 2	
+KORG	TR 61	Drumsamples -> ROM	064 SD-Cracker Room	
+KORG	TR 61	Drumsamples -> ROM	065 Sidestick-Dry	
+KORG	TR 61	Drumsamples -> ROM	066 Sidestick-Amb	
+KORG	TR 61	Drumsamples -> ROM	067 SD-Amb.House	
+KORG	TR 61	Drumsamples -> ROM	068 SD-Dance	
+KORG	TR 61	Drumsamples -> ROM	069 SD-Rap 1	
+KORG	TR 61	Drumsamples -> ROM	070 SD-Rap 2	
+KORG	TR 61	Drumsamples -> ROM	071 SD-Noise	
+KORG	TR 61	Drumsamples -> ROM	072 SD-Sizzle	
+KORG	TR 61	Drumsamples -> ROM	073 SD-Reverse	
+KORG	TR 61	Drumsamples -> ROM	074 SD-Hip 1	
+KORG	TR 61	Drumsamples -> ROM	075 SD-Hip 2	
+KORG	TR 61	Drumsamples -> ROM	076 SD-Hip 3	
+KORG	TR 61	Drumsamples -> ROM	077 SD-Hip 4	
+KORG	TR 61	Drumsamples -> ROM	078 SD-Hip 5	
+KORG	TR 61	Drumsamples -> ROM	079 SD-Hip 6	
+KORG	TR 61	Drumsamples -> ROM	080 SD-Ringy	
+KORG	TR 61	Drumsamples -> ROM	081 SD-Tiny	
+KORG	TR 61	Drumsamples -> ROM	082 SD-Vintage 1	
+KORG	TR 61	Drumsamples -> ROM	083 SD-Vintage 2	
+KORG	TR 61	Drumsamples -> ROM	084 SD-Vintage 3	
+KORG	TR 61	Drumsamples -> ROM	085 SD-Vintage 4	
+KORG	TR 61	Drumsamples -> ROM	086 SD-Vintage 5	
+KORG	TR 61	Drumsamples -> ROM	087 SD-Vintage 6	
+KORG	TR 61	Drumsamples -> ROM	088 SD-AmbiCrackle 1	
+KORG	TR 61	Drumsamples -> ROM	089 SD-AmbiCrackle 2	
+KORG	TR 61	Drumsamples -> ROM	090 SD-AmbiCrackle 3	
+KORG	TR 61	Drumsamples -> ROM	091 SD-AmbiHop	
+KORG	TR 61	Drumsamples -> ROM	092 SD-Brasser	
+KORG	TR 61	Drumsamples -> ROM	093 SD-Chili	
+KORG	TR 61	Drumsamples -> ROM	094 SD-Klanger	
+KORG	TR 61	Drumsamples -> ROM	095 SD-Whopper	
+KORG	TR 61	Drumsamples -> ROM	096 SD-Dry Present	
+KORG	TR 61	Drumsamples -> ROM	097 SD-Ambi Pop	
+KORG	TR 61	Drumsamples -> ROM	098 SD-Ambi Hit 1	
+KORG	TR 61	Drumsamples -> ROM	099 SD-Ambi Hit 2	
+KORG	TR 61	Drumsamples -> ROM	100 SD-Ambi Hit 3	
+KORG	TR 61	Drumsamples -> ROM	101 Tom 1-Hi	
+KORG	TR 61	Drumsamples -> ROM	102 Tom 1-Lo	
+KORG	TR 61	Drumsamples -> ROM	103 Tom 1-Floor	
+KORG	TR 61	Drumsamples -> ROM	104 Tom 2-Hi	
+KORG	TR 61	Drumsamples -> ROM	105 Tom 2-Lo	
+KORG	TR 61	Drumsamples -> ROM	106 Tom 2-Floor	
+KORG	TR 61	Drumsamples -> ROM	107 Tom 3-Hi	
+KORG	TR 61	Drumsamples -> ROM	108 Tom 3-Lo	
+KORG	TR 61	Drumsamples -> ROM	109 Tom 3-Floor	
+KORG	TR 61	Drumsamples -> ROM	110 Tom-Processed	
+KORG	TR 61	Drumsamples -> ROM	111 Tom-Jazz Hi	
+KORG	TR 61	Drumsamples -> ROM	112 Tom-Jazz Hi Rim	
+KORG	TR 61	Drumsamples -> ROM	113 Tom-Jazz Floor	
+KORG	TR 61	Drumsamples -> ROM	114 Tom-Brush Hi	
+KORG	TR 61	Drumsamples -> ROM	115 Tom-Brush Floor	
+KORG	TR 61	Drumsamples -> ROM	116 Tom-Dirty Funk	
+KORG	TR 61	Drumsamples -> ROM	117 Tom-Old R&B	
+KORG	TR 61	Drumsamples -> ROM	118 H.Hat 1-Closed 1	
+KORG	TR 61	Drumsamples -> ROM	119 H.Hat 1-Closed 2	
+KORG	TR 61	Drumsamples -> ROM	120 H.Hat 1-Foot	
+KORG	TR 61	Drumsamples -> ROM	121 H.Hat 1-FootOpen	
+KORG	TR 61	Drumsamples -> ROM	122 H.Hat 1-Open 1	
+KORG	TR 61	Drumsamples -> ROM	123 H.Hat 1-Open 2	
+KORG	TR 61	Drumsamples -> ROM	124 H.Hat 1-Sizzle	
+KORG	TR 61	Drumsamples -> ROM	125 H.Hat 2-Closed 1	
+KORG	TR 61	Drumsamples -> ROM	126 H.Hat 2-Closed 2	
+KORG	TR 61	Drumsamples -> ROM	127 H.Hat 2-Foot	
+KORG	TR 61	Drumsamples -> ROM	128 H.Hat 2-FootOpen	
+KORG	TR 61	Drumsamples -> ROM	129 H.Hat 2-Open 1	
+KORG	TR 61	Drumsamples -> ROM	130 H.Hat 2-Open 2	
+KORG	TR 61	Drumsamples -> ROM	131 H.Hat 2-Sizzle	
+KORG	TR 61	Drumsamples -> ROM	132 H.Hat-Chili	
+KORG	TR 61	Drumsamples -> ROM	133 H.Hat-Crisp Cl 1	
+KORG	TR 61	Drumsamples -> ROM	134 H.Hat-Crisp Cl 2	
+KORG	TR 61	Drumsamples -> ROM	135 H.Hat-Crisp Open	
+KORG	TR 61	Drumsamples -> ROM	136 H.Hat-Grange	
+KORG	TR 61	Drumsamples -> ROM	137 H.Hat-Vintage 1	
+KORG	TR 61	Drumsamples -> ROM	138 H.Hat-Vintage 2	
+KORG	TR 61	Drumsamples -> ROM	139 H.Hat-Tight 1	
+KORG	TR 61	Drumsamples -> ROM	140 H.Hat-Tight 2	
+KORG	TR 61	Drumsamples -> ROM	141 H.Hat-Old Cl 1	
+KORG	TR 61	Drumsamples -> ROM	142 H.Hat-Old Cl 2	
+KORG	TR 61	Drumsamples -> ROM	143 H.Hat-Old Cl 3	
+KORG	TR 61	Drumsamples -> ROM	144 H.Hat-Old Open	
+KORG	TR 61	Drumsamples -> ROM	145 H.Hat-Hip 1	
+KORG	TR 61	Drumsamples -> ROM	146 H.Hat-Hip 2	
+KORG	TR 61	Drumsamples -> ROM	147 H.Hat-AmbCrackle	
+KORG	TR 61	Drumsamples -> ROM	148 H.Hat-Ambi	
+KORG	TR 61	Drumsamples -> ROM	149 H.Hat-ClangyOpen	
+KORG	TR 61	Drumsamples -> ROM	150 H.Hat-Whispy	
+KORG	TR 61	Drumsamples -> ROM	151 H.Hat-Alpo Close	
+KORG	TR 61	Drumsamples -> ROM	152 Crash Cymbal 1	
+KORG	TR 61	Drumsamples -> ROM	153 Crash Cymbal 2	
+KORG	TR 61	Drumsamples -> ROM	154 Crash Cymbal 3	
+KORG	TR 61	Drumsamples -> ROM	155 China Cymbal	
+KORG	TR 61	Drumsamples -> ROM	156 Splash Cymbal	
+KORG	TR 61	Drumsamples -> ROM	157 Cymbal Reverse	
+KORG	TR 61	Drumsamples -> ROM	158 Crash-Dance 99	
+KORG	TR 61	Drumsamples -> ROM	159 Crash-Dance DDD1	
+KORG	TR 61	Drumsamples -> ROM	160 Ride-Dance 99	
+KORG	TR 61	Drumsamples -> ROM	161 Ride-Dance DDD1	
+KORG	TR 61	Drumsamples -> ROM	162 Ride-Edge 1	
+KORG	TR 61	Drumsamples -> ROM	163 Ride-Edge 2	
+KORG	TR 61	Drumsamples -> ROM	164 Ride-Jazz	
+KORG	TR 61	Drumsamples -> ROM	165 Ride-Cup	
+KORG	TR 61	Drumsamples -> ROM	166 BD-Orchestral	
+KORG	TR 61	Drumsamples -> ROM	167 Orch Cym.-Closed	
+KORG	TR 61	Drumsamples -> ROM	168 Orch Cym.-Open	
+KORG	TR 61	Drumsamples -> ROM	169 Timpani	
+KORG	TR 61	Drumsamples -> ROM	170 SD-Orch.Roll 1	
+KORG	TR 61	Drumsamples -> ROM	171 SD-Orch.Roll 2	
+KORG	TR 61	Drumsamples -> ROM	172 SD-Orchestral	
+KORG	TR 61	Drumsamples -> ROM	173 88-BD 1(Rap)	
+KORG	TR 61	Drumsamples -> ROM	174 88-BD 2(R&B)	
+KORG	TR 61	Drumsamples -> ROM	175 88-BD 3	
+KORG	TR 61	Drumsamples -> ROM	176 99-BD 1	
+KORG	TR 61	Drumsamples -> ROM	177 99-BD 2	
+KORG	TR 61	Drumsamples -> ROM	178 99-BD 3	
+KORG	TR 61	Drumsamples -> ROM	179 99-BD 4	
+KORG	TR 61	Drumsamples -> ROM	180 99-BD 5	
+KORG	TR 61	Drumsamples -> ROM	181 88-SD 1(New)	
+KORG	TR 61	Drumsamples -> ROM	182 88-SD 2(Old)	
+KORG	TR 61	Drumsamples -> ROM	183 99-SD 1	
+KORG	TR 61	Drumsamples -> ROM	184 99-SD 2	
+KORG	TR 61	Drumsamples -> ROM	185 88-Rimshot	
+KORG	TR 61	Drumsamples -> ROM	186 88-Claps	
+KORG	TR 61	Drumsamples -> ROM	187 88-HHat Closed	
+KORG	TR 61	Drumsamples -> ROM	188 88-HHat Open	
+KORG	TR 61	Drumsamples -> ROM	189 99-HHat Closed	
+KORG	TR 61	Drumsamples -> ROM	190 99-HHat Open	
+KORG	TR 61	Drumsamples -> ROM	191 88-Crash	
+KORG	TR 61	Drumsamples -> ROM	192 88-Tom	
+KORG	TR 61	Drumsamples -> ROM	193 88-Conga	
+KORG	TR 61	Drumsamples -> ROM	194 88-Clave	
+KORG	TR 61	Drumsamples -> ROM	195 88-Cowbell	
+KORG	TR 61	Drumsamples -> ROM	196 88-Maraca	
+KORG	TR 61	Drumsamples -> ROM	197 FM E.Tom	
+KORG	TR 61	Drumsamples -> ROM	198 Real E.Tom	
+KORG	TR 61	Drumsamples -> ROM	199 Vocal SD	
+KORG	TR 61	Drumsamples -> ROM	200 Vocal Cowbell	
+KORG	TR 61	Drumsamples -> ROM	201 Vocal Woodblock	
+KORG	TR 61	Drumsamples -> ROM	202 Dance Perc-Hip	
+KORG	TR 61	Drumsamples -> ROM	203 Dance Perc-Hous1	
+KORG	TR 61	Drumsamples -> ROM	204 Dance Perc-Hous2	
+KORG	TR 61	Drumsamples -> ROM	205 Zap 1	
+KORG	TR 61	Drumsamples -> ROM	206 Zap 2	
+KORG	TR 61	Drumsamples -> ROM	207 Zap 3	
+KORG	TR 61	Drumsamples -> ROM	208 DJ-Scratch 1	
+KORG	TR 61	Drumsamples -> ROM	209 DJ-Scratch 2	
+KORG	TR 61	Drumsamples -> ROM	210 DJ-Scratch 3a	
+KORG	TR 61	Drumsamples -> ROM	211 DJ-Scratch 3b	
+KORG	TR 61	Drumsamples -> ROM	212 DJ-Scratch 3c	
+KORG	TR 61	Drumsamples -> ROM	213 DJ-Scratch 4	
+KORG	TR 61	Drumsamples -> ROM	214 DJ-Hit Rub	
+KORG	TR 61	Drumsamples -> ROM	215 DJ-1c Vocal Rub	
+KORG	TR 61	Drumsamples -> ROM	216 DJ-1c Vocal Rub	
+KORG	TR 61	Drumsamples -> ROM	217 DJ-BD Rub	
+KORG	TR 61	Drumsamples -> ROM	218 DJ-SD Rub	
+KORG	TR 61	Drumsamples -> ROM	219 DJ-Record Stop	
+KORG	TR 61	Drumsamples -> ROM	220 DJ-Reverse	
+KORG	TR 61	Drumsamples -> ROM	221 DJ-Old Record	
+KORG	TR 61	Drumsamples -> ROM	222 Orchestra Hit	
+KORG	TR 61	Drumsamples -> ROM	223 Pizz Hit	
+KORG	TR 61	Drumsamples -> ROM	224 Band Hit	
+KORG	TR 61	Drumsamples -> ROM	225 ImpactHit	
+KORG	TR 61	Drumsamples -> ROM	226 Philly Hit	
+KORG	TR 61	Drumsamples -> ROM	227 Drumstick Hit	
+KORG	TR 61	Drumsamples -> ROM	228 Finger Snap	
+KORG	TR 61	Drumsamples -> ROM	229 Hand Claps	
+KORG	TR 61	Drumsamples -> ROM	230 Hand Claps-Hip	
+KORG	TR 61	Drumsamples -> ROM	231 Hand Claps-Happy	
+KORG	TR 61	Drumsamples -> ROM	232 Conga Lo-Open	
+KORG	TR 61	Drumsamples -> ROM	233 Conga Lo-MtSlap	
+KORG	TR 61	Drumsamples -> ROM	234 Conga Lo-Slap	
+KORG	TR 61	Drumsamples -> ROM	235 Conga Hi-Open	
+KORG	TR 61	Drumsamples -> ROM	236 Conga Hi-Mute	
+KORG	TR 61	Drumsamples -> ROM	237 Conga Hi-MtSlap	
+KORG	TR 61	Drumsamples -> ROM	238 Conga Hi-Slap 1	
+KORG	TR 61	Drumsamples -> ROM	239 Conga Hi-Slap 2	
+KORG	TR 61	Drumsamples -> ROM	240 Conga-Heel	
+KORG	TR 61	Drumsamples -> ROM	241 Conga-Toe	
+KORG	TR 61	Drumsamples -> ROM	242 Bongo Lo-Open	
+KORG	TR 61	Drumsamples -> ROM	243 Bongo Lo-Slap	
+KORG	TR 61	Drumsamples -> ROM	244 Bongo Lo-Stick	
+KORG	TR 61	Drumsamples -> ROM	245 Bongo Hi-Open	
+KORG	TR 61	Drumsamples -> ROM	246 Bongo Hi-Slap	
+KORG	TR 61	Drumsamples -> ROM	247 Bongo Hi-Stick 1	
+KORG	TR 61	Drumsamples -> ROM	248 Bongo Hi-Stick 2	
+KORG	TR 61	Drumsamples -> ROM	249 Djembe-Open	
+KORG	TR 61	Drumsamples -> ROM	250 Djembe-Mute	
+KORG	TR 61	Drumsamples -> ROM	251 Djembe-Slap	
+KORG	TR 61	Drumsamples -> ROM	252 Castanet-Single	
+KORG	TR 61	Drumsamples -> ROM	253 Castanet-Dble 1	
+KORG	TR 61	Drumsamples -> ROM	254 Castanet-Dble 2	
+KORG	TR 61	Drumsamples -> ROM	255 Guiro-Long	
+KORG	TR 61	Drumsamples -> ROM	256 Guiro-Short	
+KORG	TR 61	Drumsamples -> ROM	257 Guiro-Tap	
+KORG	TR 61	Drumsamples -> ROM	258 Maracas-Push	
+KORG	TR 61	Drumsamples -> ROM	259 Maracas-Pull	
+KORG	TR 61	Drumsamples -> ROM	260 Baya-Open	
+KORG	TR 61	Drumsamples -> ROM	261 Baya-Ghe	
+KORG	TR 61	Drumsamples -> ROM	262 Baya-Mute 1	
+KORG	TR 61	Drumsamples -> ROM	263 Baya-Mute 2	
+KORG	TR 61	Drumsamples -> ROM	264 Baya-Mute 3	
+KORG	TR 61	Drumsamples -> ROM	265 Baya-Mute 4	
+KORG	TR 61	Drumsamples -> ROM	266 Baya-Mute 5	
+KORG	TR 61	Drumsamples -> ROM	267 Tabla-Na	
+KORG	TR 61	Drumsamples -> ROM	268 Tabla-Open	
+KORG	TR 61	Drumsamples -> ROM	269 Tabla-Tin	
+KORG	TR 61	Drumsamples -> ROM	270 Tabla-Mute 1	
+KORG	TR 61	Drumsamples -> ROM	271 Tabla-Mute 2	
+KORG	TR 61	Drumsamples -> ROM	272 Tabla-Mute 3	
+KORG	TR 61	Drumsamples -> ROM	273 Tabla-Mute 4	
+KORG	TR 61	Drumsamples -> ROM	274 Taiko-Open	
+KORG	TR 61	Drumsamples -> ROM	275 Taiko-Rim	
+KORG	TR 61	Drumsamples -> ROM	276 Tsuzumi	
+KORG	TR 61	Drumsamples -> ROM	277 Vibraslap	
+KORG	TR 61	Drumsamples -> ROM	278 Claves	
+KORG	TR 61	Drumsamples -> ROM	279 Woodblock 1	
+KORG	TR 61	Drumsamples -> ROM	280 Woodblock 2	
+KORG	TR 61	Drumsamples -> ROM	281 Timbale Lo-Open	
+KORG	TR 61	Drumsamples -> ROM	282 Timbale Lo-Mute	
+KORG	TR 61	Drumsamples -> ROM	283 Timbale Lo-Rim	
+KORG	TR 61	Drumsamples -> ROM	284 Timbale Hi-Edge	
+KORG	TR 61	Drumsamples -> ROM	285 Timbale Hi-Rim 1	
+KORG	TR 61	Drumsamples -> ROM	286 Timbale Hi-Rim 2	
+KORG	TR 61	Drumsamples -> ROM	287 Timbale-Paila	
+KORG	TR 61	Drumsamples -> ROM	288 Tambourine-Push	
+KORG	TR 61	Drumsamples -> ROM	289 Tambourine-Pull	
+KORG	TR 61	Drumsamples -> ROM	290 Tambourine-Acc.1	
+KORG	TR 61	Drumsamples -> ROM	291 Tambourine-Acc.2	
+KORG	TR 61	Drumsamples -> ROM	292 Triangle-Open	
+KORG	TR 61	Drumsamples -> ROM	293 Triangle-Mute	
+KORG	TR 61	Drumsamples -> ROM	294 Triangle-Roll	
+KORG	TR 61	Drumsamples -> ROM	295 Cuica-Hi	
+KORG	TR 61	Drumsamples -> ROM	296 Cuica-Lo	
+KORG	TR 61	Drumsamples -> ROM	297 Shaker 1	
+KORG	TR 61	Drumsamples -> ROM	298 Shaker 2	
+KORG	TR 61	Drumsamples -> ROM	299 Cabasa-Up	
+KORG	TR 61	Drumsamples -> ROM	300 Cabasa-Down	
+KORG	TR 61	Drumsamples -> ROM	301 Cabasa-Tap	
+KORG	TR 61	Drumsamples -> ROM	302 Caxixi-Hard	
+KORG	TR 61	Drumsamples -> ROM	303 Caxixi-Soft	
+KORG	TR 61	Drumsamples -> ROM	304 Agogo Bell	
+KORG	TR 61	Drumsamples -> ROM	305 Cowbell 1	
+KORG	TR 61	Drumsamples -> ROM	306 Cowbell 2	
+KORG	TR 61	Drumsamples -> ROM	307 Chacha Bell	
+KORG	TR 61	Drumsamples -> ROM	308 Mambo Bell	
+KORG	TR 61	Drumsamples -> ROM	309 Sleigh Bell	
+KORG	TR 61	Drumsamples -> ROM	310 Rap Sleighbell	
+KORG	TR 61	Drumsamples -> ROM	311 Finger Cymbal	
+KORG	TR 61	Drumsamples -> ROM	312 Marc Tree	
+KORG	TR 61	Drumsamples -> ROM	313 Marc Tree LP	
+KORG	TR 61	Drumsamples -> ROM	314 Bell Tree	
+KORG	TR 61	Drumsamples -> ROM	315 Flexatone	
+KORG	TR 61	Drumsamples -> ROM	316 Samba Whistle	
+KORG	TR 61	Drumsamples -> ROM	317 Chinese Gong	
+KORG	TR 61	Drumsamples -> ROM	318 Industry	
+KORG	TR 61	Drumsamples -> ROM	319 Cyber Drum	
+KORG	TR 61	Drumsamples -> ROM	320 SD-Metal Striker	
+KORG	TR 61	Drumsamples -> ROM	321 SD-Air Explosion	
+KORG	TR 61	Drumsamples -> ROM	322 Industry Loop 1	
+KORG	TR 61	Drumsamples -> ROM	323 Industry Loop 2	
+KORG	TR 61	Drumsamples -> ROM	324 Metal Hit	
+KORG	TR 61	Drumsamples -> ROM	325 Yea Solo	
+KORG	TR 61	Drumsamples -> ROM	326 Year solo	
+KORG	TR 61	Drumsamples -> ROM	327 Uhh Solo	
+KORG	TR 61	Drumsamples -> ROM	328 Hit It	
+KORG	TR 61	Drumsamples -> ROM	329 Uhhhh Solo	
+KORG	TR 61	Drumsamples -> ROM	330 CompuVoice-Beep	
+KORG	TR 61	Drumsamples -> ROM	331 CompuVoice-Noise	
+KORG	TR 61	Drumsamples -> ROM	332 CompuVoice-Chi	
+KORG	TR 61	Drumsamples -> ROM	333 CompuVoice-Test	
+KORG	TR 61	Drumsamples -> ROM	334 CompuVoice-Do it	
+KORG	TR 61	Drumsamples -> ROM	335 CompuVoice-When	
+KORG	TR 61	Drumsamples -> ROM	336 CompuVoice-Toi	
+KORG	TR 61	Drumsamples -> ROM	337 CompuVoice-Ti	
+KORG	TR 61	Drumsamples -> ROM	338 "Four..." Solo	
+KORG	TR 61	Drumsamples -> ROM	339 "Three..." Solo	
+KORG	TR 61	Drumsamples -> ROM	340 "Two..." Solo	
+KORG	TR 61	Drumsamples -> ROM	341 "One..." Solo	
+KORG	TR 61	Drumsamples -> ROM	342 PC Vox-Sis	
+KORG	TR 61	Drumsamples -> ROM	343 PC Vox-Dunc	
+KORG	TR 61	Drumsamples -> ROM	344 PC Vox-Cks	
+KORG	TR 61	Drumsamples -> ROM	345 PC Vox-For	
+KORG	TR 61	Drumsamples -> ROM	346 PC Vox-One	
+KORG	TR 61	Drumsamples -> ROM	347 PC Vox-If	
+KORG	TR 61	Drumsamples -> ROM	348 PC Vox-Zee	
+KORG	TR 61	Drumsamples -> ROM	349 PC Vox-Ae	
+KORG	TR 61	Drumsamples -> ROM	350 PC Vox-Pa	
+KORG	TR 61	Drumsamples -> ROM	351 PC Vox-Sh	
+KORG	TR 61	Drumsamples -> ROM	352 PC Vox-O	
+KORG	TR 61	Drumsamples -> ROM	353 PC Vox-Tu	
+KORG	TR 61	Drumsamples -> ROM	354 Stadium	
+KORG	TR 61	Drumsamples -> ROM	355 Applause	
+KORG	TR 61	Drumsamples -> ROM	356 Scream	
+KORG	TR 61	Drumsamples -> ROM	357 Laughing	
+KORG	TR 61	Drumsamples -> ROM	358 Footstep 1	
+KORG	TR 61	Drumsamples -> ROM	359 Footstep 2	
+KORG	TR 61	Drumsamples -> ROM	360 Click	
+KORG	TR 61	Drumsamples -> ROM	361 Bird 1	
+KORG	TR 61	Drumsamples -> ROM	362 Bird 2	
+KORG	TR 61	Drumsamples -> ROM	363 Dog	
+KORG	TR 61	Drumsamples -> ROM	364 Gallop	
+KORG	TR 61	Drumsamples -> ROM	365 Crickets 1	
+KORG	TR 61	Drumsamples -> ROM	366 Crickets 2	
+KORG	TR 61	Drumsamples -> ROM	367 Hart Beat	
+KORG	TR 61	Drumsamples -> ROM	368 Punch	
+KORG	TR 61	Drumsamples -> ROM	369 Tribe	
+KORG	TR 61	Drumsamples -> ROM	370 GunShot	
+KORG	TR 61	Drumsamples -> ROM	371 Rainstick	
+KORG	TR 61	Drumsamples -> ROM	372 Door Creak	
+KORG	TR 61	Drumsamples -> ROM	373 Door Slam	
+KORG	TR 61	Drumsamples -> ROM	374 Car Engine	
+KORG	TR 61	Drumsamples -> ROM	375 Car Stop	
+KORG	TR 61	Drumsamples -> ROM	376 Car Pass	
+KORG	TR 61	Drumsamples -> ROM	377 Car Crash	
+KORG	TR 61	Drumsamples -> ROM	378 Train	
+KORG	TR 61	Drumsamples -> ROM	379 Helicopter	
+KORG	TR 61	Drumsamples -> ROM	380 Gun Shot 2	
+KORG	TR 61	Drumsamples -> ROM	381 MachineGun	
+KORG	TR 61	Drumsamples -> ROM	382 Laser Gun	
+KORG	TR 61	Drumsamples -> ROM	383 Explosion	
+KORG	TR 61	Drumsamples -> ROM	384 Thunder	
+KORG	TR 61	Drumsamples -> ROM	385 Wind	
+KORG	TR 61	Drumsamples -> ROM	386 Stream	
+KORG	TR 61	Drumsamples -> ROM	387 Bubble	
+KORG	TR 61	Drumsamples -> ROM	388 ChurchBell	
+KORG	TR 61	Drumsamples -> ROM	389 Telephone Ring	
+KORG	TR 61	Drumsamples -> ROM	390 Space Lore	
+KORG	TR 61	Drumsamples -> ROM	391 Swish Terra	
+KORG	TR 61	Drumsamples -> ROM	392 Xylophone Spectr	
+KORG	TR 61	Drumsamples -> ROM	393 Cricket Spectrum	
+KORG	TR 61	Drumsamples -> ROM	394 Air Vortex	
+KORG	TR 61	Drumsamples -> ROM	395 Noise-White	
+KORG	TR 61	Drumsamples -> ROM	396 Noise-FM Mod	
+KORG	TR 61	Drumsamples -> ROM	397 Tubular	
+KORG	TR 61	Drumsamples -> ROM	398 Gamelan	
+KORG	TR 61	Drumsamples -> ROM	399 Tambura	
+KORG	TR 61	Drumsamples -> ROM	400 GtCutNois1	
+KORG	TR 61	Drumsamples -> ROM	401 GtCutNois2	
+KORG	TR 61	Drumsamples -> ROM	402 StringSlap	
+KORG	TR 61	Drumsamples -> ROM	403 HarpGliss	
+KORG	TR 61	Drumsamples -> ROM	404 Power Chord	
+KORG	TR 61	Drumsamples -> ROM	405 Fret Noise	
+KORG	TR 61	Drumsamples -> ROM	406 Dist.Slide 1	
+KORG	TR 61	Drumsamples -> ROM	407 Dist.Slide 2	
+KORG	TR 61	Drumsamples -> ROM	408 E.Guitar Pick 1	
+KORG	TR 61	Drumsamples -> ROM	409 E.Guitar Pick 2	
+KORG	TR 61	Drumsamples -> ROM	410 E.Guitar Pick 3	
+KORG	TR 61	Drumsamples -> ROM	411 Guitar Scratch	
+KORG	TR 61	Drumsamples -> ROM	412 Amp Noise	
 KORG	TR 61	Drumsamples -> ROM	413 Vox-Wah Gtr 1	
 KORG	TR 61	Drumsamples -> ROM	414 Vox-Wah Gtr 2	
 KORG	TR 61	Drumsamples -> ROM	415 Vox-Wah Gtr 3	

@@ -10,7 +10,7 @@ KORG	XSC-6S ETHNIC	COMBI -> Bank C	C08 DawnVoices
 KORG	XSC-6S ETHNIC	COMBI -> Bank C	C09 TeknoDrums	
 KORG	XSC-6S ETHNIC	COMBI -> Bank C	C10 King Sitar	
 KORG	XSC-6S ETHNIC	COMBI -> Bank C	C11 Wet Lands	
-KORG	XSC-6S ETHNIC	COMBI -> Bank C	C12 BamnbooReed	
+KORG	XSC-6S ETHNIC	COMBI -> Bank C	C12 BambooReed	
 KORG	XSC-6S ETHNIC	COMBI -> Bank C	C13 Mt.Everest	
 KORG	XSC-6S ETHNIC	COMBI -> Bank C	C14 LandOfBali	
 KORG	XSC-6S ETHNIC	COMBI -> Bank C	C15 Koto&Hits	
@@ -157,7 +157,7 @@ KORG	XSC-6S ETHNIC	PROG -> Bank C	C55 Fluttering
 KORG	XSC-6S ETHNIC	PROG -> Bank C	C56 Dulcimer	
 KORG	XSC-6S ETHNIC	PROG -> Bank C	C57 Chimes L&R	
 KORG	XSC-6S ETHNIC	PROG -> Bank C	C58 DeepCanion	
-KORG	XSC-6S ETHNIC	PROG -> Bank C	C59 TunedPercD)	
+KORG	XSC-6S ETHNIC	PROG -> Bank C	C59 Tuned Perc	
 KORG	XSC-6S ETHNIC	PROG -> Bank C	C60 Dreamscape	
 KORG	XSC-6S ETHNIC	PROG -> Bank C	C61 Sitar 3	
 KORG	XSC-6S ETHNIC	PROG -> Bank C	C62 Gendar Box	
@@ -216,7 +216,7 @@ KORG	XSC-6S ETHNIC	Multisound -> CARD	C14 Tambura LP
 KORG	XSC-6S ETHNIC	Multisound -> CARD	C15 Tamb&Sitar	
 KORG	XSC-6S ETHNIC	Multisound -> CARD	C16 Tamb&StrLP	
 KORG	XSC-6S ETHNIC	Multisound -> CARD	C17 Uood	
-KORG	XSC-6S ETHNIC	Multisound -> CARD	C18 Mandlin Trem	
+KORG	XSC-6S ETHNIC	Multisound -> CARD	C18 MandlinTrm	
 KORG	XSC-6S ETHNIC	Multisound -> CARD	C19 Koto Gliss	
 KORG	XSC-6S ETHNIC	Multisound -> CARD	C20 Jung Gliss	
 KORG	XSC-6S ETHNIC	Multisound -> CARD	C21 Dbl Gliss	
@@ -233,27 +233,27 @@ KORG	XSC-6S ETHNIC	Multisound -> CARD	C31 BelNoiseNT
 KORG	XSC-6S ETHNIC	Multisound -> CARD	C32 Windbell 1	
 KORG	XSC-6S ETHNIC	Multisound -> CARD	C33 WindbellNT	
 KORG	XSC-6S ETHNIC	Multisound -> CARD	C34 Bell Loop	
-KORG	XSC-6S ETHNIC	Multisound -> CARD	C35 Mallet Loop	
-KORG	XSC-6S ETHNIC	Multisound -> CARD	C36 Mallet LP NT	
-KORG	XSC-6S ETHNIC	Multisound -> CARD	C37 Shakuhachi 1	
-KORG	XSC-6S ETHNIC	Multisound -> CARD	C38 Shaku 1 LP 1	
-KORG	XSC-6S ETHNIC	Multisound -> CARD	C39 Shaku 1 LP 2	
-KORG	XSC-6S ETHNIC	Multisound -> CARD	C40 Shakuhachi 2	
+KORG	XSC-6S ETHNIC	Multisound -> CARD	C35 MalletLoop	
+KORG	XSC-6S ETHNIC	Multisound -> CARD	C36 MalletLpNT	
+KORG	XSC-6S ETHNIC	Multisound -> CARD	C37 Shakuhach1	
+KORG	XSC-6S ETHNIC	Multisound -> CARD	C38 Shaku 1LP1	
+KORG	XSC-6S ETHNIC	Multisound -> CARD	C39 Shaku 1LP2	
+KORG	XSC-6S ETHNIC	Multisound -> CARD	C40 Shakuhach2	
 KORG	XSC-6S ETHNIC	Multisound -> CARD	C41 Quanz	
 KORG	XSC-6S ETHNIC	Multisound -> CARD	C42 Bendir	
-KORG	XSC-6S ETHNIC	Multisound -> CARD	C43 Tambourin 1	
-KORG	XSC-6S ETHNIC	Multisound -> CARD	C44 Tambourin 2	
+KORG	XSC-6S ETHNIC	Multisound -> CARD	C43 Tambourin1	
+KORG	XSC-6S ETHNIC	Multisound -> CARD	C44 Tambourin2	
 KORG	XSC-6S ETHNIC	Multisound -> CARD	C45 Tabla 1	
 KORG	XSC-6S ETHNIC	Multisound -> CARD	C46 Tabla 2	
 KORG	XSC-6S ETHNIC	Multisound -> CARD	C47 Tabla 3	
-KORG	XSC-6S ETHNIC	Multisound -> CARD	C48 Tabla 3 8va	
+KORG	XSC-6S ETHNIC	Multisound -> CARD	C48 Tabla3 8Va	
 KORG	XSC-6S ETHNIC	Multisound -> CARD	C49 Tabla 4	
-KORG	XSC-6S ETHNIC	Multisound -> CARD	C50 Tabla 4 8va	
+KORG	XSC-6S ETHNIC	Multisound -> CARD	C50 Tabla4 8Va	
 KORG	XSC-6S ETHNIC	Multisound -> CARD	C51 Tabla 5	
 KORG	XSC-6S ETHNIC	Multisound -> CARD	C52 Tabla 5-1	
 KORG	XSC-6S ETHNIC	Multisound -> CARD	C53 Tabla 5-2	
 KORG	XSC-6S ETHNIC	Multisound -> CARD	C54 Bhaya 1	
-KORG	XSC-6S ETHNIC	Multisound -> CARD	C55 Bhaya 1 8va	
+KORG	XSC-6S ETHNIC	Multisound -> CARD	C55 Bhaya1 8va	
 KORG	XSC-6S ETHNIC	Multisound -> CARD	C56 Bhaya 2	
 KORG	XSC-6S ETHNIC	Multisound -> CARD	C57 Bhaya 3	
 KORG	XSC-6S ETHNIC	Multisound -> CARD	C58 Conga Muse	
