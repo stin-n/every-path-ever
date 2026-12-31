@@ -9,9 +9,9 @@
 # also this requires the openpyxl module
 # -stin
 
-import json
-import openpyxl
-import os
+from json import dump
+from openpyxl import load_workbook
+from os import path
 
 # setup json vars
 rootCom = ""
@@ -33,7 +33,7 @@ curJson = {}
 finalJson = {}
 
 # get script directory and set paths to the xlsx and json files
-scriptDir = os.path.dirname(os.path.realpath(__file__))
+scriptDir = path.dirname(path.realpath(__file__))
 xlsxFile = f"{scriptDir}/metastuff/product-metadata.xlsx"
 jsonFile = f"../_split/product-metadata.json"
 
@@ -42,7 +42,7 @@ f = open(jsonFile, mode="w")
 f.write("")
 
 # load the xlsx file
-wb = openpyxl.load_workbook(xlsxFile)
+wb = load_workbook(xlsxFile)
 sheet = wb.active
 
 # convert all None values to "" so it works with split()
@@ -101,6 +101,6 @@ for row in sheet.iter_rows(min_row=2, values_only=True):
 
 # write to json file
 with open(jsonFile, mode="a", encoding="utf-8") as outJson:
-	json.dump(finalJson, outJson, indent=4)
+	dump(finalJson, outJson, indent=4)
 
 print("converted successfully")

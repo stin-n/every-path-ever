@@ -6,7 +6,7 @@
 # -stin
 
 import os
-import math
+from math import floor
 from argparse import ArgumentParser
 
 def readCloudBank(fileToRead, bankName, skipBlank, outputFile):
@@ -102,7 +102,7 @@ def readCloudBank(fileToRead, bankName, skipBlank, outputFile):
                 patchPattern = ""
                 match patchNumType:
                     case 0: # A-1 ~ H-8 (64 patches, various)
-                        curPatchNum = f"{chr(65+math.floor(patchIndex/8))}-{(patchIndex%8)+1}"
+                        curPatchNum = f"{chr(65+floor(patchIndex/8))}-{(patchIndex%8)+1}"
                     case 1: # 001 ~ 128
                         curPatchNum = format(patchIndex+1, '03')
                     case 2: # PATCH -> 01 ~ 64, PATTERN -> 01 ~ 64 (tb-303)
@@ -114,7 +114,7 @@ def readCloudBank(fileToRead, bankName, skipBlank, outputFile):
                         patchPattern = "KIT -> " if patchIndex < 128 else "PATTERN -> "
                         if patchIndex >= 128: patchDataLength = 0xBF23
                     case 4: # 1-1 ~ 8-8 (64 patches, d-50)
-                        curPatchNum = f"{math.floor(patchIndex/8)+1}-{(patchIndex%8)+1}"
+                        curPatchNum = f"{floor(patchIndex/8)+1}-{(patchIndex%8)+1}"
 
                 # skip blank/init patches (patches named "------------")
                 if skipBlank and curPatchName == "-"*patchNameLength: 
