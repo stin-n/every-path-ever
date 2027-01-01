@@ -73,7 +73,7 @@ KORG	TRITON STUDIO	Combinations -> Bank A	A071 The Guitarist
 KORG	TRITON STUDIO	Combinations -> Bank A	A072 Gimme Funk <SW1>	
 KORG	TRITON STUDIO	Combinations -> Bank A	A073 Shogun	
 KORG	TRITON STUDIO	Combinations -> Bank A	A074 > Flimmer Line <	
-KORG	TRITON STUDIO	Combinations -> Bank A	A075 Dyna BrassOrk 	
+KORG	TRITON STUDIO	Combinations -> Bank A	A075 Dyna BrassOrk	
 KORG	TRITON STUDIO	Combinations -> Bank A	A076 Angelic Bells	
 KORG	TRITON STUDIO	Combinations -> Bank A	A077 {Octave-Strings}	
 KORG	TRITON STUDIO	Combinations -> Bank A	A078 Oboe Split	
@@ -169,7 +169,7 @@ KORG	TRITON STUDIO	Combinations -> Bank B	B039 Harmonic Whisper
 KORG	TRITON STUDIO	Combinations -> Bank B	B040 Knob as Drawbar2	
 KORG	TRITON STUDIO	Combinations -> Bank B	B041 Caribbean Mood	
 KORG	TRITON STUDIO	Combinations -> Bank B	B042 Healing Pad	
-KORG	TRITON STUDIO	Combinations -> Bank B	B043 Saxpected =)	
+KORG	TRITON STUDIO	Combinations -> Bank B	B043 Saxpected   =)	
 KORG	TRITON STUDIO	Combinations -> Bank B	B044 Bell Amis	
 KORG	TRITON STUDIO	Combinations -> Bank B	B045 Smoothie Strings	
 KORG	TRITON STUDIO	Combinations -> Bank B	B046 Milestro	
@@ -224,7 +224,7 @@ KORG	TRITON STUDIO	Combinations -> Bank B	B094 YoureShaftedMate
 KORG	TRITON STUDIO	Combinations -> Bank B	B095 DJ Scratch-Knob1	
 KORG	TRITON STUDIO	Combinations -> Bank B	B096 Romance Layers	
 KORG	TRITON STUDIO	Combinations -> Bank B	B097 Try Some Tekno	
-KORG	TRITON STUDIO	Combinations -> Bank B	B098 Woody Split 	
+KORG	TRITON STUDIO	Combinations -> Bank B	B098 Woody Split	
 KORG	TRITON STUDIO	Combinations -> Bank B	B099 Remix Factory	
 KORG	TRITON STUDIO	Combinations -> Bank B	B100 Stutter Pad	
 KORG	TRITON STUDIO	Combinations -> Bank B	B101 =Sync to Drum 1=	
@@ -1022,6 +1022,20 @@ KORG	TRITON STUDIO	Programs -> Bank D	D124 SynBassRes
 KORG	TRITON STUDIO	Programs -> Bank D	D125 Solar Surfing	
 KORG	TRITON STUDIO	Programs -> Bank D	D126 EuphoricTrancer	
 KORG	TRITON STUDIO	Programs -> Bank D	D127 BPM Filter Sweep	
+KORG	TRITON STUDIO	Programs -> Bank E	E000 Wendy Bgvs
+KORG	TRITON STUDIO	Programs -> Bank E	E001 Wendy Rap
+KORG	TRITON STUDIO	Programs -> Bank E	E002 Phone System
+KORG	TRITON STUDIO	Programs -> Bank E	E003 Nick B
+KORG	TRITON STUDIO	Programs -> Bank E	E004 Legit Samples
+KORG	TRITON STUDIO	Programs -> Bank E	E005 Pitchfall Hit
+KORG	TRITON STUDIO	Programs -> Bank E	E006 Funk Loop & Hits
+KORG	TRITON STUDIO	Programs -> Bank E	E007 Rhyme Wizard Vox
+KORG	TRITON STUDIO	Programs -> Bank E	E008 Phat Saw Lead
+KORG	TRITON STUDIO	Programs -> Bank E	E009 Two Aspects
+KORG	TRITON STUDIO	Programs -> Bank E	E010 Self-Vocode 1
+KORG	TRITON STUDIO	Programs -> Bank E	E011 Self-Vocode 2
+KORG	TRITON STUDIO	Programs -> Bank E	E012 Vocoder1 R->IFX2
+KORG	TRITON STUDIO	Programs -> Bank E	E013 Vocoder2 R->IFX2
 KORG	TRITON STUDIO	Programs -> Bank G	G001 Acoustic Piano	
 KORG	TRITON STUDIO	Programs -> Bank G	G002 Bright Piano	
 KORG	TRITON STUDIO	Programs -> Bank G	G003 El.Grand Piano	
@@ -1287,7 +1301,7 @@ KORG	TRITON STUDIO	Programs -> Bank g(d)	g(d)033 JAZZ Kit
 KORG	TRITON STUDIO	Programs -> Bank g(d)	g(d)041 BRUSH Kit	
 KORG	TRITON STUDIO	Programs -> Bank g(d)	g(d)049 ORCHESTRA Kit	
 KORG	TRITON STUDIO	Programs -> Bank g(d)	g(d)057 SFX Kit	
-KORG	TRITON STUDIO	Drum Kits	000 Standard Kit	
+KORG	TRITON STUDIO	Drum Kits	000 Standard Kit 1	
 KORG	TRITON STUDIO	Drum Kits	001 Standard Kit 2	
 KORG	TRITON STUDIO	Drum Kits	002 Processed Kit	
 KORG	TRITON STUDIO	Drum Kits	003 Jazz/Brush Kit	
